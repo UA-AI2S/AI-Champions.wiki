@@ -19,3 +19,39 @@ risks, and who are equipped to guide and support colleagues navigating the same 
 The six modules are sequenced along the cognitive dimension moving from lower-order to higher-order cognitive operations
 across the six-week arc. 
 
+| Module | Focus area |
+| :--: |  :-- |
+| Module 1 | AI Foundations — vocabulary, history, and current landscape  |
+| Module 2 |  Generative AI — capabilities, limitations, and prompting |
+| Module 3 |  AI for Productivity — workflow integration and academic practice |
+| Module 4 |  Bias, Fairness, and Epistemic Limits |
+| Module 5 | AI Governance, Policy, and Responsible Use  |
+| Module 6 |  AI Champion Initiative Design and Leadership |
+
+## Target Participants
+
+The workshop is designed for university faculty and staff who identify as AI early adopters —
+individuals who are actively exploring AI tools but who have not yet developed a systematic,
+critically grounded, and institutionally responsible approach to their use. Participants are
+expected to enter with elementary to intermediate familiarity with AI tools, but no formal technical background
+in machine learning or computer science is assumed or required.
+
+Because participants come from a wide range of institutional roles and disciplinary contexts, the
+workshop is designed to be domain-agnostic in its conceptual content while being domain-
+specific in its applied tasks. Every self-paced task invites participants to ground their work in
+their own professional context.
+
+## Workshop Structure and Time Allocation
+Each of the six modules consists of:
+* One 60-minute synchronous hybrid session, designed for facilitated active learning —
+discussion, demonstration, peer collaboration, and structured debate — rather than
+lecture.
+* Three hours of self-paced independent work, structured into two to four discrete tasks
+with explicit guidance, reading hints, and self-assessment activities.
+* Total per module: 4 hours. Total workshop: 24 hours across 6 weeks.
+
+***
+
+Created: 05/26/2026 (C. Lizárraga) <br>
+Updated: 05/26/2026 (C. Lizarraga)
+
