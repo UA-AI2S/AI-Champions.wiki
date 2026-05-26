@@ -1,4 +1,8 @@
-Welcome to the AI-Champions Program!
+## Welcome to the AI-Champions Program!
+
+<p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/AI_Champion_Journey_Infographic.png" width=900>
+
+***
 
 ## Purpose and Context
 
