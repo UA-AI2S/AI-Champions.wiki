@@ -150,6 +150,15 @@ connection your peer included that you had not considered and that you find well
 
 <p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/EssentialReferencesModule1.png" width=700>
 
+1. Turing, A.M. (2009). [Computing Machinery and Intelligence](https://link.springer.com/chapter/10.1007/978-1-4020-6710-5_3). In: Epstein, R., Roberts, G., Beber, G. (eds) Parsing the Turing Test. Springer, Dordrecht. https://doi.org/10.1007/978-1-4020-6710-5_3
+2. LeCun, Y., Bengio, Y., & Hinton, G. (2015). [Deep learning](https://www.nature.com/articles/nature14539). Nature, 521(7553), 436-444. https://doi.org/10.1038/nature14539
+3. Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., ... & Polosukhin, I. (2017). [Attention is all you need](https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf). Advances in neural information processing systems, 30.
+4. Brown, T., Mann, B., Ryder, N., Subbiah, M., Kaplan, J. D., Dhariwal, P., ... & Amodei, D. (2020). [Language models are few-shot learners](https://proceedings.neurips.cc/paper_files/paper/2020/file/1457c0d6bfcb4967418bfb8ac142f64a-Paper.pdf). Advances in neural information processing systems, 33, 1877-1901.
+5. Bommasani, R., Hudson, D. A., Adeli, E., Altman, R., Arora, S., von Arx, S., ... & Liang, P. (2021). [On the opportunities and risks of foundation models](https://arxiv.org/pdf/2108.07258). arXiv preprint arXiv:2108.07258.
+6. Wei, J., Tay, Y., Bommasani, R., Raffel, C., Zoph, B., Borgeaud, S., ... & Fedus, W. (2022). [Emergent abilities of large language model](https://arxiv.org/pdf/2206.07682)s. arXiv preprint arXiv:2206.07682.
+
+
+
 ***
 
 Created: 05/27/2026 (C. Lizárraga) <br>
