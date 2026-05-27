@@ -139,10 +139,16 @@ A 10-item matching quiz (AI term to definition) is available in the course platf
 automated feedback. Aim for 9/10 before proceeding. Items missed should be re-reviewed in
 the assigned readings.
 
-**Concept Map Peer Annotation**
+**Concept Map Peer Annotation**<br>
 Post your concept map in the course discussion forum. Review one peer's map and leave two
 comments: (1) one node or connection you would define or label differently and why; (2) one
 connection your peer included that you had not considered and that you find well-reasoned.
+
+***
+
+## Essential References
+
+<p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/EssentialReferencesModule1.png" width=700>
 
 ***
 
