@@ -1,5 +1,7 @@
 ## AI Foundations — What Is AI and Why Does It Matter Now?
 
+<p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/The__Russian_Doll__Relationship.png" width=900>
+
 ***
 
 | Information | Description |
