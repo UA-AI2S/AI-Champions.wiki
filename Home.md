@@ -6,14 +6,14 @@
 
 ## Purpose and Context
 
-This workshop is designed for the University of Arizona faculty and staff who are at an early-to-intermediate
+This program is designed for the University of Arizona faculty and staff who are at an early-to-intermediate
 stage of AI adoption and who operate across a wide diversity of institutional roles — from
 classroom instruction to research, student services, administrative operations, and academic
 support. The workshop makes no assumption of technical expertise; it assumes intellectual
 curiosity and a willingness to engage with both the opportunities and the complications that AI
 presents for higher education practice.
 
-The workshop's central goal is to develop AI Champions: practitioners who do not merely use AI
+The program's central goal is to develop AI Campus Champions: practitioners who do not merely use AI
 tools, but who understand them with sufficient depth to make principled decisions about their
 application, who can evaluate their outputs critically, who recognize and can articulate their
 risks, and who are equipped to guide and support colleagues navigating the same terrain.
@@ -34,18 +34,18 @@ across the six-week arc.
 
 ## Target Participants
 
-The workshop is designed for university faculty and staff who identify as AI early adopters —
+The program is designed for university faculty and staff who identify as AI early adopters —
 individuals who are actively exploring AI tools but who have not yet developed a systematic,
 critically grounded, and institutionally responsible approach to their use. Participants are
 expected to enter with elementary to intermediate familiarity with AI tools, but no formal technical background
 in machine learning or computer science is assumed or required.
 
 Because participants come from a wide range of institutional roles and disciplinary contexts, the
-workshop is designed to be domain-agnostic in its conceptual content while being domain-
+program is designed to be domain-agnostic in its conceptual content while being domain-
 specific in its applied tasks. Every self-paced task invites participants to ground their work in
 their own professional context.
 
-## Workshop Structure and Time Allocation
+## Program Structure and Time Allocation
 Each of the six modules consists of:
 * One 60-minute synchronous hybrid session, designed for facilitated active learning —
 discussion, demonstration, peer collaboration, and structured debate — rather than
@@ -57,5 +57,5 @@ with explicit guidance, reading hints, and self-assessment activities.
 ***
 
 Created: 05/26/2026 (C. Lizárraga) <br>
-Updated: 05/26/2026 (C. Lizarraga)
+Updated: 06/01/2026 (C. Lizarraga)
 
