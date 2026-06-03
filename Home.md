@@ -1,6 +1,14 @@
-## Welcome to the AI-Champions Program!
+## Welcome to the U of A AI Campus Champions Program!
 
 <p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/6-Week_AI_Leadership_Roadmap.png" width=900>
+
+***
+
+**Dates:** 6/16/2026 to 7/28/2026 <br>
+**Room:** Room 212 - Weaver Science Engineering Library, Tuesdays 10:00 AM - 11:00 AM <br>
+**Zoom:** [Link](https://arizona.zoom.us/j/81604373121?from=addon)
+
+
 
 ***
 
@@ -57,5 +65,5 @@ with explicit guidance, reading hints, and self-assessment activities.
 ***
 
 Created: 05/26/2026 (C. Lizárraga) <br>
-Updated: 06/01/2026 (C. Lizarraga)
+Updated: 06/01/2026 (C. Lizárraga)
 
