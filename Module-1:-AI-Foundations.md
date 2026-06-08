@@ -204,10 +204,8 @@ Machine Learning, Deep Learning, Neural Network, Large Language Model (LLM), Gen
 | Common Misconceptions to Avoid |
 | :-- |
 | * MISCONCEPTION: 'Machine Learning = Artificial Intelligence.' CORRECTION: ML is a subset of AI. The relationship is AI ⊃ ML ⊃ Deep Learning. Symbolic AI (rule-based expert systems), search algorithms, and constraint satisfaction are AI without being ML. Your map should show ML inside AI, not as a synonym. |
-| * MISCONCEPTION: 'Neural Networks and Deep Learning are the same thing.' CORRECTION: Deep Learning uses neural networks with many hidden layers (hence 'deep'). A shallow neural network with one hidden layer is not 'deep learning.' The distinction matters for understanding
-why deep learning required the 2012 computational breakthrough (AlexNet) to become practically useful. |
-| * MISCONCEPTION: 'Generative AI is fundamentally new technology.' CORRECTION: The underlying techniques — neural networks, gradient descent, attention mechanisms — existed for years before 2020. What changed was primarily scale (more parameters, data, compute)
-and the instruction-tuning/RLHF methods that made models useful to non-technical users. The Transformer architecture (Vaswani et al., 2017) is the key technical inflection point. |
+| * MISCONCEPTION: 'Neural Networks and Deep Learning are the same thing.' CORRECTION: Deep Learning uses neural networks with many hidden layers (hence 'deep'). A shallow neural network with one hidden layer is not 'deep learning.' The distinction matters for understanding why deep learning required the 2012 computational breakthrough (AlexNet) to become practically useful. |
+| * MISCONCEPTION: 'Generative AI is fundamentally new technology.' CORRECTION: The underlying techniques — neural networks, gradient descent, attention mechanisms — existed for years before 2020. What changed was primarily scale (more parameters, data, compute) and the instruction-tuning/RLHF methods that made models useful to non-technical users. The Transformer architecture (Vaswani et al., 2017) is the key technical inflection point. |
 
 | Best Practices |
 | :-- |
