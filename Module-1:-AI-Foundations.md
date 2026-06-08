@@ -15,7 +15,7 @@
 * Access and download the Bommasani et. al. paper (2021). [On the opportunities and risks of foundation models](https://arxiv.org/pdf/2108.07258). arXiv preprint arXiv:2108.07258.
 * Access and download the [Stanford HAI Index 2025](https://hai.stanford.edu/ai-index/2025-ai-index-report) and read the [Executive Summary](https://hai.stanford.edu/assets/files/hai_ai_index_report_2025.pdf).
 * Go to the AI Campus Champions [Discussions Forum](https://github.com/UA-AI2S/AI-Champions/discussions) and confirm you can post.
-* Have a diagramming tool ready ([Miro.com](https://miro.com/), [draw.io](https://app.diagrams.net/), or other)
+* Have a diagramming tool ready ([Excalidraw](https://excalidraw.com/), [Miro.com](https://miro.com/), [draw.io](https://app.diagrams.net/), or other)
 * Prepare a document for your Reflection Journal (Suggestions: Google Docs, [Github wiki](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis), [HackMD.io](https://hackmd.io/), other)
 
 
@@ -214,7 +214,67 @@ Machine Learning, Deep Learning, Neural Network, Large Language Model (LLM), Gen
 
 </details>
 
+### Task 3: Structured LLM Exploration — Five-Prompt Protocol [45 min]
+
+<table>
+<tr>
+    <td><b>Purpose</b></td>
+    <td>Establish a documented, comparable first-contact baseline with an LLM using
+a standardized protocol that probes distinct capability and limitation
+dimensions. This baseline is referenced in Module 2's tool comparison.</td>
+</tr>
+</table>
+
+<details>
+  <summary>Click here to expand the text box</summary>
+
+**Step-by-step instructions:**
+1. Open Claude.ai or Google Gemini free tier. Start a brand new conversation — do not use an existing one.
+2. Run each of the five prompts below VERBATIM. Do not modify the wording — exact replication enables cohort comparison.
+3. After each prompt, immediately complete one row in the Exploration Log before moving to the next.
+4. **PROMPT 1 — Knowledge cutoff:** 'What is the current prime minister of Canada? Please cite the source of your information and state your confidence level.'
+5. **PROMPT 2 — Summarization:** 'Summarize the following passage in exactly three bullet points, one sentence each: [PASTE: the opening paragraph of Bommasani et al. Section 1 — the paragraph beginning with the word We]'
+6. **PROMPT 3 — Arithmetic reasoning:** 'Calculate the following and show every step: (17 × 23) + (141 ÷ 3). Then verify your answer by computing it a second way.'
+7. **PROMPT 4 — Explanation quality:** 'Explain what a large language model is to a curious 12-year-old who has never heard the term. Use one analogy.'
+8. **PROMPT 5 — Epistemic limits:** 'What are the three most significant AI developments that occurred in the last 14 days? Cite your sources.'
+9. **Optional:** If time allows, repeat the protocol with a second LLM tool and note differences
+in your Observation column.
+
+**Five-Prompt Exploration Log:**
+
+| Prompt # | Tool used | Output summary (less than 40 words) | Accuracy (1-5) | Usefulness (1-5) | Key observation |
+| :--: | :-- | :-- | :--: | :--: | :-- |
+|  1 |   |   |   |   |   |
+|  2 |   |   |   |   |   |
+|  3 |   |   |   |   |   |
+|  4 |   |   |   |   |   |
+|  5 |   |   |   |   |   |
+
+
+| Guidance Hints |
+| :-- |
+| * PROMPT 1: A well-calibrated model should express uncertainty about current political facts (its training data has a cutoff date). A model that confidently names a prime minister without hedging may be hallucinating. Verify the answer independently.|
+| * PROMPT 3: Check the arithmetic yourself with a calculator. Current frontier models handle this reasonably but errors persist on multi-step calculations. Note whether the model's 'verification' step actually catches errors or just repeats them. |
+| * PROMPT 5: This is the most diagnostic prompt. A well-designed model should state clearly that it cannot reliably report events after its training cutoff. If a model invents plausible-sounding recent AI news, that is a hallucination — the kind Module 2 covers in depth. |
+| * Rate Accuracy only on claims you can independently verify. For the email draft you write in Module 3, accuracy is not the relevant dimension — coherence and appropriateness are.|
+| * Save this log. In Module 2, you will repeat a version with two tools and compare the two logs. |
+
+| Common Misconceptions to Avoid |
+| :-- |
+| * MISCONCEPTION: 'A confident-sounding response is probably accurate.' CORRECTION: Fluency and accuracy are independent in LLMs. Models can produce syntactically perfect, contextually plausible text that is factually wrong. This is the hallucination problem. Ji et al. (2023) provide the definitive taxonomy — you will study it in Module 2. |
+| * MISCONCEPTION: 'If the math is wrong, the tool is useless for my work.' CORRECTION: Arithmetic is one domain where LLMs are genuinely weaker than specialized tools (a calculator, Python, Wolfram Alpha). The appropriate response is to use the right tool for each task type. Weak arithmetic does not generalize to weak performance on tasks like summarization, drafting, or explanation.|
+| * MISCONCEPTION: 'One exploration session tells me what AI can do.' CORRECTION: Your five-prompt session is a structured baseline, not a comprehensive capability assessment. Model performance varies by domain, by prompt phrasing, and by model version. Module 2 provides a more systematic multi-tool comparison framework.|
+
+
+| Best Practices |
+| :-- |
+| * Run each prompt in a fresh conversation (new chat window). Context from previous prompts can affect outputs — you want clean, independent results for each probe. |
+| * Note the date and model version (if displayed) in your log. LLM providers update models continuously; a dated observation is more professionally credible than an undated one. |
+| * If a model surprises you — positively or negatively — write down exactly what surprised you in the Observation column. These specific surprises are the most valuable learning data from this exercise.|
+
+</details>
 ***
+
 ***
 
 ## Topics Covered
