@@ -7,24 +7,150 @@
 | Information | Description |
 | :-- | :-- |
 | Duration | 1 h synchronous + 3 h independent = 4 h total |
-| Learning Purpose | Establish a shared vocabulary and conceptual map of artificial intelligence. Participants develop fluency with key terms, trace the historical arc from symbolic AI to large language models, and situate the current AI moment within a broader scientific and social context.|
+| Learning Purpose |  Build a shared, accurate vocabulary for AI and situate the current moment within the field's history. By the end of this module you will be able to explain — without jargon — what a large language model is, how it differs from prior AI systems, and why the period 2017–2024 represents a qualitative shift. |
 
 ***
 
+## Before you begin
+* Access and download the Bommasani et. al. paper (2021). [On the opportunities and risks of foundation models](https://arxiv.org/pdf/2108.07258). arXiv preprint arXiv:2108.07258.
+* Access and download the [Stanford HAI Index 2025](https://hai.stanford.edu/ai-index/2025-ai-index-report) and read the [Executive Summary](https://hai.stanford.edu/assets/files/hai_ai_index_report_2025.pdf).
+* Go to the AI Campus Champions [Discussions Forum](https://github.com/UA-AI2S/AI-Champions/discussions) and confirm you can post.
+* Have a diagramming tool ready ([Miro.com](https://miro.com/), [draw.io](https://app.diagrams.net/), or other)
+* Prepare a document for your Reflection Journal (Suggestions: Google Docs, [Github wiki](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis), [HackMD.io](https://hackmd.io/), other)
+
+
 ## Learning Objectives
-1. Define foundational AI terminology: machine learning, deep learning, neural networks,
-large language models (LLMs), and generative AI, using precise, discipline-neutral
-language.
-2. Distinguish between narrow AI, artificial general intelligence (AGI), and common popular
-misconceptions about AI capabilities.
-3. Summarize the historical evolution of AI from symbolic rule-based systems through the
-connectionist revival to contemporary foundation models.
-4. Explain, at a conceptual level, how large language models are trained via next-token
-prediction on large corpora and scaled with compute.
-5. Identify at least three domains within higher education — teaching, research, and
-administration — that are demonstrably affected by current AI capabilities.
+1. Define AI, machine learning, deep learning, LLM, and generative AI accurately and in your own words.
+2. Summarize the historical arc from symbolic AI through the Transformer architecture to foundation models.
+3. Explain, conceptually, how LLMs are trained via next-token prediction on large text corpora.
+4. Construct a concept map linking core AI concepts with correctly labeled directional relationships.
+5. Identify at least one plausible AI impact on a specific recurring task in your professional role.
+
+***
+
+## Reading Guide
+
+###  Reading 1: [On the Opportunities and Risks of Foundation Models](https://arxiv.org/pdf/2108.07258) (Bommasani et al., 2021)
+
+|  | Description  |
+| :-- | :-- |
+| **Citation:** | Bommasani, R., Hudson, D. A., Adeli, E., Altman, R., Arora, S., von Arx, S., ... & Liang, P. (2021). On the opportunities and risks of foundation models. arXiv preprint arXiv:2108.07258. |
+| **Assigned section** | Section 1 (introduction, pp. 1-8) + Section 2 overview (pp. 9-18). Skip subsections 2.1–2.8 on first pass. |
+| **Estimated reading time** | ~35 minutes |
+| **Why this matters** | This is the first systematic academic definition of the 'foundation model' paradigm — the conceptual framework underlying every frontier AI system (GPT-4o, Claude, Gemini). Reading it equips you with precise vocabulary that distinguishes you from practitioners using only popular-press descriptions. |
+
+**What to look for as you read:**
+* The authors' formal definition of a 'foundation model' on p. 3 — note what they say it is and is not.
+* The concept of 'emergence' (p. 4): capabilities that appear unpredictably at scale and were not explicitly trained.
+* The 'homogenization' argument (p. 5): one model powering many applications — why the authors treat this as simultaneously powerful and dangerous.
+* Any claim that surprises you or conflicts with something you believed about AI before reading.
+
+**Guided reading questions (annotate answers as you go):**
+* **Q1:** How do Bommasani et al. define a 'foundation model'? What two properties (training approach + adaptation range) are central to the definition?
+* **Q2:** What does the paper mean by 'emergence,' and why does this property make foundation models difficult to predict even for their creators?
+* **Q3:** The authors identify 'homogenization' as a double-edged property. What are the opportunity and the risk they associate with it?
+* **Q4:** Which example capability mentioned in Section 2 is most directly relevant to work in your professional domain? Why?
+
+**Key terms -- write your own definition after reading:**
+| Term | Your definition (in your own words) |
+| :-- | :-- |
+| **Foundational model**  | |
+| **Fine-tuning** | |
+| **In-context learning** | | 
+| **Emergence** | | 
+| Homogeneization | | 
 
 
+
+### Reading 2: [Stanford HAI AI Index 2025](https://hai.stanford.edu/assets/files/hai_ai_index_report_2025.pdf) — Executive Summary
+
+|   | Description |
+| :-- | :-- |
+| **Citation** | Maslej, N., Fattorini, L., Perrault, R., Gil, Y., Parli, V., Kariuki, N., ... & Oak, S. (2025). Artificial intelligence index report 2025. arXiv preprint arXiv:2504.07139.|
+| **Assigned section** |  Executive Summary + Chapter 4 (Economy) and Chapter 6 (education) -- navigate using the PDF bookmarks. |
+| **Estimated reading time** | ~25 minutes |
+| **Why this matters** | The AI index is the most comprehensive annual empirical benchmark of AI'a state across technical performance, economic impact, and educational adoption. It is published by researchers, and includes bothe positive and negative findings. |
+
+**What to look for as you read:**
+* The headline technical trends: where has AI performance improved most dramatically in the past year?
+* The data on AI adoption in professional knowledge-work contexts — compare to your own experience.
+* The education chapter: what does the evidence show about AI use by students and faculty?
+* Any statistic that you would want to cite when advising a colleague skeptical about AI's real-world impact.
+
+**Guided reading questions (annotate answers as you go):**
+* **Q1:** What benchmark domains show the largest AI performance gains in the most recent reporting year?
+* **Q2:** According to the Index, how has workplace adoption of generative AI changed among knowledge workers year-over-year?
+* **Q3:** What does the Index report about AI-related educational offerings (courses, degrees, training programs)?
+* **Q4:** What is one finding from the AI Index that you would characterize as a reason for caution rather than enthusiasm?
+
+**Key terms -- write your own definition after reading:**
+| Term | Your definition (in your own words) |
+| :-- | :-- |
+| **Benchmark** | |
+| **Frontier model** | |
+| **Reasoning benchmark (e.g., MMLU. GPQA)** | |
+| **AI adoption rate** | |
+| **Compute scaling** | |
+
+***
+
+## Self-Paced Tasks
+
+### Task 1: Guided Reading with Active Annotation [60 min]
+
+<table>
+<tr>
+    <td><b>Purpose</b></td>
+    <td>Build the conceptual substrate for all subsequent modules through annotated
+reading. Active annotation (stopping to record claims, evidence, and
+questions) produces substantially better retention than passive reading</td>
+</tr>
+</table>
+
+**Step-by-step instructions:**
+1. Open both readings and your Annotation Table below (print or keep open in a second window).
+2. Read Bommasani et al. Section 1 (pp. 1–8). Stop after every 2–3 paragraphs and complete one row.
+3. Take a 5-minute break. Do not continue without it — spacing improves consolidation.
+4. Read Bommasani et al. Section 2 overview (pp. 9–18). Add 3 more rows.
+5. Read the AI Index Executive Summary + Chapters 4 & 6. Add 3 final rows.
+6. Review your table. Circle the 2 rows that most directly connect to your professional work.
+7. Flag any row where your 'Question' column remains unanswered — bring it to the synchronous session.
+
+**Annotation Table -- complete 8-10 rows across both readings**
+
+| Source & page | Claim made by the authors | Evidence or support cited | Questions it raises for my work |
+| :-- | :-- | :-- | :-- |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+ 
+| Guiding Hints | 
+| :-- |
+| * Do not try to understand every technical detail. Focus on conceptual arguments: What is a foundation model? Why does scale matter? What makes this moment different from earlier AI waves? |
+| * The AI Index is data-rich. For each statistic, ask: What decision would this change for me or my institution? Collecting numbers without asking that question is not active reading. |
+| * If a term is used without definition in the paper, write it in your 'Question' column and continue. Stopping to Google every term disrupts comprehension and wastes time. |
+| * Target 8 rows minimum — fewer than that usually means you read too passively. More than 12 rows usually means you are transcribing rather than synthesizing. |
+
+| Common Misconceptions to Avoid |
+| :-- |
+| * MISCONCEPTION: 'I need to understand the mathematics to understand AI.' CORRECTION: The Bommasani paper is written for a broad scientific audience including social scientists and policymakers. If a mathematical expression appears, read the surrounding prose — the
+conceptual argument is what this module requires. |
+| * MISCONCEPTION: 'Foundation models know things the way humans do.' CORRECTION: LLMs are trained to predict the next token in a text sequence given prior context. They produce text that statistically matches patterns in training data. This differs fundamentally from human
+knowledge, which involves conceptual understanding, embodied experience, and intentionality. The paper itself is careful about this distinction. |
+| * MISCONCEPTION: 'The AI Index is pro-AI marketing.' CORRECTION: The Stanford HAI AI Index documents AI harms, governance failures, and technical limitations alongside progress. Its 2024 edition includes chapters on AI safety incidents, misinformation, and economic displacement concerns. Engage with it critically — don't dismiss it as advocacy. |
+ 
+| Best Practices |
+| :-- |
+| * Begin each reading session by writing one sentence: 'The professional problem I want AI to help with is...' Return to this sentence after reading. This anchoring technique increases transfer of abstract reading to concrete application. |
+| * Use a consistent annotation symbol: star (*) for a claim you strongly agree with, question mark (?) for one you doubt, and exclamation point (!) for a claim that surprised you. These symbols make your table scannable later. |
+| * Save your Annotation Table. It is your primary retrieval mechanism when you need to cite evidence in Modules 4, 5, and 6. |
+
+
+
+***
 ***
 
 ## Topics Covered
