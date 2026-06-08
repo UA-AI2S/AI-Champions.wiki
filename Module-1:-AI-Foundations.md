@@ -30,6 +30,9 @@
 
 ## Reading Guide
 
+<details>
+  <summary>Click here to expand the text box</summary>
+
 ###  Reading 1: [On the Opportunities and Risks of Foundation Models](https://arxiv.org/pdf/2108.07258) (Bommasani et al., 2021)
 
 |  | Description  |
@@ -92,11 +95,14 @@
 | **AI adoption rate** | |
 | **Compute scaling** | |
 
+</details>
+
 ***
 
 ## Self-Paced Tasks
 
 ### Task 1: Guided Reading with Active Annotation [60 min]
+
 
 <table>
 <tr>
@@ -106,6 +112,10 @@ reading. Active annotation (stopping to record claims, evidence, and
 questions) produces substantially better retention than passive reading</td>
 </tr>
 </table>
+
+<details>
+  <summary>Click here to expand the text box</summary>
+
 
 **Step-by-step instructions:**
 1. Open both readings and your Annotation Table below (print or keep open in a second window).
@@ -148,7 +158,63 @@ knowledge, which involves conceptual understanding, embodied experience, and int
 | * Use a consistent annotation symbol: star (*) for a claim you strongly agree with, question mark (?) for one you doubt, and exclamation point (!) for a claim that surprised you. These symbols make your table scannable later. |
 | * Save your Annotation Table. It is your primary retrieval mechanism when you need to cite evidence in Modules 4, 5, and 6. |
 
+</details>
 
+### Task 2: Personal Concept Map Construction [45 min]
+
+<table>
+<tr>
+    <td><b>Purpose</b></td>
+    <td>Externalize your mental model of AI's conceptual structure. A concept map
+produced in your own words — before consulting reference taxonomies —
+reveals your genuine understanding and creates a baseline for the Module 6
+capstone revision.</td>
+</tr>
+</table>
+
+<details>
+  <summary>Click here to expand the text box</summary>
+
+**Step-by-step instructions:**
+1. Open your diagramming tool. Create a blank canvas. Place the following 7 nodes, spaced widely across the canvas: Artificial Intelligence,
+Machine Learning, Deep Learning, Neural Network, Large Language Model (LLM), Generative AI, Foundation Model.
+2. Connect any two nodes you believe have a relationship. Label every arrow with the relationship type (e.g., 'is a type of,' 'uses,' 'enables,' 'produces').
+3. Inside or beside each node, write your own one-sentence definition — in your own words, not copied from the paper.
+4. Add at least one concrete example for each node (e.g., for LLM: 'Claude 3.5 Sonnet, GPT-4o, Gemini 1.5 Pro').
+5. Check directionality: is your map hierarchical (AI as broadest) or networked? Both are valid — but make it intentional.
+6. Export as an image (PNG or JPG). Date-stamp the filename: e.g., 'ConceptMap_Week1_YourName.png'.
+
+**Concept map checklist — verify before submitting:**
+
+| List |  
+| :-- | 
+| All 7 required nodes present? (check off above)| 
+| Every connection arrow has a label? | 
+| Every node has a personal definition in your own words? | 
+| Every node has at least one concrete example? | 
+| One connection I am most uncertain about (write it here to discuss): |
+
+| Guidance Hints |
+| :-- |
+| * Start with 'Artificial Intelligence' as the broadest/topmost category. Work outward toward the most specific terms. This top-down structure makes the subset relationships easier to identify. |
+| * The most instructive placement decisions: Where does 'Deep Learning' sit relative to 'Machine Learning'? (It is a subset.) Where does 'Generative AI' sit relative to 'Foundation Model'? (They overlap but are not synonymous — Generative AI describes output type; Foundation Model describes training paradigm.) |
+| * Build the map before looking at any reference taxonomy. Looking first overrides your own mental model with someone else's — and your mental model is exactly what this exercise is designed to reveal. |
+| * If you are unsure about a connection, include it with a question mark on the arrow. Uncertain connections are your most valuable discussion contributions. |
+
+| Common Misconceptions to Avoid |
+| :-- |
+| * MISCONCEPTION: 'Machine Learning = Artificial Intelligence.' CORRECTION: ML is a subset of AI. The relationship is AI ⊃ ML ⊃ Deep Learning. Symbolic AI (rule-based expert systems), search algorithms, and constraint satisfaction are AI without being ML. Your map should show ML inside AI, not as a synonym. |
+| * MISCONCEPTION: 'Neural Networks and Deep Learning are the same thing.' CORRECTION: Deep Learning uses neural networks with many hidden layers (hence 'deep'). A shallow neural network with one hidden layer is not 'deep learning.' The distinction matters for understanding
+why deep learning required the 2012 computational breakthrough (AlexNet) to become practically useful. |
+| * MISCONCEPTION: 'Generative AI is fundamentally new technology.' CORRECTION: The underlying techniques — neural networks, gradient descent, attention mechanisms — existed for years before 2020. What changed was primarily scale (more parameters, data, compute)
+and the instruction-tuning/RLHF methods that made models useful to non-technical users. The Transformer architecture (Vaswani et al., 2017) is the key technical inflection point. |
+
+| Best Practices |
+| :-- |
+| * Date your map file name and keep the original. You will be asked to revise it in Module 6 as a capstone self-assessment. The gap between Week 1 and Week 6 maps is your primary learning evidence artifact. |
+| * Post the map to the forum before you see anyone else's. The peer comparison is most valuable when your map was built independently. |
+
+</details>
 
 ***
 ***
