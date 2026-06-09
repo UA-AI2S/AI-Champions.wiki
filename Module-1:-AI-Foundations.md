@@ -273,7 +273,100 @@ in your Observation column.
 | * If a model surprises you — positively or negatively — write down exactly what surprised you in the Observation column. These specific surprises are the most valuable learning data from this exercise.|
 
 </details>
+
+
+### Task 4: Reflection Journal — Entry 1 [30 min]
+
+<table>
+<tr>
+    <td><b>Purpose</b></td>
+    <td>Consolidate module learning through structured written reflection that
+connects conceptual content to your specific professional practice. Your
+journal is your primary longitudinal learning record — it will be revisited in the
+Module 6 capstone.</td>
+</tr>
+</table>
+
+<details>
+  <summary>Click here to expand the text box</summary>
+
+
+**Step-by-step instructions:**
+1. Open your journal document. Write a header: 'Module 1 Reflection | [Your Name] | [Date]'
+2. Write continuously for 25 minutes. Address each of the three prompts below in sequence.
+3. Aim for 80–130 words per prompt (250–400 words total). Use the sentence starters if you are stuck.
+4. In the final 5 minutes, re-read and underline one sentence you want to remember or discuss.
+5. Do not edit for style. This is a thinking document — clarity of idea matters; polish does not.
+
+**Reflection prompts — respond to all three:**
+
+| PROMPT A: |
+| :-- |
+| What assumption about AI did this module confirm, challenge, or complicate? Describe the assumption and what changed. (Sentence starter: 'Before this module, I assumed AI... After reading/exploring, I now understand...') |
+| Response: |
+
+| PROMPT B: |
+| :-- |
+| What one aspect of how LLMs work technically surprised you most — and why does it matter for your professional context? (Sentence starter: 'I was surprised to learn that LLMs... This matters for my work because...') |
+| Response:  |
+
+| PROMPT C: |
+| :-- |
+|  Name one specific recurring task in your role that you now think could be affected by current AI. Be concrete: name the task, identify the AI mechanism, and describe one realistic impact scenario — positive or cautionary. (Sentence starter: 'One task I perform regularly is [specific task]. Based on what I learned, [specific AI mechanism] could [specific impact]...') |
+| Response: |
+
+| Guidance Hints |
+| :-- |
+| * PROMPT A — Avoid generic statements ('AI is more complex than I thought'). Name a specific assumption. Example: 'I assumed AI retrieved answers from a database like a search engine. I now understand LLMs generate responses by predicting statistically likely text continuations  - which explains both why they are impressive and why they hallucinate.' |
+| * PROMPT B — Ground your answer in something you specifically read or observed in the exploration, not a general feeling. 'The passage on emergence in the Bommasani paper...' or 'When I ran Prompt 5 and the model...' are specific groundings. |
+| * PROMPT C — The most common weak response names a task vaguely ('my emails'). Specify: 'My biweekly student progress reports, which involve summarizing 10–15 advising notes into a 200-word narrative.' That specificity is what makes the reflection professionally useful. |
+| * You will read this journal again in Week 6. Write the truth of where you are now — not where you want to be. |
+
+| Common Misconceptions to Avoid |
+| :-- |
+| * MISCONCEPTION: 'I should wait until I understand AI better to write a reflection.' CORRECTION: Reflection captures your learning state at this moment. Uncertainty expressed clearly ('I'm not sure whether...') is more analytically valuable than false confidence. Module 6 asks you to trace how your thinking evolved — the Week 1 journal is the baseline for that. |
+| * MISCONCEPTION: 'This is just a personal exercise — it doesn't matter much.' CORRECTION: The Reflection Journal is the longitudinal thread connecting all six modules. Vague Week 1 entries make the Module 6 concept map revision and self-assessment substantially less meaningful. |
+
+| Best Practices |
+| :-- |
+| * Write continuously for 25 minutes without stopping to edit. Editing interrupts generative thinking. Reserve the final 5 minutes for one pass of re-reading. |
+| * Use first person and be concrete. 'I discovered...' and 'In my role as [specific role]...' produce more useful reflections than 'One might observe that AI...' |
+
 ***
+
+## Peer Participation Guide
+**What to post in the course forum:**<br>
+Post your concept map as an image to the Module 1 forum thread. In your caption (2–3 sentences): (1) Identify the one connection you were most uncertain about and explain why. (2) Name the node whose definition was hardest to write in your own words.
+
+**How to respond to peers:**<br>
+Find a peer's map where at least one connection differs from yours. Leave a response of 3–4 sentences: explain what relationship you drew differently, and ask one genuine question about their reasoning. Do not simply say 'Great map!' — engage with the content.
+
+**Discussion prompts to deepen the conversation:**
+* Does your concept map show 'Generative AI' as a subset of 'Foundation Model,' a superset, or overlapping? What reasoning led you to that placement?
+* Which of the five LLM exploration prompts produced the most unexpected result for you, and what does it tell you about the tool's capability or limitations?
+* What is one claim from the Bommasani et al. paper you would want to verify or challenge? What would you need to see to update your belief?
+
+**Forum etiquette for this module:**
+* Post before reading others' posts — independent concept maps are more valuable than maps influenced by peers.
+* Respond to at least one peer whose professional role differs from yours. Cross-role perspectives are the highest-value exchanges in this workshop.
+* Questions are more valuable contributions than agreements. 'What do you mean by...' and 'How did you decide...' deepen learning; 'I agree!' does not.
+
+## Self-Assessment Rubric
+Score yourself honestly after completing all tasks. Bring unresolved low scores to the next synchronous session.
+
+<p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/Self-AssessmentRubric_Module1.png" width=800>
+
+
+***
+
+Created: 05/27/2026 (C. Lizárraga) <br>
+Updated: 06/08/2026 (C. Lizárraga)
+
+
+
+<!--
+
+OLD
 
 ***
 
@@ -409,10 +502,5 @@ connection your peer included that you had not considered and that you find well
 5. Bommasani, R., Hudson, D. A., Adeli, E., Altman, R., Arora, S., von Arx, S., ... & Liang, P. (2021). [On the opportunities and risks of foundation models](https://arxiv.org/pdf/2108.07258). arXiv preprint arXiv:2108.07258.
 6. Wei, J., Tay, Y., Bommasani, R., Raffel, C., Zoph, B., Borgeaud, S., ... & Fedus, W. (2022). [Emergent abilities of large language model](https://arxiv.org/pdf/2206.07682)s. arXiv preprint arXiv:2206.07682.
 
-
-
-***
-
-Created: 05/27/2026 (C. Lizárraga) <br>
-Updated: 05/27/2026 (C. Lizárraga)
+-->
 
