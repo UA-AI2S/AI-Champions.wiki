@@ -219,10 +219,8 @@ judgment and correction remain essential.</td>
 
 | Common Misconceptions to Avoid |
 | :-- |
-| * MISCONCEPTION: 'If AI does most of the work, I should feel uncomfortable using it.'<br> CORRECTION: Professional tool use is not a measure of intellectual effort or moral worth. What matters is: (a) the output meets your professional standards, (b) it is disclosed appropriately, and (c) you take full responsibility for it. Noy & Zhang (2023) showed that AI-
-assisted professionals produced higher-quality outputs — quality, not effort, is the relevant standard. |
-| * MISCONCEPTION: 'A task that took longer with AI than without AI means AI is not useful for that task.' <br> CORRECTION: Dell'Acqua et al. (2023) note that productivity gains emerge after participants develop prompting fluency. First-attempt AI-assisted workflows typically take
-longer than habitual unassisted workflows. Factor in learning curve costs when evaluating your first attempt. |
+| * MISCONCEPTION: 'If AI does most of the work, I should feel uncomfortable using it.'<br> CORRECTION: Professional tool use is not a measure of intellectual effort or moral worth. What matters is: (a) the output meets your professional standards, (b) it is disclosed appropriately, and (c) you take full responsibility for it. Noy & Zhang (2023) showed that AI-assisted professionals produced higher-quality outputs — quality, not effort, is the relevant standard. |
+| * MISCONCEPTION: 'A task that took longer with AI than without AI means AI is not useful for that task.' <br> CORRECTION: Dell'Acqua et al. (2023) note that productivity gains emerge after participants develop prompting fluency. First-attempt AI-assisted workflows typically take longer than habitual unassisted workflows. Factor in learning curve costs when evaluating your first attempt. |
 | * MISCONCEPTION: 'AI-generated content is the AI's responsibility, not mine.' <br> CORRECTION: All institutional outputs bear the full responsibility of the person who authorized and submitted them. AI is a tool. You are responsible for any output that carries your name or institutional affiliation.|
 
 | Best Practices |
