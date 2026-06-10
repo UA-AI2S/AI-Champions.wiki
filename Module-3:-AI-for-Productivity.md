@@ -168,6 +168,235 @@ referencing at least one Dell'Acqua et al. concept (jagged frontier, centaur/cyb
 
 </details>
 
+
+### Task 2: AI-Assisted Task Completion with Full Documentation [90 min]
+<table>
+<tr>
+    <td><b>Purpose</b></td>
+    <td>Generate documented, first-hand evidence of how AI changes your workflow
+for a real professional task — including where it adds value and where human
+judgment and correction remain essential.</td>
+</tr>
+</table>
+
+<details>
+  <summary>Click here to expand the text box</summary>
+
+**Step-by-step instructions:** <br>
+1. Select one of your top candidates from Task 1. Confirm data sensitivity is Low or Medium — if High, choose a different task.
+2. Record your normal (unassisted) completion time for this task type from memory.
+3. Complete the task using your chosen AI tool. Document EVERY prompt in sequence in the log below.
+4. For each prompt, record the output (summarized) and the edits you made — specifically WHAT you changed and WHY.
+5. After completion, record actual time spent and rate output quality vs. your typical unassisted quality (1–5).
+6. Complete the Disclosure Decision box: Would you disclose AI use in this output? To whom? How? Reference your institution's policy by name.
+7. Save both the raw AI output and your final edited version as separate documents.
+
+**Task Completion Log:** <br>
+| Task description (specific — not 'email' but the exact type, audience, and purpose): |
+| :-- |
+|  <br>   |
+|  <br>   |
+
+| Tool(s) used. Data sensitivity confirmed: Low / Medium: |
+| :-- |
+|  <br>   |
+
+
+| Normal time for this task (from memory): ___. Actual time this session: ___ |
+| :-- |
+|  <br>   |
+
+| PROMPT SEQUENCE — add rows for each prompt used: |
+| :-- |
+|  <br>   |
+
+| Guidance Hints |
+| :-- |
+| * Document EVERY prompt, including failed or abandoned ones. The failed prompts are where the most learning happens — a prompt that produced an unusable output, followed by your diagnostic reasoning, is the most valuable entry in your log. |
+| * The 'edits made' column is the most important. What you changed in the AI output reveals what the model got wrong or what it failed to capture about YOUR specific context, voice, or standards. If you made no edits, either the output was genuinely excellent or you accepted it too quickly — both conclusions deserve a sentence of reasoning. |
+| * The 90-minute budget is intentional. This is not a speed exercise. Thorough documentation of a single task is more valuable than rushed documentation of two tasks. |
+| * Reference your institution's AI use policy by name in the Disclosure Decision section. If your institution has no policy, write 'No current institutional policy exists' — this is itself a finding that AI Champions need to document and potentially address. |
+
+| Common Misconceptions to Avoid |
+| :-- |
+| * MISCONCEPTION: 'If AI does most of the work, I should feel uncomfortable using it.'<br> CORRECTION: Professional tool use is not a measure of intellectual effort or moral worth. What matters is: (a) the output meets your professional standards, (b) it is disclosed appropriately, and (c) you take full responsibility for it. Noy & Zhang (2023) showed that AI-
+assisted professionals produced higher-quality outputs — quality, not effort, is the relevant standard. |
+| * MISCONCEPTION: 'A task that took longer with AI than without AI means AI is not useful for that task.' <br> CORRECTION: Dell'Acqua et al. (2023) note that productivity gains emerge after participants develop prompting fluency. First-attempt AI-assisted workflows typically take
+longer than habitual unassisted workflows. Factor in learning curve costs when evaluating your first attempt. |
+| * MISCONCEPTION: 'AI-generated content is the AI's responsibility, not mine.' <br> CORRECTION: All institutional outputs bear the full responsibility of the person who authorized and submitted them. AI is a tool. You are responsible for any output that carries your name or institutional affiliation.|
+
+| Best Practices |
+| :-- |
+| * Save both the raw AI output and your final edited version. The before-and-after comparison is your primary evidence artifact for this module's self-assessment and is referenced in the Module 6 initiative design.|
+| * Run the task for real — not a simulated version. Simulated tasks underestimate workflow complexity and produce different cognitive engagement than real professional stakes. |
+
+</details>
+
+
+### Task 3: Academic Integrity Scenario Analysis [30 min]
+<table>
+<tr>
+    <td><b>Purpose</b></td>
+    <td>Apply disclosure reasoning to four contested AI use scenarios using policy
+frameworks — developing the judgment needed to advise colleagues on
+appropriate AI use in professional university contexts.</td>
+</tr>
+</table>
+
+<details>
+  <summary>Click here to expand the text box</summary>
+
+**Step-by-step instructions:** <br>
+1.  Open the four scenarios from the Module 3 course platform resource.
+2. For each scenario, write your verdict in the form below BEFORE discussing with peers.
+3. Reference at least one named policy source per verdict (your institution's policy, AAU 2023 statement, or IEEE/ACM ethical use guidelines).
+4. Note where your institution's policy is silent on the scenario — gaps are important findings for AI Champions.
+
+**Scenario Verdict Form:** <br>
+| Scenario | Appropriate? Y/N/Depends | Disclose? Y/N | To whom | Policy cited | 1-sentence reasoning |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+|  <br> |  |  |  |  |  |
+|  <br> |  |  |  |  |  |
+|  <br> |  |  |  |  |  |
+|  <br> |  |  |  |  |  |
+
+| Guidance Hints |
+| :-- |
+| * Each scenario is deliberately ambiguous. There are no single correct verdicts. The goal is reasoned judgment under uncertainty, not rule application. The quality of your reasoning and the specificity of your policy citation matter more than the verdict itself.|
+| * Distinguish between 'ethically questionable' and 'policy-violating.' These are not the same. Something can violate no current policy while still being ethically problematic (e.g., AI-drafted personalized feedback presented as wholly the author's own voice). Conversely, a policy can prohibit things that are ethically defensible.|
+| * For scenarios involving student data: always ask whether the data was de-identified before AI processing, whether the tool was institutionally approved for data of that type, and whether FERPA obligations are met. These three questions apply regardless of policy statement clarity. |
+| *  When 'To whom' is unclear, think about who has a reasonable interest in knowing AI was involved: the recipient (if accuracy is important to them), the institution (if professional accountability is at stake), or the student (if the output directly affects them).|
+
+| Common Misconceptions to Avoid |
+| :-- |
+| * MISCONCEPTION: 'Disclosure is only required when AI writes the whole thing.'<br> CORRECTION: Most emerging institutional and professional norms require disclosure of substantive AI assistance regardless of proportion. The relevant question is: Would a reasonable person — knowing AI was used — evaluate this output differently? If yes, disclosure is appropriate.|
+| * MISCONCEPTION: 'If my institution has no AI policy, any use is implicitly permitted.'<br> CORRECTION: Absence of policy is not permission. FERPA, HIPAA, professional ethical norms, and general standards of honesty apply regardless of whether your institution has published an AI-specific policy. |
+| * MISCONCEPTION: 'Disclosing AI use will damage my professional reputation.' <br> CORRECTION: The reputational risk is moving in the other direction: as AI detection practices improve and norms solidify, undisclosed AI use in professional contexts carries increasing reputational risk. Proactive transparency is the norm for AI Champions.|
+
+| Best practices |
+| :-- |
+|  * Write your verdict before discussing with peers. The peer exchange is most valuable when your initial positions differ and you must articulate the source of the disagreement — not when you pre-align to avoid conflict.| 
+| * If your reasoning for two scenarios contradicts each other (you apply different standards to formally similar cases), examine that inconsistency. It usually reveals an unarticulated value difference worth surfacing.|
+
+
+</details>
+
+### Task 4: Personal AI Workflow Sketch [30 min]
+<table>
+<tr>
+    <td><b>Purpose</b></td>
+    <td>Translate Task 2's documented AI-assisted task completion into a reusable,
+communicable workflow design — the foundation for the Module 6 initiative
+canvas.</td>
+</tr>
+</table>
+
+<details>
+  <summary>Click here to expand the text box</summary>
+
+**Step-by-step instructions:** <br>
+1. Using your Task 2 documentation as source material, complete the seven-box workflow canvas below.
+2. Each box represents one decision point in your workflow. Be specific — name the tool, the data type, the check.
+3. Identify at least ONE step where human verification is non-negotiable, regardless of AI output quality.
+4. Add a brief note on the 'centaur vs. cyborg' style (Dell'Acqua et al.) that best describes your workflow.
+
+
+**AI Workflow Canvas — complete all seven boxes:** <br>
+| BOX 1 — Task entry point: What triggers this workflow? What is the desired output? |
+| :-- |
+| <br> |
+| <br> | 
+
+| BOX 2 — Data inputs: What information goes in? Data sensitivity classification (Low/Med/High): |
+| :-- |
+| <br> |
+| <br> | 
+
+| BOX 3 — AI tool selected + rationale: Why this tool for this task? Is it institutionally approved? |
+| :-- |
+| <br> |
+| <br> | 
+
+| BOX 4 — Prompt strategy: What prompting approach (zero-shot, few-shot, CoT)? Role specification? |
+| :-- |
+| <br> |
+| <br> | 
+
+| BOX 5 — AI output review checkpoint: What specifically do you check? For accuracy? Tone? Bias? Completeness? |
+| :-- |
+| <br> |
+| <br> | 
+
+| BOX 6 — Human verification step (REQUIRED): What human action confirms quality before the output is used? |
+| :-- |
+| <br> |
+| <br> | 
+
+| BOX 7 — Output + disclosure decision: Format, destination, and disclosure action (if any): |
+| :-- |
+| <br> |
+| <br> | 
+
+| Guidance Hints |
+| :-- |
+| * BOX 6 is where most first-draft workflows are weakest. 'Re-reading the output' is not a verification step — it is a fluency check. A verification step involves checking a specific claim against an external source, having a colleague review, or running a structured checklist. |
+| * The 'centaur' style (Dell'Acqua et al.) means division of labor: you handle frontier-outside steps (complex judgment, relationship elements), AI handles frontier-inside steps (drafting structure,formatting, information assembly). The 'cyborg' style means deeper integration — AI embedded throughout. Note which applies to your workflow. |
+
+| Common Misconceptions to Avoid |
+| :-- |
+| * MISCONCEPTION: 'A workflow that includes AI is automatically an AI workflow.' <br> CORRECTION: The workflow canvas is about intentional design — where AI sits, what it touches, and what remains human-controlled. Most good AI-integrated workflows are hybrids where AI handles specific steps and humans handle others. The design matters more than the proportion of AI involvement. |
+
+| Best Practices |
+| :-- |
+| * Photograph or export your completed canvas. You will reference it in Module 6's Initiative Design task, where you will design an AI adoption workflow for colleagues.|
+
+</details>
+
+***
+
+## Peer Participation Guide & Self-Assessment Rubric
+
+
+<details>
+  <summary>Click here to expand the text box</summary>
+
+### Peer Participation Guide
+
+**What to post in the course forum:**<br>
+Post one concrete finding from your Task 2 Completion Log: what did AI do well, what did it get
+wrong, and what specific edit you made to correct or improve it. Do not include the full
+document — one specific example is enough.
+
+**How to respond to peers:**<br>
+Read your peer's finding and respond with one sentence that connects their experience to either
+Noy & Zhang (2023) or Dell'Acqua et al. (2023). For example: 'Your experience with [specific
+finding] illustrates the jagged frontier concept — [specific connection].'
+
+**Discussion prompts to deepen the conversation:** <br>
+* Looking at your Workflow Audit matrix: did your highest data-sensitivity tasks also have
+high AI integration potential? What does that tension mean for your institution?
+* Did your Task 2 documentation show you operating as a 'centaur' or a 'cyborg'
+(Dell'Acqua et al.)? Which style do you think is more appropriate for your professional
+context — and why?
+*In your Scenario Analysis, did you find any scenario where your institution's current
+policy was clearly silent? What would you need a policy to say to make that scenario
+navigable?
+
+**Forum etiquette for this module:**<br>
+* Do not share full documents from Task 2 in the forum — they may contain institutional or
+sensitive content. Share specific, anonymized examples only.
+* When connecting a peer's experience to a paper's finding, cite the paper specifically
+(author, year, concept name) rather than paraphrasing vaguely. This models the
+reference practice AI Champions use.
+
+### Self-Assessment Rubric
+Score yourself honestly after completing all tasks. Bring unresolved low scores to the next
+synchronous session.
+
+<p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/SelfAssessmentRubric_Module3.png" width=800>
+
+</details>
+
 ***
 
 Created: 06/10/2026 (C. Lizárraga) <br>
