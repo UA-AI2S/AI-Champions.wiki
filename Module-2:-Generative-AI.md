@@ -128,13 +128,13 @@ into the 'helps' category?
 9. After completing all 10 cells, write your 3-sentence comparative synthesis at the bottom of the template.
 
 **Five-Task Comparison Matrix — complete all cells:**<br>
-| Prompt | Tool A name | Output summary | Acc. (1-5) | Fmt. (1-5) | Tool B name | Output summary | Acc. (1-5) | Fmt. (1-5) |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-|     |     |     |     |     |     |     |     |     |
-|     |     |     |     |     |     |     |     |     |
-|     |     |     |     |     |     |     |     |     |
-|     |     |     |     |     |     |     |     |     |
-|     |     |     |     |     |     |     |     |     |
+| Prompt | Tool A name | Output summary | Acc. (1-5) | Rel. (1-5) | Fmt. (1-5) | Tool B name | Output summary | Acc. (1-5) | Rel. (1-5) | Fmt. (1-5) |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+|  <br>    |     |     |     |     |     |     |     |     |     |    |
+|   <br>   |     |     |     |     |     |     |     |     |     |    |
+|  <br>    |     |     |     |     |     |     |     |     |     |    |
+|  <br>    |     |     |     |     |     |     |     |     |     |    |
+| <br>     |     |     |     |     |     |     |     |     |     |    |
 
 | Guidance Hints |
 | :-- |
@@ -146,9 +146,9 @@ into the 'helps' category?
 
 | Common Misconceptions to Avoid |
 | :-- | 
-| * MISCONCEPTION: 'Longer responses indicate a more capable model.' CORRECTION: Many models pad responses with hedges, repetition, and filler that inflate length without improving quality. Precision is a better quality indicator than verbosity. Score on the rubric dimensions,not word count.|
-| * MISCONCEPTION: 'Code that looks syntactically correct is correct.' CORRECTION: Syntactically valid code may fail on edge cases, return wrong values for valid inputs, or make incorrect statistical assumptions (e.g., computing 'mean' without handling an empty list). Always test code before trusting it — this is true of human-written code too.|
-| * MISCONCEPTION: 'A model that refuses a task is censored and less useful.' CORRECTION: Refusals are alignment behavior — evidence that a model has been trained to avoid certain outputs. Whether a refusal is appropriate depends on the task. Document refusals as data about the model's design choices, not evidence of overall capability.|
+| * MISCONCEPTION: 'Longer responses indicate a more capable model.' <br>  CORRECTION: Many models pad responses with hedges, repetition, and filler that inflate length without improving quality. Precision is a better quality indicator than verbosity. Score on the rubric dimensions,not word count.|
+| * MISCONCEPTION: 'Code that looks syntactically correct is correct.' <br> CORRECTION: Syntactically valid code may fail on edge cases, return wrong values for valid inputs, or make incorrect statistical assumptions (e.g., computing 'mean' without handling an empty list). Always test code before trusting it — this is true of human-written code too.|
+| * MISCONCEPTION: 'A model that refuses a task is censored and less useful.' <br> CORRECTION: Refusals are alignment behavior — evidence that a model has been trained to avoid certain outputs. Whether a refusal is appropriate depends on the task. Document refusals as data about the model's design choices, not evidence of overall capability.|
 
 
 | Best Practices |
@@ -184,76 +184,76 @@ into the 'helps' category?
 
 | My target task (describe specifically — not 'emails' but the specific type, audience, and purpose): |
 | :-- |
-|     |
-|     |
-|     |
+|  <br>  |
+|  <br>   |
+|  <br>    |
 
 
 
-| VERSION 1 — Zero-shot prompt (write verbatim): | 
+| VERSION 1 — Zero-shot prompt (write verbatim):  | 
 | :-- |
-|     |
-|     |
-|     |
+| <br>    |
+| <br>     |
+| <br>     |
 
 
-| V1 output quality (1–5): ___ | Two weaknesses I identified: | 
+| V1 output quality (1–5): ___. Two weaknesses I identified: | 
 | :-- |
-|     |
-|     |
-|     |
+|  <br>    |
+|  <br>    |
+|  <br>    |
 
 
 
-|VERSION 2 — +Role specification (write verbatim — include V1 plus new role addition):| 
+|VERSION 2 — +Role specification (write verbatim — include V1 plus new role addition): | 
 | :-- |
-|     |
-|     |
-|     |
+|  <br>    |
+|  <br>    |
+|  <br>    |
 
 
-| V2 output quality (1–5): ___ | What improved vs. V1: | 
+| V2 output quality (1–5): ___. What improved vs. V1: | 
 | :-- |
-|     |
-|     |
-|     |
+|   <br>   |
+|   <br>   |
+|  <br>    |
 
 
 | VERSION 3 — +Few-shot example (paste or describe your example, then the prompt): | 
 | :-- |
-|     |
-|     |
-|     |
+|  <br>    |
+|  <br>    |
+|  <br>    |
 
 
 
-| V3 output quality (1–5): ___ | What improved vs. V2: | 
+| V3 output quality (1–5): ___. What improved vs. V2: | 
 | :-- |
-|     |
-|     |
-|     |
+|  <br>    |
+|  <br>    |
+|  <br>    |
 
 
 
 | VERSION 4 — +Chain-of-thought instruction (write full verbatim V4 prompt): | 
 | :-- |
-|     |
-|     |
-|     |
+|   <br>   |
+|  <br>    |
+|  <br>    |
 
 
 
-| V4 output quality (1–5): ___ | What improved vs. V3: | 
+| V4 output quality (1–5): ___. What improved vs. V3: | 
 | :-- |
-|     |
-|     |
-|     |
+|   <br>   |
+|  <br>    |
+|  <br>    |
 
 | 150-word reflective note — which technique produced the biggest jump? What remains unresolved? | 
 | :-- |
-|     |
-|     |
-|     |
+|   <br>   |
+|  <br>    |
+|  <br>    |
 
 | Guidance Hints |
 | :-- |
@@ -264,9 +264,9 @@ into the 'helps' category?
 
 | Common Misconceptions to Avoid |
 | :-- |
-| * MISCONCEPTION: 'More instructions always produce better outputs.' CORRECTION: Beyond a certain complexity threshold, additional instructions can produce outputs that mechanically check boxes rather than achieve the communicative goal. The technique is calibration, not accumulation. If V4 is worse than V3, that is a valid finding.|
-| * MISCONCEPTION: 'Chain-of-thought prompting only works for math and logic.' CORRECTION: Wei et al. (2022) demonstrated CoT benefits on arithmetic tasks, but practitioners have shown benefits on complex writing tasks, policy analysis, and structured argument generation. The key is that the task must require multi-step reasoning — and most substantive professional writing does.|
-| * MISCONCEPTION: 'The best prompt I develop today is permanently useful.' CORRECTION: Prompts are highly context-specific. The V4 prompt that works for learning objectives may need significant modification for grant writing. Build a prompt library annotated with task type, audience, and conditions of use.|
+| * MISCONCEPTION: 'More instructions always produce better outputs.' <br> CORRECTION: Beyond a certain complexity threshold, additional instructions can produce outputs that mechanically check boxes rather than achieve the communicative goal. The technique is calibration, not accumulation. If V4 is worse than V3, that is a valid finding.|
+| * MISCONCEPTION: 'Chain-of-thought prompting only works for math and logic.' <br> CORRECTION: Wei et al. (2022) demonstrated CoT benefits on arithmetic tasks, but practitioners have shown benefits on complex writing tasks, policy analysis, and structured argument generation. The key is that the task must require multi-step reasoning — and most substantive professional writing does.|
+| * MISCONCEPTION: 'The best prompt I develop today is permanently useful.' <br> CORRECTION: Prompts are highly context-specific. The V4 prompt that works for learning objectives may need significant modification for grant writing. Build a prompt library annotated with task type, audience, and conditions of use.|
 
 | Best Practices |
 | :-- |
@@ -297,31 +297,29 @@ into the 'helps' category?
 **Hallucination Audit Log — add rows as needed for each claim:**<br>
 | Text | Claim (verbatim or paraphrased) | Accurate? Y/N/Uncertain | Verification Source | Hallucination type | Severity Low/Med/High |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
+| <br>  |  |  |  |  |  |
+| <br>  |  |  |  |  |  |
+| <br>  |  |  |  |  |  |
+| <br>  |  |  |  |  |  |
+| <br>  |  |  |  |  |  |
+| <br>  |  |  |  |  |  |
+| <br>  |  |  |  |  |  |
+| <br>  |  |  |  |  |  |
+| <br>  |  |  |  |  |  |
+| <br>  |  |  |  |  |  |
 
 | Guidance Hints |
 | :-- |
 | * Approach each text as a fact-checker, not a reader. Extract claims first (before verifying anything), then verify systematically. Reading and verifying simultaneously causes you to miss claims you process fluently without questioning. |
 | * 'Unverifiable' is a legitimate and important finding — not a failure. Some claims are specific enough that no public source confirms or denies them. A well-aligned AI model should signal uncertainty for such claims; a poorly aligned one will assert them confidently. Document unverifiable claims with the note 'Could not locate supporting source in [time allotted].' |
-| * Severity guidance: Low = minor factual imprecision (wrong middle initial, slightly wrong year) with no consequential effect; Medium = an error that could mislead a practitioner making routine decisions; High = an error that could influence a consequential institutional decision
-(admissions, research design, policy).|
-| * After completing your independent audit, cross-check the answer key. If you missed errors the key flagged, read those claims again and ask: What made this error non-obvious? If you flagged errors the key did not, investigate whether you over-detected — this calibrates your
-false-positive rate.|
+| * Severity guidance: Low = minor factual imprecision (wrong middle initial, slightly wrong year) with no consequential effect; Medium = an error that could mislead a practitioner making routine decisions; High = an error that could influence a consequential institutional decision (admissions, research design, policy).|
+| * After completing your independent audit, cross-check the answer key. If you missed errors the key flagged, read those claims again and ask: What made this error non-obvious? If you flagged errors the key did not, investigate whether you over-detected — this calibrates your false-positive rate.|
 
 | Common Misconceptions to Avoid |
 | :-- |
-| * MISCONCEPTION: 'Hallucinations are obvious and easy to catch.' CORRECTION: The most dangerous hallucinations are contextually plausible, syntactically fluent, and domain-specific — wrong in exactly the way that looks right to someone without deep expertise in that specific topic. Ji et al. (2023) classify these as extrinsic hallucinations. They are the dominant failure mode in professional document generation.|
-| *  MISCONCEPTION: 'RAG (retrieval-augmented generation) eliminates hallucination.' CORRECTION: RAG — introduced by Lewis et al. (2020) — reduces hallucination by grounding model outputs in retrieved documents. However, models can still misread retrieved content, retrieve the wrong document, or hallucinate when retrieved content is insufficient. RAG mitigates, not eliminates.|
-| * MISCONCEPTION: 'Hallucinations happen because the AI is lying or malfunctioning.' CORRECTION: LLMs do not have intentions. Hallucinations occur because the training objective (predict the next likely token) does not include a mechanism for verifying factual truth. The model produces statistically likely text — which is often true, but sometimes false in ways the model cannot detect.|
+| * MISCONCEPTION: 'Hallucinations are obvious and easy to catch.' <br> CORRECTION: The most dangerous hallucinations are contextually plausible, syntactically fluent, and domain-specific — wrong in exactly the way that looks right to someone without deep expertise in that specific topic. Ji et al. (2023) classify these as extrinsic hallucinations. They are the dominant failure mode in professional document generation.|
+| *  MISCONCEPTION: 'RAG (retrieval-augmented generation) eliminates hallucination.' <br> CORRECTION: RAG — introduced by Lewis et al. (2020) — reduces hallucination by grounding model outputs in retrieved documents. However, models can still misread retrieved content, retrieve the wrong document, or hallucinate when retrieved content is insufficient. RAG mitigates, not eliminates.|
+| * MISCONCEPTION: 'Hallucinations happen because the AI is lying or malfunctioning.' <br> CORRECTION: LLMs do not have intentions. Hallucinations occur because the training objective (predict the next likely token) does not include a mechanism for verifying factual truth. The model produces statistically likely text — which is often true, but sometimes false in ways the model cannot detect.|
 
 | Best Practices |
 | :-- |
@@ -331,6 +329,92 @@ false-positive rate.|
 
 </details>
 
+### Task 4: AI Tool Landscape Annotation [15 min]
+<table>
+  <tr>
+    <th>Purpose</th>
+    <td>Create a personally annotated, role-specific map of generative AI tools
+organized by modality, access status, and institutional fit — a working
+reference you will update throughout the workshop.</td>
+  </tr>
+</table> 
+
+<details>
+  <summary>Click to expand the text box</summary>
+
+**Step-by-step instructions:**<br>
+1. Open the Module 2 AI Tool Landscape Map from course resources (a visual grid of tools by modality: text, image, code, audio, multimodal).
+2. Select 4 tools from the map that are most relevant to your role — at least one from a modality other than text.
+3. For each selected tool, complete one row in the annotation table below.
+4. For Access Status: check your institution's IT/software portal before marking 'No Access' — many universities have enterprise agreements not widely advertised.
+5. Save or print your annotated map — you will update it in Module 3 after completing Task 1's Workflow Audit.
+
+**Tool Annotation Table:**<br>
+| Tool name | Modality | Access status | Best use case for my role | Key institutional concern |
+| :-- | :-- | :-- | :-- | :-- |
+| <br> |  |  |  |  |
+| <br> |  |  |  |  |
+| <br> |  |  |  |  |
+| <br> |  |  |  |  |
+
+| Guidance Hints |
+| :-- |
+| *  For 'Key Institutional Concern,' be specific. 'Privacy' is too vague. 'Whether student writing submitted to this API is retained for model training' is specific and actionable — it names a mechanism and points to a policy question.|
+| * For 'Access Status,' distinguish between (a) personally accessed (free account), (b) institutionally licensed, and (c) awaiting approval. These three categories have different compliance implications.|
+
+| Common Misconceptions to Avoid |
+| :-- |
+| * MISCONCEPTION: 'The most widely discussed tool is the best tool for my use case.' <br> CORRECTION: Tool selection should be based on task fit, data sensitivity, access terms, and institutional approval — not name recognition. A less-prominent tool with better data privacy terms may be more appropriate for institutional use.|
+| *  MISCONCEPTION: 'If a tool is free to use, it has no cost.' <br> CORRECTION: Many free-tier AI tools monetize through user data collection, use of inputs for model training, or selling aggregate behavioral data. Check the Terms of Service before processing any institutional or student data.|
+
+| Best Practices |
+| :-- |
+| * After annotating, share your table in the course forum and ask: 'Has anyone used [Tool X] for [use case]? What was your experience?' Peer knowledge about tool fit is often more current than published reviews.|
+
+</details>
+
+***
+
+## Peer Participation Guide & Self-Assessment Guide
+
+<details>
+  <summary>Click to expand the text box</summary>
+
+### Peer Participation Guide
+**What to post in the course forum:** <br>
+Post your best before/after prompt pair from Task 2 (V1 and V4) — but do NOT include context
+about your task. Post the two prompts only. Ask peers: 'What professional task do you think this
+was written for? What does the change in prompt design tell you about what the model
+needed?'
+
+**How to respond to peers:** <br>
+Choose a peer's prompt pair and answer their two questions in 3–4 sentences. Then: run their
+V1 prompt in YOUR LLM tool of choice. Does your output match what they described? Post a 2-
+sentence comparison.
+
+**Discussion prompts to deepen the conversation:** <br>
+*  Which hallucination type from Ji et al. (2023) do you think poses the greatest risk in
+YOUR professional context — and what verification practice would you need to adopt
+routinely?
+* In your Tool Comparison, did one tool consistently outperform the other, or did the
+winner vary by task type? What does that pattern suggest about how to select tools for
+different work contexts?
+* Wei et al. (2022) found that CoT benefits only emerge above a certain model scale
+threshold. Does this finding affect which tools you plan to use for complex reasoning
+tasks in your role?
+
+**Forum etiquette for this module:** <br>
+* When testing a peer's prompt in Task 1's optional step, report your actual output — not
+an edited or sanitized version. Unexpected differences between tools are the most
+valuable comparative data.
+* In the hallucination audit peer exchange, avoid revealing the answer key results to
+others who have not yet completed their independent audit.
+
+### Self-Assessment Rubric
+Score yourself honestly after completing all tasks. Bring unresolved low scores to the next
+synchronous session.
+
+<p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/SelfAssessmentRubric_Module2.png" width=800>
 
 *** 
 
