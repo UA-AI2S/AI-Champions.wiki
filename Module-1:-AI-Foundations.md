@@ -334,7 +334,12 @@ Module 6 capstone.</td>
 
 ***
 
-## Peer Participation Guide
+## Peer Participation Guide & Self-Assessment Rubric
+
+<details>
+  <summary>Click to expand the text box</summary>
+
+
 **What to post in the course forum:**<br>
 Post your concept map as an image to the Module 1 forum thread. In your caption (2–3 sentences): (1) Identify the one connection you were most uncertain about and explain why. (2) Name the node whose definition was hardest to write in your own words.
 
@@ -351,16 +356,17 @@ Find a peer's map where at least one connection differs from yours. Leave a resp
 * Respond to at least one peer whose professional role differs from yours. Cross-role perspectives are the highest-value exchanges in this workshop.
 * Questions are more valuable contributions than agreements. 'What do you mean by...' and 'How did you decide...' deepen learning; 'I agree!' does not.
 
-## Self-Assessment Rubric
+### Self-Assessment Rubric
 Score yourself honestly after completing all tasks. Bring unresolved low scores to the next synchronous session.
 
 <p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/Self-AssessmentRubric_Module1.png" width=800>
 
+</details>
 
 ***
 
 Created: 05/27/2026 (C. Lizárraga) <br>
-Updated: 06/08/2026 (C. Lizárraga)
+Updated: 06/10/2026 (C. Lizárraga)
 
 
 
