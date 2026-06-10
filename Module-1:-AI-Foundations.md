@@ -146,11 +146,11 @@ questions) produces substantially better retention than passive reading</td>
 
 | Common Misconceptions to Avoid |
 | :-- |
-| * MISCONCEPTION: 'I need to understand the mathematics to understand AI.' CORRECTION: The Bommasani paper is written for a broad scientific audience including social scientists and policymakers. If a mathematical expression appears, read the surrounding prose — the
+| * MISCONCEPTION: 'I need to understand the mathematics to understand AI.' <br> CORRECTION: The Bommasani paper is written for a broad scientific audience including social scientists and policymakers. If a mathematical expression appears, read the surrounding prose — the
 conceptual argument is what this module requires. |
-| * MISCONCEPTION: 'Foundation models know things the way humans do.' CORRECTION: LLMs are trained to predict the next token in a text sequence given prior context. They produce text that statistically matches patterns in training data. This differs fundamentally from human
+| * MISCONCEPTION: 'Foundation models know things the way humans do.'  <br> CORRECTION: LLMs are trained to predict the next token in a text sequence given prior context. They produce text that statistically matches patterns in training data. This differs fundamentally from human
 knowledge, which involves conceptual understanding, embodied experience, and intentionality. The paper itself is careful about this distinction. |
-| * MISCONCEPTION: 'The AI Index is pro-AI marketing.' CORRECTION: The Stanford HAI AI Index documents AI harms, governance failures, and technical limitations alongside progress. Its 2024 edition includes chapters on AI safety incidents, misinformation, and economic displacement concerns. Engage with it critically — don't dismiss it as advocacy. |
+| * MISCONCEPTION: 'The AI Index is pro-AI marketing.'  <br> CORRECTION: The Stanford HAI AI Index documents AI harms, governance failures, and technical limitations alongside progress. Its 2024 edition includes chapters on AI safety incidents, misinformation, and economic displacement concerns. Engage with it critically — don't dismiss it as advocacy. |
  
 | Best Practices |
 | :-- |
@@ -203,9 +203,9 @@ Machine Learning, Deep Learning, Neural Network, Large Language Model (LLM), Gen
 
 | Common Misconceptions to Avoid |
 | :-- |
-| * MISCONCEPTION: 'Machine Learning = Artificial Intelligence.' CORRECTION: ML is a subset of AI. The relationship is AI ⊃ ML ⊃ Deep Learning. Symbolic AI (rule-based expert systems), search algorithms, and constraint satisfaction are AI without being ML. Your map should show ML inside AI, not as a synonym. |
-| * MISCONCEPTION: 'Neural Networks and Deep Learning are the same thing.' CORRECTION: Deep Learning uses neural networks with many hidden layers (hence 'deep'). A shallow neural network with one hidden layer is not 'deep learning.' The distinction matters for understanding why deep learning required the 2012 computational breakthrough (AlexNet) to become practically useful. |
-| * MISCONCEPTION: 'Generative AI is fundamentally new technology.' CORRECTION: The underlying techniques — neural networks, gradient descent, attention mechanisms — existed for years before 2020. What changed was primarily scale (more parameters, data, compute) and the instruction-tuning/RLHF methods that made models useful to non-technical users. The Transformer architecture (Vaswani et al., 2017) is the key technical inflection point. |
+| * MISCONCEPTION: 'Machine Learning = Artificial Intelligence.'  <br> CORRECTION: ML is a subset of AI. The relationship is AI ⊃ ML ⊃ Deep Learning. Symbolic AI (rule-based expert systems), search algorithms, and constraint satisfaction are AI without being ML. Your map should show ML inside AI, not as a synonym. |
+| * MISCONCEPTION: 'Neural Networks and Deep Learning are the same thing.'  <br> CORRECTION: Deep Learning uses neural networks with many hidden layers (hence 'deep'). A shallow neural network with one hidden layer is not 'deep learning.' The distinction matters for understanding why deep learning required the 2012 computational breakthrough (AlexNet) to become practically useful. |
+| * MISCONCEPTION: 'Generative AI is fundamentally new technology.'  <br> CORRECTION: The underlying techniques — neural networks, gradient descent, attention mechanisms — existed for years before 2020. What changed was primarily scale (more parameters, data, compute) and the instruction-tuning/RLHF methods that made models useful to non-technical users. The Transformer architecture (Vaswani et al., 2017) is the key technical inflection point. |
 
 | Best Practices |
 | :-- |
@@ -261,9 +261,9 @@ in your Observation column.
 
 | Common Misconceptions to Avoid |
 | :-- |
-| * MISCONCEPTION: 'A confident-sounding response is probably accurate.' CORRECTION: Fluency and accuracy are independent in LLMs. Models can produce syntactically perfect, contextually plausible text that is factually wrong. This is the hallucination problem. Ji et al. (2023) provide the definitive taxonomy — you will study it in Module 2. |
-| * MISCONCEPTION: 'If the math is wrong, the tool is useless for my work.' CORRECTION: Arithmetic is one domain where LLMs are genuinely weaker than specialized tools (a calculator, Python, Wolfram Alpha). The appropriate response is to use the right tool for each task type. Weak arithmetic does not generalize to weak performance on tasks like summarization, drafting, or explanation.|
-| * MISCONCEPTION: 'One exploration session tells me what AI can do.' CORRECTION: Your five-prompt session is a structured baseline, not a comprehensive capability assessment. Model performance varies by domain, by prompt phrasing, and by model version. Module 2 provides a more systematic multi-tool comparison framework.|
+| * MISCONCEPTION: 'A confident-sounding response is probably accurate.'  <br>  CORRECTION: Fluency and accuracy are independent in LLMs. Models can produce syntactically perfect, contextually plausible text that is factually wrong. This is the hallucination problem. Ji et al. (2023) provide the definitive taxonomy — you will study it in Module 2. |
+| * MISCONCEPTION: 'If the math is wrong, the tool is useless for my work.'  <br> CORRECTION: Arithmetic is one domain where LLMs are genuinely weaker than specialized tools (a calculator, Python, Wolfram Alpha). The appropriate response is to use the right tool for each task type. Weak arithmetic does not generalize to weak performance on tasks like summarization, drafting, or explanation.|
+| * MISCONCEPTION: 'One exploration session tells me what AI can do.'  <br> CORRECTION: Your five-prompt session is a structured baseline, not a comprehensive capability assessment. Model performance varies by domain, by prompt phrasing, and by model version. Module 2 provides a more systematic multi-tool comparison framework.|
 
 
 | Best Practices |
@@ -324,8 +324,8 @@ Module 6 capstone.</td>
 
 | Common Misconceptions to Avoid |
 | :-- |
-| * MISCONCEPTION: 'I should wait until I understand AI better to write a reflection.' CORRECTION: Reflection captures your learning state at this moment. Uncertainty expressed clearly ('I'm not sure whether...') is more analytically valuable than false confidence. Module 6 asks you to trace how your thinking evolved — the Week 1 journal is the baseline for that. |
-| * MISCONCEPTION: 'This is just a personal exercise — it doesn't matter much.' CORRECTION: The Reflection Journal is the longitudinal thread connecting all six modules. Vague Week 1 entries make the Module 6 concept map revision and self-assessment substantially less meaningful. |
+| * MISCONCEPTION: 'I should wait until I understand AI better to write a reflection.'  <br>  CORRECTION: Reflection captures your learning state at this moment. Uncertainty expressed clearly ('I'm not sure whether...') is more analytically valuable than false confidence. Module 6 asks you to trace how your thinking evolved — the Week 1 journal is the baseline for that. |
+| * MISCONCEPTION: 'This is just a personal exercise — it doesn't matter much.'  <br>  CORRECTION: The Reflection Journal is the longitudinal thread connecting all six modules. Vague Week 1 entries make the Module 6 concept map revision and self-assessment substantially less meaningful. |
 
 | Best Practices |
 | :-- |
