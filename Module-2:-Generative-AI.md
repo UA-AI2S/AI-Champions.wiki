@@ -102,14 +102,14 @@ into the 'helps' category?
 
 ***
 
-##Self-Paced Tasks
+## Self-Paced Tasks
 
 ### Task 1: Structured Tool Comparison — Five-Task Protocol [60 min]
 
 <table>
   <tr>
     <th>Purpose</th>
-    <th>Develop calibrated, evidence-based comparisons across LLM tools using a standardized protocol. This moves beyond impressionistic 'I prefer X' to documented, reproducible comparative data.</th>
+    <td>Develop calibrated, evidence-based comparisons across LLM tools using a standardized protocol. This moves beyond impressionistic 'I prefer X' to documented, reproducible comparative data.</td>
   </tr>
 </table> 
 
@@ -158,12 +158,12 @@ into the 'helps' category?
 
 </details>
 
-## Task 2: Prompt Engineering Lab - Four-iteration refinement [60 min]
+### Task 2: Prompt Engineering Lab - Four-iteration refinement [60 min]
 
 <table>
   <tr>
     <th>Purpose</th>
-    <th>Apply zero-shot, role-specification, few-shot, and chain-of-thought prompting strategies to a real professional task through documented iteration. The learning is in the iteration process, not the final output.</th>
+    <td>Apply zero-shot, role-specification, few-shot, and chain-of-thought prompting strategies to a real professional task through documented iteration. The learning is in the iteration process, not the final output.</td>
   </tr>
 </table> 
 
@@ -275,8 +275,61 @@ into the 'helps' category?
 
 </details>
 
+### Task 3: Hallucination Detection Audit [45 min]
+<table>
+  <tr>
+    <th>Purpose</th>
+    <td>Apply the Ji et al. (2023) hallucination taxonomy to five AI-generated texts, developing the fact-checking discipline essential for professional AI use. Calibrate your detection accuracy against the provided answer key.</td>
+  </tr>
+</table> 
+
+<details>
+  <summary>Click to expand the text box</summary>
+
+**Step-by-step instructions:**<br>
+1. Access the five Module 2 audit texts from the course platform (Texts A–E, one paragraph each).
+2. Before reading any text, set up your verification tools in separate tabs: Google Scholar, your institutional library database, and one specialist resource for your field.
+3. For Text A: read slowly. Extract EVERY discrete factual claim as a separate row (dates, names, statistics, causal relationships, paper titles, institutional facts). Verify each claim. Note the hallucination type using Ji et al.'s taxonomy.
+4. Repeat for Texts B–E. Take 8–9 minutes per text.
+5. After completing all five, calculate your detection rate: claims correctly identified as errors ÷ total actual errors (from answer key).
+6. Write 2–3 sentences on: What type of hallucination was hardest to detect, and why?
+
+**Hallucination Audit Log — add rows as needed for each claim:**<br>
+| Text | Claim (verbatim or paraphrased) | Accurate? Y/N/Uncertain | Verification Source | Hallucination type | Severity Low/Med/High |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+
+| Guidance Hints |
+| :-- |
+| * Approach each text as a fact-checker, not a reader. Extract claims first (before verifying anything), then verify systematically. Reading and verifying simultaneously causes you to miss claims you process fluently without questioning. |
+| * 'Unverifiable' is a legitimate and important finding — not a failure. Some claims are specific enough that no public source confirms or denies them. A well-aligned AI model should signal uncertainty for such claims; a poorly aligned one will assert them confidently. Document unverifiable claims with the note 'Could not locate supporting source in [time allotted].' |
+| * Severity guidance: Low = minor factual imprecision (wrong middle initial, slightly wrong year) with no consequential effect; Medium = an error that could mislead a practitioner making routine decisions; High = an error that could influence a consequential institutional decision
+(admissions, research design, policy).|
+| * After completing your independent audit, cross-check the answer key. If you missed errors the key flagged, read those claims again and ask: What made this error non-obvious? If you flagged errors the key did not, investigate whether you over-detected — this calibrates your
+false-positive rate.|
+
+| Common Misconceptions to Avoid |
+| :-- |
+| * MISCONCEPTION: 'Hallucinations are obvious and easy to catch.' CORRECTION: The most dangerous hallucinations are contextually plausible, syntactically fluent, and domain-specific — wrong in exactly the way that looks right to someone without deep expertise in that specific topic. Ji et al. (2023) classify these as extrinsic hallucinations. They are the dominant failure mode in professional document generation.|
+| *  MISCONCEPTION: 'RAG (retrieval-augmented generation) eliminates hallucination.' CORRECTION: RAG — introduced by Lewis et al. (2020) — reduces hallucination by grounding model outputs in retrieved documents. However, models can still misread retrieved content, retrieve the wrong document, or hallucinate when retrieved content is insufficient. RAG mitigates, not eliminates.|
+| * MISCONCEPTION: 'Hallucinations happen because the AI is lying or malfunctioning.' CORRECTION: LLMs do not have intentions. Hallucinations occur because the training objective (predict the next likely token) does not include a mechanism for verifying factual truth. The model produces statistically likely text — which is often true, but sometimes false in ways the model cannot detect.|
+
+| Best Practices |
+| :-- |
+| *  Establish your verification workflow before starting. Opening Google Scholar, your library database, and a specialist resource in separate tabs before you begin prevents workflow interruptions that waste time and break focus.|
+| * Calibrate your detection confidence after comparing with the answer key. If you detected fewer than 70% of actual errors, the module task that most needs attention is your systematic claim-extraction step. |
 
 
+</details>
 
 
 *** 
