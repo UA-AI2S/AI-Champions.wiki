@@ -332,6 +332,8 @@ Module 6 capstone.</td>
 | * Write continuously for 25 minutes without stopping to edit. Editing interrupts generative thinking. Reserve the final 5 minutes for one pass of re-reading. |
 | * Use first person and be concrete. 'I discovered...' and 'In my role as [specific role]...' produce more useful reflections than 'One might observe that AI...' |
 
+</details>
+
 ***
 
 ## Peer Participation Guide & Self-Assessment Rubric
@@ -339,6 +341,7 @@ Module 6 capstone.</td>
 <details>
   <summary>Click to expand the text box</summary>
 
+### Peer Participation Guide
 
 **What to post in the course forum:**<br>
 Post your concept map as an image to the Module 1 forum thread. In your caption (2–3 sentences): (1) Identify the one connection you were most uncertain about and explain why. (2) Name the node whose definition was hardest to write in your own words.
