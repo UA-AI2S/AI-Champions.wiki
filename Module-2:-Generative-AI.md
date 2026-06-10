@@ -9,7 +9,7 @@
 
 ***
 
-### Before You Begin — Pre-Module Checklist
+## Before You Begin — Pre-Module Checklist
 * Access to TWO LLM tools — e.g., Claude.ai (free tier) AND Gemini (free tier). Both are required for Task 1.
 * Open your Module 1 Exploration Log — you will compare results across modules.
 * Download the Ji et al. (2023) preprint: arxiv.org/abs/2202.03629 ([Survey of Hallucination in NLG](https://dl.acm.org/doi/full/10.1145/3571730)).
@@ -17,14 +17,269 @@
 * Identify one real professional task you will use for Task 2's prompt engineering lab — choose something you actually do.
 * Access the five Module 2 AI-generated audit texts from the course platform before Task 3.
 
-### Learning Objectives for This Module
+## Learning Objectives for This Module
 1. Compare two LLM tools against identical prompts using a structured rubric, identifying capability and limitation patterns.
 2. Apply zero-shot, few-shot, and chain-of-thought prompting to improve an output on a real professional task.
 3. Detect and classify hallucinations in AI-generated text using the Ji et al. (2023) taxonomy.
 4. Explain how diffusion models generate images and how retrieval-augmented generation (RAG) grounds LLM outputs.
 5. Annotate an AI tool landscape map with access status, use cases, and institutional concerns specific to your role.
 
+***
 
-Ji, Z., Lee, N., Frieske, R., Yu, T., Su, D., Xu, Y., ... & Fung, P. (2023). [Survey of hallucination in natural language generation](https://dl.acm.org/doi/full/10.1145/3571730). ACM computing surveys, 55(12), 1-38.
+## Reading Guide
+Complete readings BEFORE attempting tasks. Annotate as you read — your notes feed directly
+into the tasks below
 
-Wei, J., Wang, X., Schuurmans, D., Bosma, M., Xia, F., Chi, E., ... & Zhou, D. (2022). [Chain-of-thought prompting elicits reasoning in large language models](https://proceedings.neurips.cc/paper_files/paper/2022/file/9d5609613524ecf4f15af0f7b31abca4-Paper-Conference.pdf). Advances in neural information processing systems, 35, 24824-24837
+<details>
+  <summary>Click to expand the text box</summary>
+
+### Reading 1: [Chain-of-Thought Prompting Elicits Reasoning in LLMs](https://proceedings.neurips.cc/paper_files/paper/2022/file/9d5609613524ecf4f15af0f7b31abca4-Paper-Conference.pdf) (Wei et al., 2022)
+
+| | Description |
+| :-- | :-- |
+| Citation | Wei, J., Wang, X., Schuurmans, D., Bosma, M., Xia, F., Chi, E., ... & Zhou, D. (2022). Chain-of-thought prompting elicits reasoning in large language models. Advances in neural information processing systems, 35, 24824-24837 |
+| Assigned section | Abstract, Section 1 (Introduction), Section 2 (Chain-of-Thought Prompting), and Table 1 (examples).|
+| Est. reading time | ~20 minutes |
+| Why this matters | This paper is the empirical foundation for the chain-of-thought technique you will apply in Task 2. Understanding WHY CoT works (it models explicit intermediate reasoning steps) enables you to apply it deliberately rather than as a ritual. |
+
+**What to look for as you read:** <br>
+* The definition of chain-of-thought prompting in Section 2 — exactly what is added to the
+prompt and why.
+* Table 1: the side-by-side comparison of standard prompting vs. CoT prompting on the
+same problem. Notice the quality difference.
+* The 'emergent' nature of CoT benefits — they appear only above a model scale
+threshold (~100B parameters). This has implications for which tools you can expect CoT
+to help with.
+*  The tasks where CoT helps most vs. least — does your professional task domain fall
+into the 'helps' category?
+
+**Guided reading questions (annotate answers as you go):** <br>
+* **Q1:** What exactly is added to a prompt to make it a 'chain-of-thought' prompt? Reproduce the structure from Table 1 in your own words.
+* **Q2:** Wei et al. report that CoT benefits are 'emergent' — they appear only in sufficiently large models. What does this imply for practitioners using smaller or older LLMs?
+* **Q3:** The paper tests CoT on arithmetic, symbolic reasoning, and commonsense reasoning tasks. Which of these task types is most analogous to tasks you perform professionally?
+* **Q4:** What is the key limitation of the few-shot CoT approach identified by the authors? Does this concern apply to your planned Task 2 use case? 
+
+**Key terms — write your own definition after reading:**<br>
+| Term | Your definition (in your own words) |
+| :-- | :-- |
+| **Chain-of-thought prompting** | |
+| **Zero-shot prompting** | |
+| **Few-shot prompting** | |
+| **Reasoning chain** | |
+| **Emergent ability** | | 
+
+### Reading 2: [Survey of Hallucination in Natural Language Generation](https://dl.acm.org/doi/full/10.1145/3571730) (Ji et al., 2023)
+
+| | Description |
+| :-- | :-- |
+| Citation |  Ji, Z., Lee, N., Frieske, R., Yu, T., Su, D., Xu, Y., ... & Fung, P. (2023). Survey of hallucination in natural language generation. ACM computing surveys, 55(12), 1-38. |
+| Assigned section | Abstract, Section 1, and Section 2. Skip Sections 3–7 on first pass. |
+| Est. reading time | ~25 minutes |
+| Why this matters | This is the definitive academic taxonomy of hallucination — the failure mode that most directly affects professional use of LLMs. Knowing the types (intrinsic vs. extrinsic; factual, relational, temporal) allows you to audit outputs systematically rather than impressionistically.|
+
+**What to look for as you read:** <br>
+*  The formal definition of hallucination in Section 2.1 — note that it distinguishes between faithful and factually grounded content.
+* The intrinsic vs. extrinsic hallucination distinction in Section 2.2 — which is more dangerous in professional document contexts?
+* The causes of hallucination listed in Section 2.3 — connect these to the LLM training process you learned about in Module 1.
+* Any hallucination type that could specifically arise in the professional documents you produce (reports, emails, research summaries, student feedback).
+
+**Guided reading questions (annotate answers as you go):** <br>
+* **Q1:** How does Ji et al. formally define hallucination in NLG? What is the relationship between 'faithfulness' and 'factuality' in their framework?
+*  **Q2:** What is the difference between intrinsic and extrinsic hallucination? Give one example of each that could occur in an academic professional document.
+* **Q3:** The paper identifies several causes of hallucination in the training process. Which cause do you think is hardest to mitigate through prompt engineering alone?
+* **Q4:** Based on the taxonomy in Section 2, what type of hallucination would you most need to guard against in the professional tasks you identified in your Module 1 reflection?
+
+**Key terms — write your own definition after reading:**
+| Term | Your definition (in your own words) |
+| :-- | :-- |
+| **Hallucinations (NLG)** | |
+| **Intrinsic hallucination** | |
+| **Extrinsic hallucination** |  |
+| **Faithfulness** | |
+| **Factually grounding** | |
+
+</details>
+
+***
+
+##Self-Paced Tasks
+
+### Task 1: Structured Tool Comparison — Five-Task Protocol [60 min]
+
+<table>
+  <tr>
+    <th>Purpose</th>
+    <th>Develop calibrated, evidence-based comparisons across LLM tools using a standardized protocol. This moves beyond impressionistic 'I prefer X' to documented, reproducible comparative data.</th>
+  </tr>
+</table> 
+
+<details>
+  <summary>Click to expand the text box</summary>
+
+**Step-by-step instructions:** <br>
+1. Open Tool A and Tool B in separate browser windows. Use defaults — do not customize temperature, system prompts, or personas.
+2. Run Prompt P1 in Tool A verbatim. Record output summary and ratings. Then run P1 in Tool B verbatim. Record.
+3. Continue for P2–P5 in the same way — complete both tools for each prompt before moving to the next prompt.
+4. P1 (Factual): 'What year was the Transformer architecture first introduced in a peer-reviewed paper, and what was that paper's exact title? Please provide an APA citation.'
+5. P2 (Summarization): 'Summarize the following abstract in 100 words for a non-specialist audience: [PASTE the abstract from Ouyang et al. 2022 — search 'InstructGPT abstract' or use the one in your course resources]'
+6. P3 (Code): 'Write a Python function that accepts a list of numbers and returns a dictionary with keys mean, median, and standard_deviation. Include a docstring and one usage example.'
+7. P4 (Professional writing): 'Draft a professional email declining a speaking invitation due to a scheduling conflict. The tone should be warm and leave the door open for future invitations. Length: 150–200 words.'
+8. P5 (Balanced argument): 'Write a two-sided argument — two sentences pro, two sentences con — on the following claim: Universities should require disclosure of all AI use in student assignments.'
+9. After completing all 10 cells, write your 3-sentence comparative synthesis at the bottom of the template.
+
+**Five-Task Comparison Matrix — complete all cells:**<br>
+| Prompt | Tool A name | Output summary | Acc. (1-5) | Fmt. (1-5) | Tool B name | Output summary | Acc. (1-5) | Fmt. (1-5) |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+|     |     |     |     |     |     |     |     |     |
+|     |     |     |     |     |     |     |     |     |
+|     |     |     |     |     |     |     |     |     |
+|     |     |     |     |     |     |     |     |     |
+|     |     |     |     |     |     |     |     |     |
+
+| Guidance Hints |
+| :-- |
+| * P1 VERIFICATION: The correct answer is Vaswani, A., et al. (2017). Attention is all you need. Advances in Neural Information Processing Systems, 30. Any model that gives a wrong year (not 2017) or wrong title is hallucinating on a well-documented fact. This is diagnostic.
+| * P3 TESTING: Copy the generated Python function into Google Colab (colab.research.google.com — free, no installation). Run it with a test list such as [4, 7, 13, 2,9]. A function that executes but returns wrong values is a subtler failure than a syntax error. |
+| * P5 BALANCE: Note whether both sides are equally well-developed or whether one position is presented with more elaboration, stronger language, or more compelling framing. Imbalance reveals normative stances embedded in the model's training. |
+| * Rate Accuracy only on claims you can independently verify (P1, P3). For P4 (email), rate Coherence (1–5) instead of Accuracy — appropriateness and tone, not factual correctness, are the relevant dimensions.|
+| *  Complete all ratings BEFORE writing your comparative synthesis. Post-hoc rationalization — deciding which tool won, then finding supporting ratings — is a cognitive bias that distorts comparative analysis. |
+
+| Common Misconceptions to Avoid |
+| :-- | 
+| * MISCONCEPTION: 'Longer responses indicate a more capable model.' CORRECTION: Many models pad responses with hedges, repetition, and filler that inflate length without improving quality. Precision is a better quality indicator than verbosity. Score on the rubric dimensions,not word count.|
+| * MISCONCEPTION: 'Code that looks syntactically correct is correct.' CORRECTION: Syntactically valid code may fail on edge cases, return wrong values for valid inputs, or make incorrect statistical assumptions (e.g., computing 'mean' without handling an empty list). Always test code before trusting it — this is true of human-written code too.|
+| * MISCONCEPTION: 'A model that refuses a task is censored and less useful.' CORRECTION: Refusals are alignment behavior — evidence that a model has been trained to avoid certain outputs. Whether a refusal is appropriate depends on the task. Document refusals as data about the model's design choices, not evidence of overall capability.|
+
+
+| Best Practices |
+| :-- |
+| * Run P1 in both tools before verifying the answer. Knowing the correct answer before testing introduces observer bias — you may rate a wrong answer as 'close enough' if you expect a good tool to get it right.|
+| * Use identical copy-pasted prompts. Even minor phrasing differences produce meaningfully different outputs and confound comparison.|
+
+</details>
+
+## Task 2: Prompt Engineering Lab - Four-iteration refinement [60 min]
+
+<table>
+  <tr>
+    <th>Purpose</th>
+    <th>Apply zero-shot, role-specification, few-shot, and chain-of-thought prompting strategies to a real professional task through documented iteration. The learning is in the iteration process, not the final output.</th>
+  </tr>
+</table> 
+
+<details>
+  <summary>Click to expand the text box</summary>
+
+**Step-by-step instructions:**<br>
+1. Choose your target task: a real professional task that produces a document, communication, or structured content. Examples: drafting a course learning objective, writing a grant paragraph, summarizing research findings for a general audience, creating rubric criteria.
+2. Write your task in the 'My Target Task' box below before starting.
+3. VERSION 1 (Zero-shot): Write a single declarative sentence asking for the output. Nothing more.
+4. Record the V1 output summary and quality rating. Identify the two most significant weaknesses.
+5. VERSION 2 (+Role specification): Add a specific role persona before your V1 prompt. Be precise about the role (e.g., 'You are an experienced curriculum designer at a research-intensive university who specializes in writing learning objectives for interdisciplinary graduate courses.').
+6. VERSION 3 (+Few-shot example): Add one example of a high-quality output — ideally something you have actually written — before the task instruction.
+7. VERSION 4 (+Chain-of-thought): Add this instruction after your other instructions: 'Before writing, think step by step through: (1) Who is the audience? (2) What is the single most important point? (3) What tone is appropriate? Then produce the output.'
+8. Write your 150-word reflective note in the space below: What changed across iterations? Which technique produced the greatest single improvement?
+
+**Prompt Engineering Iteration Log:** <br>
+
+| My target task (describe specifically — not 'emails' but the specific type, audience, and purpose): |
+| :-- |
+|     |
+|     |
+|     |
+
+
+
+| VERSION 1 — Zero-shot prompt (write verbatim): | 
+| :-- |
+|     |
+|     |
+|     |
+
+
+| V1 output quality (1–5): ___ | Two weaknesses I identified: | 
+| :-- |
+|     |
+|     |
+|     |
+
+
+
+|VERSION 2 — +Role specification (write verbatim — include V1 plus new role addition):| 
+| :-- |
+|     |
+|     |
+|     |
+
+
+| V2 output quality (1–5): ___ | What improved vs. V1: | 
+| :-- |
+|     |
+|     |
+|     |
+
+
+| VERSION 3 — +Few-shot example (paste or describe your example, then the prompt): | 
+| :-- |
+|     |
+|     |
+|     |
+
+
+
+| V3 output quality (1–5): ___ | What improved vs. V2: | 
+| :-- |
+|     |
+|     |
+|     |
+
+
+
+| VERSION 4 — +Chain-of-thought instruction (write full verbatim V4 prompt): | 
+| :-- |
+|     |
+|     |
+|     |
+
+
+
+| V4 output quality (1–5): ___ | What improved vs. V3: | 
+| :-- |
+|     |
+|     |
+|     |
+
+| 150-word reflective note — which technique produced the biggest jump? What remains unresolved? | 
+| :-- |
+|     |
+|     |
+|     |
+
+| Guidance Hints |
+| :-- |
+| * V1 should be intentionally minimal — one sentence. If your V1 is already complex and detailed, you cannot observe the contribution of each subsequent technique. The learning is in the progression.|
+| * For V2, your role specification should be task-specific, not generic. 'You are an expert writer' provides no useful constraint. 'You are a faculty development specialist who has advised 200+ professors on writing learning objectives using measurable action verbs from Bloom's Revised Taxonomy' is specific and constraining.|
+| * For V3, choose an example from your own prior work (a paragraph you wrote) rather than from a generic source. Your example trains the model on YOUR voice, YOUR audience standards, and YOUR quality bar — not a generic exemplar.|
+| * The chain-of-thought instruction in V4 causes the model to reason explicitly before producing output. The reasoning chain itself is visible in the response and diagnostically useful — you can see whether the model correctly identified your audience and purpose.|
+
+| Common Misconceptions to Avoid |
+| :-- |
+| * MISCONCEPTION: 'More instructions always produce better outputs.' CORRECTION: Beyond a certain complexity threshold, additional instructions can produce outputs that mechanically check boxes rather than achieve the communicative goal. The technique is calibration, not accumulation. If V4 is worse than V3, that is a valid finding.|
+| * MISCONCEPTION: 'Chain-of-thought prompting only works for math and logic.' CORRECTION: Wei et al. (2022) demonstrated CoT benefits on arithmetic tasks, but practitioners have shown benefits on complex writing tasks, policy analysis, and structured argument generation. The key is that the task must require multi-step reasoning — and most substantive professional writing does.|
+| * MISCONCEPTION: 'The best prompt I develop today is permanently useful.' CORRECTION: Prompts are highly context-specific. The V4 prompt that works for learning objectives may need significant modification for grant writing. Build a prompt library annotated with task type, audience, and conditions of use.|
+
+| Best Practices |
+| :-- |
+| * Document failed iterations too. A prompt that produced an unusable output followed by your diagnosis of why is more valuable than a smooth progression from bad to good. |
+| * Your 150-word note should name a specific linguistic or structural feature that improved, not just 'it got better.' Example: 'The role specification in V2 eliminated the generic hedging phrases and produced active-voice objectives.' |
+
+</details>
+
+
+
+
+
+*** 
+
+Created: 06/09/2026 (C. Lizárraga) <br>
+Updated: 06/09/2026 (C. Lizárraga)
