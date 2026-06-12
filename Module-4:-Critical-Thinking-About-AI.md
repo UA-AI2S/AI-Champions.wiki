@@ -47,7 +47,7 @@ your annotations feed directly into the task templates below.
 <details>
   <summary>Click here to expand the text box</summary>
 
-### Reading 1: Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification (Buolamwini & Gebru, 2018)
+### Reading 1: [Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification](https://proceedings.mlr.press/v81/buolamwini18a/buolamwini18a.pdf) (Buolamwini & Gebru, 2018)
 
 |  | Description  |
 | :-- | :-- |
