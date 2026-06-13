@@ -129,7 +129,68 @@ What is the most common gap across all three?
 | :-- |
 | <br> |
 | <br> |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
 
+| INSTITUTION B (name/type): [same six dimensions] |
+| :-- |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+
+| INSTITUTION C (name/type): [same six dimensions] |
+| :-- |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+
+| 200-word synthesis — strongest policy and most common gap: |
+| :-- |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+
+| Guidance Hints |
+| :-- |
+| * For Dimension 2 (CLARITY), the test is: Could a new staff member read this policy and make a real decision about whether to use an AI tool for a specific task? A policy that says 'use AI responsibly' fails this test. A policy that says 'do not submit student PII to any AI tool without IT- approved data governance controls' passes it.|
+| * For Dimension 3 (ENFORCEMENT), read the policy's implementation section carefully. Policies that list prohibited uses but name no responsible office and describe no violation reporting process are aspirational documents, not governance instruments. A score of 1–2 is appropriate for policies with no enforcement mechanism.|
+| * For Dimension 6 (UPDATE CADENCE), check the document date. Any policy published before March 2023 (GPT-4's release and the ChatGPT adoption inflection point) almost certainly does not address current capabilities. A policy with no stated review date in 2024– 2025 should receive a 1–2 regardless of its other qualities. |
+| * Before scoring, note the document type: 'Interim guidance' or 'draft policy' signals a different institutional context than an officially adopted policy. Both are valid policy artifacts, but interpret scores relative to the document's status.|
+
+| Common Misconceptions to Avoid |
+| :-- |
+| * MISCONCEPTION: 'A longer, more comprehensive policy is a better policy.' <br> CORRECTION: Policy length and policy quality are uncorrelated. A 2-page policy with specific, enforceable
+provisions in each dimension scores higher than a 20-page document of high-minded
+principles with no operational content. Score on dimension quality, not page count.
+• MISCONCEPTION: 'The policy from the most prestigious university is the best model.'
+CORRECTION: Institutional context determines policy fitness. A policy designed for a large R1
+with dedicated legal, IT, and compliance infrastructure may be entirely inappropriate for a small
+liberal arts college or a community college with very different resources. Evaluate fitness for a
+comparable institution, not prestige.
+• MISCONCEPTION: 'Once a good policy exists, governance work is complete.' CORRECTION:
+AI capability is evolving faster than any annual policy cycle can accommodate. Good AI
+governance includes ongoing monitoring, rapid response provisions, and clear escalation
+paths — not just a published document. A policy scoring high on Dimension 6 explicitly
+acknowledges this.
 
 </details>
 
