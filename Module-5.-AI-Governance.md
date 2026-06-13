@@ -1,0 +1,137 @@
+## AI Governance, Policy, and Responsible Use at the University
+
+***
+
+| Information | Description |
+| :-- | :-- |
+| Duration | 1 h synchronous + 3 h independent = 4 h total |
+| Learning Purpose |  Develop the capacity to evaluate AI governance frameworks at institutional, national, and international levels — and to make reasoned, evidence-grounded judgments about AI policies appropriate for your specific university context. You move from passive policy consumers to active policy evaluators and shapers. |
+
+## Before You Begin — Pre-Module Checklist
+* Download the NIST AI RMF 1.0 Core (2-page summary): nist.gov/system/files/documents/2023/01/26/AI RMF Playbook.pdf — search 'NIST AI RMF Core' at nist.gov for the most current version.
+* Download the UNESCO Recommendation on the Ethics of AI Executive Summary (4 pages): unesdoc.unesco.org/ark:/48223/pf0000381137 (search 'UNESCO AI Ethics Recommendation 2021').
+* Access three peer institution AI policies from the course platform's policy library. Select institutions comparable to yours in Carnegie Classification and sector (R1, liberal arts, community college, etc.).
+* Confirm your institution's current AI policy or interim guidance — have the URL or document title ready for Task 3's citation.
+* Review the Module 5 Scenario Set (three contested AI policy questions — choose one for Task 3).
+* Have your Module 3 Workflow Canvas available — you will build on it in Task 4's unit policy draft.
+
+## Learning Objectives for This Module
+1. Evaluate three peer institution AI policies using a six-dimension rubric, identifying the strongest provision and most common gap across all three.
+2. Apply NIST AI RMF and UNESCO principles to at least three specific scenarios in your institutional context.
+3. Formulate a 300-word evidence-grounded position on a contested AI policy question, acknowledging and rebutting the strongest counterargument.
+4. Draft a practical 150-200 word AI Acceptable Use Guideline for your specific unit, team, or course.
+5. Distinguish between principles-based and rules-based governance approaches and assess the trade-offs of each for higher education.
+
+***
+
+## Reading Guide
+Complete readings BEFORE attempting the tasks. Use the guided questions as you read —
+your annotations feed directly into the task templates below.
+
+<details>
+  <summary>Click here to expand the text box</summary>
+
+### Reading 1: [NIST Artificial Intelligence Risk Management Framework (AI RMF 1.0)](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf) Core (2023)
+|  | Description  |
+| :-- | :-- |
+| **Citation:** | National Institute of Standards and Technology (2023). Artificial Intelligence Risk Management Framework (AI RMF 1.0). NIST AI 100-1. U.S. Department of Commerce. https://doi.org/10.6028/NIST.AI.100-1 |
+| **Assigned section** | The 2-page AI RMF Core (the GOVERN / MAP / MEASURE / MANAGE functions). If the Core card is not accessible, read pp. 8–12 of the full document. |
+| **Estimated reading time** | ~20 minutes (document is dense — read slowly) |
+| **Why this matters** | The NIST AI RMF is the primary U.S. federal framework for organizational AI risk management. It is sector-neutral and designed to be adaptable to universities. Understanding its four-function structure (GOVERN, MAP, MEASURE, MANAGE) gives you a vocabulary for evaluating institutional AI policies — and identifying when a policy covers only some functions while ignoring others. |
+
+**What to look for as you read:** <br>
+* The four GOVERN-MAP-MEASURE-MANAGE functions: what is each function responsible for? Note that GOVERN provides the organizational foundation; the other three operate iteratively on specific AI systems.
+* The distinction between 'AI risks' and 'AI trustworthiness properties' — NIST lists properties including accuracy, explainability, fairness, privacy, reliability, safety, security, and transparency. Which of these does your institution's current AI guidance address?
+* The concept of 'AI actors' — NIST identifies multiple roles (designers, developers, deployers, users, affected parties). Which actor role best describes your professional relationship to AI tools at your institution?
+* What the framework does NOT specify: NIST intentionally does not prescribe specific technical solutions or mandate particular governance structures. This principles-based approach has trade-offs — identify one advantage and one limitation.
+
+**Guided reading questions — annotate answers as you go:** <br>
+* **Q1:** The NIST AI RMF organizes risk management into four functions: GOVERN, MAP, MEASURE, MANAGE. What does each function cover, and what happens in an organization that has only implemented GOVERN (written policies) without MAP or MEASURE?
+* **Q2:** NIST lists eight trustworthiness properties for AI systems. Which three are most relevant to AI used in student-facing services at a university, and why?
+* **Q3:** The NIST framework is 'voluntary' in the U.S. context — there is no current federal law requiring its adoption. What incentive structures (accreditation, grant requirements, litigation risk) might effectively make it de facto mandatory for research universities?
+* **Q4:** How does the NIST AI RMF's definition of 'AI risk' compare to the way your institution currently discusses AI risk in its communications or policies? What risk categories does your institution address? What does it miss?
+
+**Key terms — write your own definition after reading:** <br>
+| Term | Your definition (in your own words) |
+| :-- | :-- |
+| **AI RMF Core functions <br> (GOVERN, MAP, MEASURE, MANAGE)** |   |
+| **AI trustworthiness properties** ||
+| **AI actor** |  |
+|**Risk management** | |
+| **Principles=based governance** | |
+
+### Reading 2: [UNESCO Recommendation on the Ethics of Artificial Intelligence](https://unesdoc.unesco.org/ark:/48223/pf0000381137) — Executive Summary (2021)
+|   | Description |
+| :-- | :-- |
+| **Citation** | Unesco. (2022). Recommendation on the ethics of artificial intelligence. United Nations Educational, Scientific and Cultural Organization.|
+| **Assigned section** |  Executive Summary (4 pages) + Section III Values and Principles (pp. 10-15 of full document, optional but recommended). |
+| **Estimated reading time** | ~20 minutes |
+| **Why this matters** | The UNESCO Recommendation is the first global normative instrument on AI ethics, adopted by all 193 UNESCO member states in November 2021. Unlike NIST (which is operational and sector-neutral), UNESCO grounds AI governance in human rights principles and addresses cross-border, equity, and environmental dimensions that the NIST RMF does not. Together, the two frameworks provide complementary governance perspectives.|
+
+**What to look for as you read:** <br>
+* The ten core values UNESCO identifies: human rights and human dignity, living in peaceful just and interconnected societies, protecting the environment and the ecosystem, ensuring diversity and inclusiveness, right to privacy and data protection, rule of law and accountability, transparency and explainability, responsibility and accountability, ethics and human oversight of AI, and promotion of sustainable development. Note which values align with and which extend beyond NIST'strustworthiness properties.
+* The UNESCO concept of 'right to privacy' as a fundamental precondition for other rights — how does this framing differ from treating privacy as one property among several?
+* The explicit attention to 'multi-stakeholder participation' in AI governance — UNESCO calls for involvement of civil society, marginalized communities, and young people in AI policy-making. What does this imply for university AI governance structures?
+* The equity and environmental justice dimensions — UNESCO specifically addresses AI's disproportionate environmental costs and the risk that AI benefits accrue primarily to wealthy nations and wealthy institutions. Are these concerns addressed in your
+institution's current AI guidance?
+
+**Guided reading questions — annotate answers as you go:** <br>
+* **Q1:** The UNESCO Recommendation is legally non-binding but was adopted unanimously by 193 member states. What does this status imply for its authority relative to the EU AI Act (legally binding) and the NIST AI RMF (voluntary U.S. framework)?
+* **Q2:** UNESCO grounds its framework in human rights law rather than technical risk management. How does this rights-based framing change the governance questions a university would need to ask before deploying an AI system in student advising?
+* **Q3:** Compare UNESCO's list of core values with NIST's trustworthiness properties. What does UNESCO address that NIST does not? What does NIST address that UNESCO treats only implicitly?
+* **Q4:** UNESCO calls for 'meaningful human oversight' of AI systems as a core principle. What does 'meaningful' oversight require in a university context — what mechanisms would make oversight more than a formality?
+
+**Key terms — write your own definition after reading:** <br>
+| Term | Your definition (in your own words) |
+| **Multi-stakeholder governance** | |
+| **Human rights-based AI governance** | |
+| **Right to privacy (UNESCO framing**| |
+| **Meaningful human oversight** | |
+| **Equity in AI benefit distribution** |  |
+
+</details>
+
+***
+
+## Self-Paced Tasks
+
+### Task 1: Comparative Policy Analysis — Three Peer Institution Policies [75 min]
+<table>
+<tr>
+    <td><b>Purpose</b></td>
+    <td>Develop calibrated policy evaluation skills by applying a structured six-
+dimension rubric to three peer institution AI policies, producing comparative
+evidence about what good institutional AI governance looks like and where the
+field currently falls short.</td>
+</tr>
+</table>
+
+<details>
+  <summary>Click here to expand the text box</summary>
+
+**Step-by-step instructions:** <br>
+1. Select three AI policy documents from the course platform library. Prioritize institutions in your Carnegie Classification tier or comparable sector.
+2. Read each policy document fully before scoring — do not rate from the executive summary alone.
+3. For each policy, score each of the six dimensions below on a 1–5 scale and write one justification sentence per cell.
+4. Dimension 1 — SCOPE: Does the policy cover students, faculty, staff, and contractors? Or only students?
+5. Dimension 2 — CLARITY: Are permitted and prohibited uses specified with enough precision that a practitioner could make a real decision?
+6. Dimension 3 — ENFORCEMENT: Is there a named responsible office, a reporting process, and stated consequences for violation?
+7. Dimension 4 — STUDENT PROTECTIONS: Does the policy address data privacy, AI detection/accusation procedures, and students' right to transparency about AI use affecting their records?
+8. Dimension 5 — FACULTY AND STAFF RIGHTS: Does the policy respect academic freedom for pedagogical AI use? Are faculty rights to determine classroom AI norms
+preserved?
+9. Dimension 6 — UPDATE CADENCE: Does the policy state a review date? Given AI's
+pace of change, a policy without a review date within 12 months is inadequate.
+10. After scoring all three, write a 200-word synthesis: Which policy is strongest overall?
+What is the most common gap across all three?
+
+**Policy Evaluation — Six-Dimension Rubric (complete for each institution):** <br>
+| INSTITUTION A (name/type): Dimension 1 — SCOPE (1–5): ___ Justification: Dimension 2 — CLARITY (1–5): ___ Justification: Dimension 3 — ENFORCEMENT (1–5): ___ Justification: Dimension 4 — STUDENT PROTECTIONS (1–5): ___ Justification: Dimension 5 — FACULTY/STAFF RIGHTS (1–5): ___ Justification: Dimension 6 — UPDATE CADENCE (1–5): ___ Justification:|
+| :-- |
+| <br> |
+| <br> |
+
+
+</details>
+
+
+  
