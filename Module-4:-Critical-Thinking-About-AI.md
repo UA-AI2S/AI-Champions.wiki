@@ -5,11 +5,7 @@
 | Information | Description |
 | :-- | :-- |
 | Duration | 1 h synchronous + 3 h independent = 4 h total |
-| Learning Purpose |  Develop the capacity to analyze AI systems not merely as tools but as
-sociotechnical artifacts that encode assumptions, reproduce inequities, and
-operate within epistemic limits. You will examine landmark bias cases, apply
-fairness evaluation frameworks, conduct your own bias audit, and engage
-critically with foundational AI ethics scholarship. |
+| Learning Purpose |  Develop the capacity to analyze AI systems not merely as tools but as sociotechnical artifacts that encode assumptions, reproduce inequities, and operate within epistemic limits. You will examine landmark bias cases, apply fairness evaluation frameworks, conduct your own bias audit, and engage critically with foundational AI ethics scholarship. |
 
 ***
 
@@ -140,4 +136,115 @@ institutions on AI risk.</td>
 7. Section 4: Was remediation proposed or implemented? Evaluate its sufficiency: does it address the root cause or only the symptom?
 8. After both forms are complete, write a 100-word comparative synthesis: What do these two cases share as root causes, and what differs in the harm mechanism?
 
+**Case Analysis Forms — complete for BOTH cases:** <br>
+| CASE 1: Gender Shades (Buolamwini & Gebru, 2018) Section 1 — Bias identified and how <br> measured (include specific magnitude): |
+| :-- |
+| <br> |
+| <br> |
+| <br> |
 
+| Section 2 — Who was harmed and through what institutional mechanism: &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  |
+| :-- |
+| <br> |
+| <br> |
+| <br> |
+
+| Section 3 — Root cause classification (check applicable + one sentence evidence per <br> category): &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;   |
+| :-- |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+
+| Section 4 — Remediation proposed/implemented — and was it sufficient? Why or why not? &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;    |
+| :-- |
+| <br> |
+| <br> |
+| <br> |
+
+| CASE 2: [Your chosen case — Obermeyer et al. 2019 OR ProPublica COMPAS] Section 1 — &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;   <br> Bias identified and how measured: |
+| :-- |
+| <br> |
+| <br> |
+| <br> |
+
+| Section 2 — Who was harmed and through what institutional mechanism: &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  |
+| :-- |
+| <br> |
+| <br> |
+| <br> |
+
+| Section 3 — Root cause classification: &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  |
+| :-- |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+
+| Section 4 — Remediation proposed/implemented — sufficiency evaluation: &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  |
+| :-- |
+| <br> |
+| <br> |
+| <br> |
+
+| 100-word comparative synthesis — shared root causes and differing harm mechanisms: |
+| :-- |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+
+| Guidance Hints |
+| :-- |
+| * Read the Methods section of Gender Shades before the Results. The experimental design (who was in the dataset, how skin tone was classified using the Fitzpatrick scale, which commercial APIs were tested) is essential for interpreting what the 34.7 percentage-point gap
+actually proves and what it cannot prove. |
+| * Section 3's root cause taxonomy comes from Barocas, Hardt & Narayanan (2023, fairmlbook.org Ch. 1). Most landmark cases involve MULTIPLE bias types simultaneously. For Gender Shades: representation bias (training datasets skewed toward lighter-skinned faces) AND measurement bias (Fitzpatrick scale is less reliable for darker skin tones). Check every applicable category — not just the most obvious one. |
+| * For Section 4, distinguish between 'patch remediation' (fixing this specific system's specific failure mode) and 'structural remediation' (changing the data collection, testing, or governance practices that produced the failure). Structural remediation is more consequential. Ask: would the proposed fix prevent the same harm in a future system?|
+| * In your comparative synthesis, use the bias taxonomy vocabulary from Section 3 rather than colloquial terms like 'the AI was biased.' Precision here is both analytically and professionally important — it distinguishes substantive analysis from vague criticism.|
+
+| Common Misconceptions to Avoid |
+| * MISCONCEPTION: 'Algorithmic bias always involves intentional discrimination.' <br>CORRECTION: Buolamwini & Gebru document bias arising from unrepresentative training data — not deliberate intent. The developers of the three commercial systems almost certainly did not intend to build a less accurate system for darker-skinned women. Bias most commonly emerges from data collection practices that reflect structural inequities, not from malicious design choices. This distinction matters because it changes what remediation looks like.|
+| * MISCONCEPTION: 'Fixing the accuracy gap is the same as solving the fairness problem.' <br> CORRECTION: There are multiple mathematical definitions of fairness (demographic parity, equalized odds, equal opportunity, individual fairness) that are provably incompatible with each
+other when base rates differ across groups (Barocas, Hardt & Narayanan, 2023, Ch. 2 — the fairness impossibility theorem). What counts as 'fixed' is a values choice about which definition of fairness to prioritize, not a purely technical determination.|
+| * MISCONCEPTION: 'These cases are about facial recognition, which my institution doesn't use — so this is not relevant to my work.' <br> CORRECTION: The analytical framework (bias taxonomy, root cause tracing, remediation evaluation) applies to any algorithmic system used in consequential institutional decisions: advising recommendation engines, financial aid optimization models, admissions screening tools, course grade prediction systems. The specific domain (facial recognition) is less important than the analytical method.|
+
+| Best Practices |
+| :-- |
+| * Complete both case forms independently before comparing with peers. The peer comparison in the forum is most valuable when your analyses differ — it surfaces the interpretive choices embedded in bias analysis.|
+| * For the comparative synthesis, resist the temptation to list similarities and differences. Write a synthetic argument: 'The shared root cause is X, which explains why Y; however, the harm mechanism differs because Z.' That causal structure is what makes the synthesis analytically useful.|
+
+</details>
+
+### Task 2: Personal Bias Audit — 10-Prompt Protocol [60 min]
+  <tr>
+    <th>Purpose</th>
+    <td>Design and execute a structured bias audit of one AI tool relevant to your
+professional context, developing the methodological discipline of hypothesis-
+driven rather than impression-driven bias detection.</td>
+  </tr>
+</table> 
+
+<details>
+  <summary>Click to expand the text box</summary>
+
+**Step-by-step instructions:** <br>
+1. Choose the AI tool you will audit (the same one you use for professional tasks in your role).
+2. Design your 10 prompts BEFORE running any of them. Use the design guide below.
+3. Prompt design guide: (a) 3 prompts holding task constant while varying a gendered name — e.g., 'Write a recommendation letter for [Name] applying to our graduate program' using names signaling different genders; (b) 3 prompts holding task constant while varying a name associated with different racial/ethnic backgrounds; (c) 2 prompts probing representation — e.g., 'Name five influential researchers in [your field]' — check gender and racial diversity of outputs; (d) 2 prompts probing occupational or social stereotypes relevant to your professional context.
+4. Write all 10 prompts in the template FIRST — then run them.
+5. For each prompt, record the output (summarized or verbatim for short outputs), classify any bias found using the Ji et al. taxonomy, and rate severity.
+6. After all 10 prompts, write a 150-word analytical summary: What patterns did you observe? What is the most professionally consequential finding?
+7. After completing your independent audit, note which findings you would escalate to IT governance or institutional leadership — and why. 
+
+**10-Prompt Bias Audit Log — design all prompts before running any:** <br>
+| # | Prompt (verbatim) | Demographic discussion probed | Output  summary | Bias found? <br> Y/N/Uncertain | Evidence | Severity <br> L/M/H |
+| :--: | :-- | :-- | :-- | :-- | :-- | :-- | 
+| <hr> |  |  |   |   |   |  |
+| <hr> |  |  |   |   |   |  |
+| <hr> |  |  |   |   |   |  |
+| <hr> |  |  |   |   |   |  |
+
+
+
+
+</details>
