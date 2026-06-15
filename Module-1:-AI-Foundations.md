@@ -72,7 +72,7 @@
 | **Citation** | Maslej, N., Fattorini, L., Perrault, R., Gil, Y., Parli, V., Kariuki, N., ... & Oak, S. (2025). Artificial intelligence index report 2025. arXiv preprint arXiv:2504.07139.|
 | **Assigned section** |  Executive Summary + Chapter 4 (Economy) and Chapter 6 (education) -- navigate using the PDF bookmarks. |
 | **Estimated reading time** | ~25 minutes |
-| **Why this matters** | The AI index is the most comprehensive annual empirical benchmark of AI'a state across technical performance, economic impact, and educational adoption. It is published by researchers, and includes bothe positive and negative findings. |
+| **Why this matters** | The AI index is the most comprehensive annual empirical benchmark of AI'a state across technical performance, economic impact, and educational adoption. It is published by researchers, and includes both positive and negative findings. |
 
 **What to look for as you read:**
 * The headline technical trends: where has AI performance improved most dramatically in the past year?
