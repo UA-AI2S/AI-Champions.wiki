@@ -399,9 +399,75 @@ with your supervisor or committee.</td>
 | :-- |
 | <br> |
 | <br> |
-| <br> |
 
+| Guidance Hints |
+| :-- |
+| * The KEY DEFINITIONS section is where most policies fail. 'AI-generated content' and 'AI-assisted content' require different governance responses: the former implies AI produced the core substance with minimal human input; the latter implies human-directed creation with AI support for specific steps. If your guideline does not distinguish these, every subsequent provision becomes ambiguous.|
+| *  RESTRICTED USES should reference risk categories from the NIST AI RMF (data sensitivity, lack of explainability, high-stakes decisions) rather than naming specific tool brands. Brand-based restrictions become outdated within months; risk-based restrictions remain valid as tools evolve. |
+| * The Review Date is not bureaucratic formality — it is governance integrity. Any AI use guideline published in 2024 without a review date within 12 months will almost certainly be outdated before participants have adopted it consistently. Set the date; assign the role responsible for the review.|
+| * Write for your actual audience. A guideline for a research lab using sensitive data has very different requirements from one for a writing-intensive course or a student services office. Resist the temptation to write a general-purpose document — specificity is what makes a guideline actionable. |
+
+| Common Misconceptions to Avoid |
+| :-- |
+| *  MISCONCEPTION: 'If I prohibit specific AI tools by name, I am being appropriately cautious.' <br> CORRECTION: Tool-name prohibitions are the least durable governance approach — they require constant revision as tools change. Risk-based restrictions ('no AI tool may be used to process student PII without an executed data processing agreement reviewed by IT and legal') are more stable, more defensible, and easier to apply to new tools as they emerge.|
+| * MISCONCEPTION: 'A guideline without enforcement provisions is still useful as a statement of values.' <br> CORRECTION: A guideline without named responsible parties, a reporting mechanism, and stated consequences for violation is an aspiration statement. Aspirations do not govern behavior. At minimum, name a role responsible for implementation questions, even if formal enforcement remains at the institutional level.|
+| * MISCONCEPTION: 'I should wait for institutional policy before developing a unit guideline.' <br> CORRECTION: Institutional-level policy typically lags practice by 12–24 months in fast-moving technology domains. Unit-level guidelines fill the gap while institutional processes proceed — and well-designed unit guidelines often inform institutional policy development. The guideline you draft here could be a valuable input to your institution's next policy revision cycle.|
+
+| Best Practices |
+| :-- |
+| * Share your draft guideline with one trusted colleague outside the workshop before finalizing. Their first question ('What does this mean for [specific scenario]?') will reveal where your language is insufficiently clear.|
+| * Frame the guideline as a living document in its Purpose section. Language such as 'This guideline is effective as of [date] and will be reviewed by [date] to incorporate institutional policy developments and evolving AI capabilities' signals that it is a professional governance
+tool, not a permanent prohibition. |
 
 </details>
   
+***
 
+## Peer Participation Guide and Self-Assessment Rubric
+
+<details>
+  <summary>Click here to expand the text box</summary>
+
+### Peer Participation Guide
+
+**What to post in the course forum:** <br>
+Post your Unit AI Acceptable Use Guideline draft to the Module 5 forum. In a 2-sentence caption: (1) Name the one provision you are least confident about and why. (2) Ask the cohort one specific question you need answered to finalize it.
+
+**How to respond to peers:** <br>
+Read a peer's guideline draft whose role or unit type differs from yours. Provide structured feedback using this format: (a) One provision that is particularly well-specified — quote the specific language. (b) One gap or ambiguity you noticed — name the scenario it fails to
+address. (c) One sentence answering their question.
+
+**Discussion prompts to deepen the conversation:** <br>
+* In your comparative policy analysis, which of the six evaluation dimensions showed the
+lowest average score across the three policies? What does that pattern tell you about
+where the higher education sector's governance consensus is least developed?
+* Does your institution's current AI guidance align more closely with the NIST framework
+(risk management, operational) or the UNESCO framework (rights-based, equity-
+focused)? What does that alignment reflect about institutional priorities?
+* In your position paper, what was the hardest part of writing the Counterargument
+section? What made steelmanning the opposing view difficult — and what does that
+difficulty tell you about the contested values underlying the policy question?
+
+**Forum participation norms for this module:** <br>
+* When providing peer feedback on policy drafts, focus on the document's provisions —
+not on whether you agree with its scope or restrictions. Policy feedback is most useful
+when it addresses operational clarity, not ideological alignment.
+* When citing policies in forum discussions, name the institution and document date.
+Vague references ('some university policy I saw') cannot be verified or compared.
+* When discussing position paper arguments, model the intellectual virtue you practiced in
+the task: acknowledge what is genuinely strong in your peer's argument before offering a
+counter-consideration.
+
+### Self-Assessment Rubric
+Score yourself honestly after completing all tasks. A score of 1–2 on any criterion signals
+content to revisit before the next synchronous session.
+<p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/SelfAssessmentRubric_Module5.png" width=800>
+
+
+
+</details>
+
+***
+
+Created: 06/15/2026 (C. Lizárraga) <br>
+Updated: 06/15/2026 (C. Lizárraga)
