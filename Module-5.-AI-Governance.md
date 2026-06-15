@@ -1,5 +1,7 @@
 ## AI Governance, Policy, and Responsible Use at the University
 
+<p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/AI_Governance_Student_Revision_Notes.png" width=900>
+
 ***
 
 | Information | Description |
