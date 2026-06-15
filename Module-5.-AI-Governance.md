@@ -310,13 +310,14 @@ bodies.</td>
 | <br> |
 
 | Guidance Hints |
+| :-- |
 | * The Opening Sentence is the most important sentence in the paper. It must be a position, not an observation. 'AI use in student assignments is complex' is an observation. 'Universities should require disclosure of AI use whenever the AI substantially shaped an assignment's core argument, enforced through honor code procedures with graduated consequences' is a position. |
-| * For Evidence Blocks, prioritize sources you have actually read in this workshop. Noy & Zhang (2023) on productivity, Bender et al. (2021) on risks, and NIST or UNESCO principles on governance are all fair citations. Citing papers you have not read is an academic integrity issue
- even in a workshop position paper. |
+| * For Evidence Blocks, prioritize sources you have actually read in this workshop. Noy & Zhang (2023) on productivity, Bender et al. (2021) on risks, and NIST or UNESCO principles on governance are all fair citations. Citing papers you have not read is an academic integrity issue even in a workshop position paper. |
 | *  The 'Strongest Counterargument' section is where most position papers fail. Do not construct a weak version of the opposing view. Ask: What would a thoughtful, well-informed person who disagrees with me say? Write THAT argument. This is called 'steelmanning' — it is a professional and intellectual virtue, not a rhetorical concession.|
 | * 300 words is intentionally tight. Every sentence must advance your argument. Cut any sentence that only adds information without advancing the central claim. |
 
 | Common Misconceptions to Avoid |
+| :-- |
 | * MISCONCEPTION: 'A position paper should avoid taking a strong stance to appear balanced.' <br> CORRECTION: A position paper, by definition, argues for a position. 'Balance' in a position paper is achieved by acknowledging and rebutting the strongest counterargument — not by hedging your own position into ambiguity. Institutional AI Champions need to be able to argue clearly for specific policy positions, not just describe the landscape.|
 | * MISCONCEPTION: 'Citing more sources makes a stronger argument.' <br> CORRECTION: In 300 words, two well-chosen, substantively used citations are stronger than five superficially mentioned ones. A citation should do work: it should support a specific claim, not simply signal that you have read widely. |
 | * MISCONCEPTION: 'I should choose the policy question I already have strong views on.' <br>  CORRECTION: Choosing a question where your position is less certain stretches the analytical skill more effectively. The goal is to practice evidence-based argumentation, not to validate pre-existing views. |
@@ -354,9 +355,52 @@ with your supervisor or committee.</td>
 9. Review Date: Set a specific date no more than 12 months from the effective date.
 
 **Unit AI Acceptable Use Guideline Template:** <br> 
-UNIT/COURSE/TEAM NAME: ___________________ EFFECTIVE DATE: ___________
-PURPOSE (1–2 sentences — why this guideline is needed for this specific unit):
-SCOPE (who is covered — be specific about roles and activities):
+|  UNIT/COURSE/TEAM NAME: ___________________ EFFECTIVE DATE: ___________ |
+| :-- |
+| <br> |
+
+| PURPOSE (1–2 sentences — why this guideline is needed for this specific unit): |
+| :-- |
+| <br> |
+| <br> |
+
+
+| SCOPE (who is covered — be specific about roles and activities):|
+| :-- |
+| <br> |
+| <br> |
+| <br> |
+
+| KEY DEFINITIONS • AI-generated content: • AI-assisted content: • Approved AI tool (for this unit): |
+| :-- |
+| <br> |
+| <br> |
+| <br> |
+
+| PERMITTED USES (3–4 specific acceptable use cases with brief rationale): |
+| :-- |
+| <br> |
+| <br> |
+| <br> |
+
+| RESTRICTED USES (3–4 specific restrictions — reference risk category, not tool brands):|
+| :-- |
+| <br> |
+| <br> |
+| <br> |
+
+| DISCLOSURE REQUIREMENTS (when, how, to whom — be actionable): |
+| :-- |
+| <br> |
+| <br> |
+| <br> |
+
+| REVIEW DATE: _______________ (must be within 12 months of effective date) OWNER OF THIS <br> GUIDELINE (role, not person's name):|
+| :-- |
+| <br> |
+| <br> |
+| <br> |
+
 
 </details>
   
