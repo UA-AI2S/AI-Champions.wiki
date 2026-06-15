@@ -178,21 +178,186 @@ What is the most common gap across all three?
 
 | Common Misconceptions to Avoid |
 | :-- |
-| * MISCONCEPTION: 'A longer, more comprehensive policy is a better policy.' <br> CORRECTION: Policy length and policy quality are uncorrelated. A 2-page policy with specific, enforceable
-provisions in each dimension scores higher than a 20-page document of high-minded
-principles with no operational content. Score on dimension quality, not page count.
-• MISCONCEPTION: 'The policy from the most prestigious university is the best model.'
-CORRECTION: Institutional context determines policy fitness. A policy designed for a large R1
-with dedicated legal, IT, and compliance infrastructure may be entirely inappropriate for a small
-liberal arts college or a community college with very different resources. Evaluate fitness for a
-comparable institution, not prestige.
-• MISCONCEPTION: 'Once a good policy exists, governance work is complete.' CORRECTION:
-AI capability is evolving faster than any annual policy cycle can accommodate. Good AI
-governance includes ongoing monitoring, rapid response provisions, and clear escalation
-paths — not just a published document. A policy scoring high on Dimension 6 explicitly
-acknowledges this.
+| * MISCONCEPTION: 'A longer, more comprehensive policy is a better policy.' <br> CORRECTION: Policy length and policy quality are uncorrelated. A 2-page policy with specific, enforceable provisions in each dimension scores higher than a 20-page document of high-minded principles with no operational content. Score on dimension quality, not page count. | 
+| * MISCONCEPTION: 'The policy from the most prestigious university is the best model.' <br> CORRECTION: Institutional context determines policy fitness. A policy designed for a large R1 with dedicated legal, IT, and compliance infrastructure may be entirely inappropriate for a small liberal arts college or a community college with very different resources. Evaluate fitness for a comparable institution, not prestige.|
+| *  MISCONCEPTION: 'Once a good policy exists, governance work is complete.' <br> CORRECTION: AI capability is evolving faster than any annual policy cycle can accommodate. Good AI governance includes ongoing monitoring, rapid response provisions, and clear escalation paths — not just a published document. A policy scoring high on Dimension 6 explicitly acknowledges this. |
+
+| Best Practices |
+| :-- |
+| * Read each policy document fully before scoring any dimension. First-impression scores based on executive summaries or introductory sections frequently over-rate policies whose operational provisions are weak. |
+| * Compare your rubric scores against the model scoring guide in the course platform after completing your independent analysis. Where your score differs from the model by more than one point, write a brief note on the interpretive difference. This calibration is a professional skill for AI Champions asked to advise on policy. |
 
 </details>
 
+### Task 2: Regulatory Framework Principle Application [45 min]
+<table>
+<tr>
+    <td><b>Purpose</b></td>
+    <td>Translate abstract governance principles from NIST AI RMF and UNESCO
+into specific operational implications for your institutional context — developing
+the practical literacy to use international frameworks in local governance
+conversations.</td>
+</tr>
+</table>
+
+<details>
+  <summary>Click here to expand the text box</summary>
+
+
+**Step-by-step instructions:** <br>
+1. Read the NIST AI RMF Core (Reading 1 assigned section) and the UNESCO Recommendation Executive Summary (Reading 2).
+2. For NIST: select THREE provisions or properties from the AI RMF Core that are directly applicable to an AI use scenario at your institution.
+3. For UNESCO: select THREE values or principles from the Executive Summary that address dimensions NIST does not cover (or covers less explicitly).
+4. For each of your six selections, complete one row of the Principle Application Table below using the format: Document → Principle/Provision → Direct quote (≤30 words) → Institutional scenario where it applies → Operational implication for your role.
+5. After completing the table, write 3 sentences: Which framework (NIST or UNESCO) is more immediately actionable for your role, and why?
+
+**Principle Application Table — complete 6 rows (3 NIST + 3 UNESCO):** <br>
+| Document | Principle/Provision | Quote (less than 30 words) | Institutional scenario | Operational implication for my role |
+| :-- |  :-- |  :-- |  :-- |  :-- | 
+| <br> |    |    |    |    |
+| <br> |    |    |    |    |
+| <br> |    |    |    |    |
+| <br> |    |    |    |    |
+| <br> |    |    |    |    |
+| <br> |    |    |    |    |
+
+| Guidance Hints |
+| :-- |
+| * For NIST, prioritize the MAP function (identifying and categorizing AI risks) and the GOVERN function (establishing organizational policies and accountability). These are most immediately relevant to the Acceptable Use Guideline you will draft in Task 4.|
+| * For UNESCO, the most productivity-relevant principles for higher education are: (a) right to privacy as a foundation for trust in AI-mediated learning relationships; (b) transparency and explainability as prerequisites for students making informed decisions about AI affecting their records; (c) multi-stakeholder participation as a model for inclusive AI governance involving students and staff — not only leadership. |
+| * The 'Institutional scenario' column is where most practitioners struggle — resisting the temptation to write a general scenario ('AI is used in advising') and instead writing a specific one ('The advising center is considering using an AI tool to generate weekly check-in summaries from Starfish notes for 800 first-year students'). Specificity is what makes the operational implication actionable |
+| * The 'Operational implication for my role' column should describe what YOU would do differently — not what the institution should do abstractly. 'I would require the vendor to provide a data processing agreement before recommending this tool to my department' is an operational implication. 'The institution should be transparent' is not. |
+
+| Common Misconceptions to Avoid |
+| :-- |
+| * MISCONCEPTION: 'These frameworks are only for organizations that build AI systems, not for universities that use them.' <br> CORRECTION: Both NIST and UNESCO explicitly address AI deployment (use) as well as AI development. A university that uses AI tools in consequential
+processes — advising, admissions, financial aid — is within the scope of both frameworks as an 'AI deployer' or 'AI operator.'|
+| * MISCONCEPTION: 'International frameworks like UNESCO are aspirational and have no practical relevance.' <br> CORRECTION: The UNESCO Recommendation informs accrediting bodies' emerging AI literacy standards, shapes federal grant requirements, and has been cited in U.S. litigation involving AI discrimination claims. 'Non-binding' does not mean 'without consequence.' |
+| * MISCONCEPTION: 'NIST and UNESCO address the same governance concerns.' <br> CORRECTION: The two frameworks are complementary but distinct in their foundations and emphases. NIST is operational and risk-focused; UNESCO is rights-based and equity-focused. Using only one leaves significant governance gaps — which is why this task requires applying both. |
+
+| Best Practices |
+| :-- |
+| * When writing institutional scenarios, use a real AI use case that is actually under consideration or already in use at your institution. Abstract scenarios produce abstract operational implications. Real scenarios produce actionable ones.|
+| * After completing the table, compare the six principles you selected with a peer's selections. Different role types (faculty, student affairs, IT, administration) will prioritize different principles — and the comparison reveals whose interests are foregrounded in each framework. |
+
+</details>
 
   
+
+### Task 3: AI Policy Position Paper — 300 Words [30 min]
+<table>
+<tr>
+    <td><b>Purpose</b></td>
+    <td>Develop the capacity to formulate and argue for a reasoned, evidence-
+grounded position on a contested AI policy question — the core
+communication skill for AI Champions advising institutional governance
+bodies.</td>
+</tr>
+</table>
+
+<details>
+  <summary>Click here to expand the text box</summary>
+
+**Step-by-step instructions:** <br>
+1. Select one of the three contested AI policy questions from the Module 5 Scenario Set in the course platform: (A) 'Should universities require mandatory disclosure of ALL AI use that substantively shaped a student assignment's content or argument?', (B) 'Should AI-generated text be eligible for listed authorship credit in scholarly publications?', or (C) 'Should universities restrict which AI vendors faculty may use with student data, even at the cost of limiting pedagogical innovation?' 
+2. Write your position paper in the structured template below — do not write as free prose until you have completed the outline.
+3. Sentence 1 (Opening / Thesis): State your position as a clear, falsifiable claim. Someone should be able to disagree with it.
+4. Evidence Block 1: Cite one paper or policy from this workshop with a specific finding that supports your position.
+5. Evidence Block 2: Cite a second source (paper, policy, or institutional data) with a different type of support.
+6. Counterargument: State the strongest version of the opposing position — the version that is hardest to dismiss.
+7. Rebuttal: Explain why your position is more defensible despite the counterargument — identify a scope condition, a competing value, or evidence the counterargument relies on.
+8. Closing Sentence: Restate your position in light of the argument you have made.
+9. Total: 280–320 words. Do not exceed 320 words.
+
+**Position Paper Structured Outline:** <br>
+| Policy question selected (circle): (A) Student disclosure, (B) AI authorship , (C) Vendor restrictions |
+| :-- |
+| <br> |
+
+| OPENING SENTENCE — your position (falsifiable claim): |
+| :-- |
+| <br> |
+| <br> |
+
+| EVIDENCE BLOCK 1 — source + specific finding supporting your position: |
+| :-- |
+| <br> |
+| <br> |
+| <br> |
+
+| EVIDENCE BLOCK 2 — second source + different type of support: |
+| :-- |
+| <br> |
+| <br> |
+| <br> |
+
+| STRONGEST COUNTERARGUMENT (steel-man the opposing view): |
+| :-- |
+| <br> |
+| <br> |
+| <br> |
+
+| REBUTTAL — why your position is more defensible despite the counterargument: |
+| :-- |
+| <br> |
+| <br> |
+| <br> |
+
+| CLOSING SENTENCE — restate position in light of your argument: |
+| :-- |
+| <br> |
+| <br> |
+| <br> |
+
+| Guidance Hints |
+| * The Opening Sentence is the most important sentence in the paper. It must be a position, not an observation. 'AI use in student assignments is complex' is an observation. 'Universities should require disclosure of AI use whenever the AI substantially shaped an assignment's core argument, enforced through honor code procedures with graduated consequences' is a position. |
+| * For Evidence Blocks, prioritize sources you have actually read in this workshop. Noy & Zhang (2023) on productivity, Bender et al. (2021) on risks, and NIST or UNESCO principles on governance are all fair citations. Citing papers you have not read is an academic integrity issue
+ even in a workshop position paper. |
+| *  The 'Strongest Counterargument' section is where most position papers fail. Do not construct a weak version of the opposing view. Ask: What would a thoughtful, well-informed person who disagrees with me say? Write THAT argument. This is called 'steelmanning' — it is a professional and intellectual virtue, not a rhetorical concession.|
+| * 300 words is intentionally tight. Every sentence must advance your argument. Cut any sentence that only adds information without advancing the central claim. |
+
+| Common Misconceptions to Avoid |
+| * MISCONCEPTION: 'A position paper should avoid taking a strong stance to appear balanced.' <br> CORRECTION: A position paper, by definition, argues for a position. 'Balance' in a position paper is achieved by acknowledging and rebutting the strongest counterargument — not by hedging your own position into ambiguity. Institutional AI Champions need to be able to argue clearly for specific policy positions, not just describe the landscape.|
+| * MISCONCEPTION: 'Citing more sources makes a stronger argument.' <br> CORRECTION: In 300 words, two well-chosen, substantively used citations are stronger than five superficially mentioned ones. A citation should do work: it should support a specific claim, not simply signal that you have read widely. |
+| * MISCONCEPTION: 'I should choose the policy question I already have strong views on.' <br>  CORRECTION: Choosing a question where your position is less certain stretches the analytical skill more effectively. The goal is to practice evidence-based argumentation, not to validate pre-existing views. |
+
+| Best Practices |
+| :-- |
+| * Write the outline sections in order before writing connected prose. The structure prevents the most common failure: a paper that argues well in the first paragraph and gradually drifts into description or qualification.|
+| * Read your Counterargument section aloud before writing the Rebuttal. If you cannot read it without feeling it is easily dismissed, make it stronger. A weak counterargument leads to a weak rebuttal — and an unconvincing paper.|
+
+</details>
+  
+
+### Task 4: Unit-Level AI Acceptable Use Guideline Draft [30 min]
+<table>
+<tr>
+    <td><b>Purpose</b></td>
+    <td>Produce a practical, specific AI Acceptable Use Guideline for your unit, team,
+or course — a governance artifact you can actually propose, pilot, or share
+with your supervisor or committee.</td>
+</tr>
+</table>
+
+<details>
+  <summary>Click here to expand the text box</summary>
+
+**Step-by-step instructions:** <br>
+1. Review your Module 3 Workflow Canvas — it identifies the AI tools and data types relevant to your work context. Use it as input for your guideline.
+2. Complete the seven-section policy template below. Write 150–200 words total across all sections.
+3. Purpose: Why does this unit need an AI use guideline? (1–2 sentences.)
+4. Scope: Who is covered (faculty, students, staff, contractors) and for what activities?
+5. Key Definitions: Define at least three terms — 'AI-generated content,' 'AI-assisted content,' and 'approved AI tool.' These distinctions drive all subsequent decisions.
+6. Permitted Uses: List 3–4 specific use cases that are clearly acceptable.
+7. Restricted Uses: List 3–4 specific use cases that are restricted — reference a risk category (data sensitivity, student PII, academic integrity) rather than naming specific tool brands.
+8. Disclosure Requirements: When, how, and to whom should AI use be disclosed in this unit?
+9. Review Date: Set a specific date no more than 12 months from the effective date.
+
+**Unit AI Acceptable Use Guideline Template:** <br> 
+UNIT/COURSE/TEAM NAME: ___________________ EFFECTIVE DATE: ___________
+PURPOSE (1–2 sentences — why this guideline is needed for this specific unit):
+SCOPE (who is covered — be specific about roles and activities):
+
+</details>
+  
+
