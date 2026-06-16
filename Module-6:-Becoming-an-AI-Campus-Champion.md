@@ -1,4 +1,4 @@
-## Becoming an AI Champion — Design, Leadership, and Action
+## Becoming an AI Campus Champion — Design, Leadership, and Action
 
 
 ***
@@ -23,7 +23,7 @@
 1. Design an original AI adoption initiative using a seven-section canvas, grounded in evidence from across the workshop.
 2. Produce a professional stakeholder communication that introduces the initiative to a skeptical but open-minded colleague.
 3. Provide structured, evidence-grounded peer review of one peer's initiative design using a four-dimension rubric.
-4. Formulate a specific, achievable 90-day AI Champion action plan with named collaborators, milestones, and barrier-response strategies.
+4. Formulate a specific, achievable 90-day AI Campus Champion action plan with named collaborators, milestones, and barrier-response strategies.
 5. Revise your Module 1 concept map to document learning trajectory across the full six- week workshop.
 
 ***
@@ -43,25 +43,25 @@ your annotations feed directly into the task templates below.
 | **Citation:** | Wenger, E., McDermott, R., & Snyder, W. M. (2002). Seven principles for cultivating communities of practice. Cultivating Communities of Practice: a guide to managing knowledge, 4, 1-19. |
 | **Assigned section** | Course platform excerpt, covering the definition of a community of practice, the three structural elements (domain, community, practice), and why CoPs are effective vehicles for knowledge transfer in organizations. |
 | **Estimated reading time** | ~20 minutes |
-| **Why this matters** | Wenger et al.'s communities of practice (CoP) framework is the most empirically grounded model for sustained professional learning communities — including AI Champion networks. Understanding the three structural elements (domain, community, practice) allows you to design your Module 6 initiative so it sustains participation beyond an initial enthusiasm wave.|
+| **Why this matters** | Wenger et al.'s communities of practice (CoP) framework is the most empirically grounded model for sustained professional learning communities — including AI Campus Champion networks. Understanding the three structural elements (domain, community, practice) allows you to design your Module 6 initiative so it sustains participation beyond an initial enthusiasm wave.|
 
 **What to look for as you read:** <br>
 * The three structural elements of a community of practice: DOMAIN (shared area of
 knowledge/concern), COMMUNITY (relationships enabling learning), and PRACTICE
 (shared repertoire of approaches, tools, stories). All three must be present for a CoP to
 function.
-* The distinction between a community of practice and other organizational groupings: a team (defined by task), a network (defined by relationship), a community of interest (defined by shared topic without shared practice). What makes AI Champions a potential
+* The distinction between a community of practice and other organizational groupings: a team (defined by task), a network (defined by relationship), a community of interest (defined by shared topic without shared practice). What makes AI Campus Champions a potential
 CoP rather than just a network?
 * The 'value creation' argument: Wenger et al. argue that CoPs create value at three levels — individual learning, team performance, and organizational capability. Which level of value does your initiative primarily target?
 * The concept of 'cultivating' rather than 'building': CoPs cannot be created by mandate — they must be cultivated by creating the conditions for organic participation. What does this imply for how you design and launch your initiative?
 
 **Guided reading questions — annotate answers as you go:** <br>
-* **Q1:** What are the three structural elements of a community of practice? Using these three elements, describe whether the AI Champions workshop cohort currently meets the definition of a CoP — or falls short on one or more elements.
-* **Q2:** Wenger et al. distinguish between 'core members' (active contributors), 'active members' (regular participants), and 'peripheral members' (observers). How should an AI Champion initiative accommodate all three participation levels without requiring
+* **Q1:** What are the three structural elements of a community of practice? Using these three elements, describe whether the AI Campus Champions workshop cohort currently meets the definition of a CoP — or falls short on one or more elements.
+* **Q2:** Wenger et al. distinguish between 'core members' (active contributors), 'active members' (regular participants), and 'peripheral members' (observers). How should an AI Campus Champion initiative accommodate all three participation levels without requiring
 everyone to become a core member?
-* **Q3:** The book argues that CoPs cannot be mandated — they must be cultivated. What are the implications for how an AI Champion at a university should propose an AI literacy initiative to leadership? What language would create space for cultivation rather than
+* **Q3:** The book argues that CoPs cannot be mandated — they must be cultivated. What are the implications for how an AI Campus Champion at a university should propose an AI literacy initiative to leadership? What language would create space for cultivation rather than
 imposing a mandate?
-* **Q4:** Wenger et al. identify 'knowledge stewarding' as a key CoP function — the active curation and sharing of the community's knowledge. What knowledge management structures (shared resources, meeting rhythms, documentation practices) would an AI Champion network need to function as a genuine CoP?
+* **Q4:** Wenger et al. identify 'knowledge stewarding' as a key CoP function — the active curation and sharing of the community's knowledge. What knowledge management structures (shared resources, meeting rhythms, documentation practices) would an AI Campus Champion network need to function as a genuine CoP?
 
 **Key terms — write your own definition after reading:** <br>
 | Term | Your definition (in your own words) |
@@ -326,7 +326,7 @@ actual initiatives.</td>
 <tr>
     <td><b>Purpose</b></td>
     <td>Develop the peer review skills needed to provide substantive, constructive
-feedback on institutional design work — a core competency for AI Champions
+feedback on institutional design work — a core competency for AI Campus Champions
 who will advise colleagues and review proposals.</td>
 </tr>
 </table>
@@ -394,7 +394,7 @@ readings?
 | :-- |
 | * MISCONCEPTION: 'High scores in peer review show I am being collegially supportive.' <br> CORRECTION: Inflated scores are not collegial — they deprive your peer of feedback they need to improve the design before proposing it institutionally. A score of 5 means the dimension is exemplary. A score of 3 means it is adequate but has room to improve. Most first- draft initiative canvases should score 2–4 across dimensions. |
 | * MISCONCEPTION: 'Critical feedback will damage my relationship with my peer.' <br> CORRECTION: Substantive critical feedback — delivered with specific evidence and a concrete suggestion — is the most professionally respectful form of peer engagement. The implicit message is: 'I read your work carefully enough to identify where it could be stronger.' That is collegial.|
-| * MISCONCEPTION: 'Peer review is a formality — the facilitator's feedback is what really matters.' <br> CORRECTION: In professional AI Champion practice beyond this workshop, peer feedback from practitioners in diverse institutional roles will be your primary source of calibration. Developing the capacity to both give and receive substantive peer feedback is a core professional competency, not a workshop exercise. |
+| * MISCONCEPTION: 'Peer review is a formality — the facilitator's feedback is what really matters.' <br> CORRECTION: In professional AI Campus Champion practice beyond this workshop, peer feedback from practitioners in diverse institutional roles will be your primary source of calibration. Developing the capacity to both give and receive substantive peer feedback is a core professional competency, not a workshop exercise. |
 
 | Best Practices |
 | :-- |
@@ -404,7 +404,7 @@ readings?
 </details>
 
 
-### Task 4: 90-Day AI Champion Action Plan + Concept Map Revision [30 min]
+### Task 4: 90-Day AI Campus Champion Action Plan + Concept Map Revision [30 min]
 <table>
 <tr>
     <td><b>Purpose</b></td>
@@ -430,7 +430,7 @@ your Week 1 concept map to document your learning trajectory.</td>
 10. Add at least 2 new connections linking technical dimensions (Modules 1–2) to ethical/governance dimensions (Modules 4–5).
 11. Export the revised map with a new filename: 'ConceptMap_Week6_YourName.png'. Post both the Week 1 and Week 6 versions to the forum.
 
-**90-Day AI Champion Action Plan:** <br>
+**90-Day AI Campus Champion Action Plan:** <br>
 | DAYS 1–30 — Immediate actions (executable this week with existing resources): Action 1: , <br> Action 2: ,  Collaborator (named person): , Resource needed: ,  Barrier + Response: |
 | :-- |
 | <br> |
@@ -515,7 +515,7 @@ raises for you about where they should go next?
 **Discussion prompts to deepen the conversation:** <br> 
 * Looking at your 90-day plan: Which barrier are you most worried about — and is it a technical barrier, a social/organizational barrier, or a resource barrier? Wenger et al. (2002) argue that organizational barriers are the hardest to overcome. Do you agree
 based on your own experience?
-* In designing your initiative, which module's content proved most useful as evidence for your design decisions — and which module's content did you find hardest to apply? What does that pattern tell you about gaps in your own AI Champions learning?
+* In designing your initiative, which module's content proved most useful as evidence for your design decisions — and which module's content did you find hardest to apply? What does that pattern tell you about gaps in your own AI Campus Champions learning?
 * If you were designing this entire six-week workshop for your colleagues — starting from scratch — what would you keep, what would you change, and what would you add? Ground your answer in your experience across all six modules.
 
 **Forum participation norms for this module:** <br>
