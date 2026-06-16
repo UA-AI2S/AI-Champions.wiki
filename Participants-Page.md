@@ -12,7 +12,7 @@
 
 | # | Name | Your Github repo URL | Mod 1 | Mod 2 | Mod 3 | Mod 4 | Mod 5 | Mod 6 | Capstone project URL |
 | :--: | :-- | :-- | :--: | :--: | :--: |  :--: | :--: | :--: | :-- | 
-| 0 | Carlos Lizarraga | https://github.com/UA-AI2S/AI-Champions | :white_check_mark: | :hourglass_flowing_sand:| :x: |  |  |   |   | 
+| 0 | Carlos Lizarraga | https://github.com/UA-AI2S/AI-Champions | :white_check_mark: | :hourglass_flowing_sand:| :x: |  |  |   | :construction:  | 
 | 1 | Adam  Ragan Amodeo |  |   |   |    |   |    |   |   |
 | 2 | Aneta Kielar |  |   |   |    |   |    |   |   |
 | 3 | Brett Ratchford |   |   |   |    |   |    |   |   |
@@ -43,7 +43,7 @@
 
 
 
-
+<br> :point_right: [**Emojis table**](https://gist.github.com/rxaviers/7360908)
 
 
 
