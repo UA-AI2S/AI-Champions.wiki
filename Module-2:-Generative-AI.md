@@ -1,6 +1,6 @@
 ## Generative AI - Capabilities, Limitations and Prompting
 
-<p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/Generative_AI_Capabilities_and_Prompting.png" width=900>
+<p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/Generative_AI_Capabilities_and_Prompting.png" width=1000>
 
 ***
 
