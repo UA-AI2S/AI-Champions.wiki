@@ -5,8 +5,9 @@ In this program we will be using the Github platform for presenting learning mat
 **To do list:**
 1. A Github.com account is needed. If you not have an account register using your University of Arizona email account. ([Follow this tutorial](https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github)).
 2. Once you have an active Github account, proceed to create a new public repository for this program. ([Follow this tutorial](https://docs.github.com/en/repositories/creating-and-managing-repositories/quickstart-for-repositories)).  
-3. We will use the [Wiki section of Github](https://github.com/ua-data7/Trainings/wiki/Introduction-to-Github-Wikis) for creating our weekly learning journals. The wikis are written using [Markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax). 
-4. We can create 2 directories for uploading `images` and PDF `docs`.
+3. We will use the [Wiki Tab of Github](https://github.com/ua-data7/Trainings/wiki/Introduction-to-Github-Wikis) for creating our weekly learning journals. The wikis are written using a very basic [Markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) editor. 
+4. For our discussion forum we will use the [Discussion Tab](https://github.com/UA-AI2S/AI-Champions/discussions)
+5. We can create 2 directories for uploading `images` and PDF `docs`.
 <p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/GithubFileOrgExample.png" width=800>
 
 ***
