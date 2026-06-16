@@ -1,5 +1,11 @@
 ## A few tasks before we start
 
+<p><img src="https://images.unsplash.com/photo-1635144432103-47f3a18bae38?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" width=900>
+
+**Image credit:** [Irham Setyaki](https://unsplash.com/@setyaki), Unsplash.com. 
+
+***
+
 In this program we will be using the Github platform for presenting learning materials, activities description, and uploading digital products generated from each Module.
 
 **To do list:**
