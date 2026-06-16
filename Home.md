@@ -1,5 +1,4 @@
-## Welcome to the U of A AI Campus Champions Program!
-
+## Welcome to the U of A AI Campus Champions Summer 2026 Program!
 
 
 <p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/AICampusChampions-qr.png" width=150> <a href="https://github.com/UA-AI2S/AI-Champions/wiki"><b>URL:https://tinyurl.com/AICampusChampions</b></a>
@@ -10,10 +9,13 @@
 
 ***
 
-**Dates:** 6/16/2026 to 7/28/2026 <br>
-**Room:** Room 212 - Weaver Science Engineering Library, Tuesdays 10:00 AM - 11:00 AM <br>
-**Zoom:** [Link](https://arizona.zoom.us/j/81604373121?from=addon)
+### :information_source: General program information
 
+:man_technologist: **Instructor**: Carlos Lizárraga (clizarraga@arizona.edu) <br>
+:calendar: **Dates:** 6/16/2026 to 7/28/2026 <br>
+:school: **Room:** Room 212 - Weaver Science & Engineering Library, Tuesdays 10:00 AM - 11:00 AM <br>
+:computer: **Online** [**Zoom Link**](https://arizona.zoom.us/j/81604373121?from=addon) <br>
+:busts_in_silhouette: **24/7 Group Forum:** [**Discussion group**](https://github.com/UA-AI2S/AI-Champions/discussions) 
 
 
 ***
