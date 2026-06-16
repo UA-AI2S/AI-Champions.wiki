@@ -1,10 +1,10 @@
 ## Participants progress page
 
-Please update your information and progress in the UA AI Campus Champions program. 
+**Please update your information and progress in the UA AI Campus Champions program.** 
 
-(Edit, and Save page) 
+**(Edit, and save page)** 
 
-| # | Name | Github repo | Mod 1 | Mod 2 | Mod 3 | Mod 4 | Mod 5 | Mod 6 | Capstone project |
+| # | Name | Your Github repo URL | Mod 1 | Mod 2 | Mod 3 | Mod 4 | Mod 5 | Mod 6 | Capstone project URL |
 | :--: | :-- | :-- | :--: | :--: | :--: |  :--: | :--: | :--: | :-- | 
 | 0 | Carlos Lizarraga | https://github.com/UA-AI2S/AI-Champions |  :white_check_mark: |   |    |   |    |   |   |
 | 1 | Margie Arnett |  |   |   |    |   |    |   |   | 
@@ -34,7 +34,6 @@ Please update your information and progress in the UA AI Campus Champions progra
 | 25 | Gina  Jones |  |   |   |    |   |    |   |   |
 | 26  | Deb Gorombei |  |   |   |    |   |    |   |   |
 | 27  | Rozhin Yasaei |  |   |   |    |   |    |   |   |
-
 
 ***
 
