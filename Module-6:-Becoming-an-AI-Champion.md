@@ -224,15 +224,13 @@ version you could say in 30 seconds to a provost in an elevator.
 | * SECTION 1 is the hardest to write concisely. A problem statement that cannot fit in 50 words is probably describing two different problems. Force yourself to name the one problem you are actually solving. 'Faculty don't know how to use AI' is not a problem statement — it is a symptom. 'Full-time teaching faculty in the School of Education cannot currently assess whether AI-generated text in student work violates academic integrity, because no agreed definition or detection standard exists in our unit' is a problem statement. |
 | * SECTION 2 — write this section BEFORE any other. If you cannot describe your audience with specificity (including their current fluency level and their specific concern), your initiative design will be generic. The specificity of Section 2 determines the specificity of every section that follows.|
 | * SECTION 5 (Equity Considerations) is where most novice initiative designs fail. Consider three specific equity dimensions: (a) digital access — will participants need devices or internet access they may not have? (b) language — will AI tools perform equally well for participants whose primary language is not English? (c) institutional role — will part-time or contingent faculty or staff have equal access to the initiative and equal benefit from it? |
-| * SECTION 7 — Step 1 must be executable THIS WEEK with resources you already have and WITHOUT anyone else's permission. If your Step 1 requires a budget approval, a committee decision, or a leadership sign-off, it is not Step 1 — it is a precondition. Find what you can do
-independently while those processes unfold. |
+| * SECTION 7 — Step 1 must be executable THIS WEEK with resources you already have and WITHOUT anyone else's permission. If your Step 1 requires a budget approval, a committee decision, or a leadership sign-off, it is not Step 1 — it is a precondition. Find what you can do independently while those processes unfold. |
 
 | Common Misconceptions to Avoid |
 | :-- |
 | * MISCONCEPTION: 'My initiative needs to be ambitious in scope to be valuable.' <br> CORRECTION: Scope creep is the most common failure mode in institutional change initiatives (Kotter, 1996). A well-executed AI literacy workshop for five colleagues in your department is more achievable — and generates more organizational learning — than an ambitious all-campus initiative that loses momentum before launch. Start small; design for replication and scaling.|
 | * MISCONCEPTION: 'Technical barriers are the primary obstacle to AI adoption.' <br> CORRECTION: Wenger et al. (2002) and Kotter (1996) both demonstrate that social and organizational factors — trust, incentives, norms, leadership signals, time — are the primary determinants of adoption success. Design for people (their concerns, their workflows, their professional identities) not only for technology (which tool, which features). |
-| * MISCONCEPTION: 'Once I design the initiative, implementation is straightforward.' <br> CORRECTION: Implementation is where most initiatives succeed or fail. The design canvas (especially Sections 6 and 7) forces you to operationalize: who does what, by when, with what
-resources, and how you will know if it is working. Vague answers in these sections signal that the initiative has not been fully designed — only imagined. |
+| * MISCONCEPTION: 'Once I design the initiative, implementation is straightforward.' <br> CORRECTION: Implementation is where most initiatives succeed or fail. The design canvas (especially Sections 6 and 7) forces you to operationalize: who does what, by when, with what resources, and how you will know if it is working. Vague answers in these sections signal that the initiative has not been fully designed only imagined. |
 
 | Best Practices |
 | :--  |
@@ -316,8 +314,7 @@ actual initiatives./td>
 | Guidance Hints |
 | :-- |
 | * The HOOK is the most important structural decision. Skeptical audiences disengage immediately when they sense you are selling technology enthusiasm rather than addressing a problem they recognize. Lead with the problem in their language — not in AI terminology. If your audience is faculty, the hook might be: 'You've probably had at least one conversation this semester where a student asked whether they could use AI for an assignment and you didn't have a clear answer.' That is a problem they feel. 'AI is transforming higher education' is not a hook — it is an observation they may or may not agree with.|
-| * The CALL TO ACTION must be specific and executable. 'Join our AI initiative' is too large and vague — it requires decision-making. 'Would you have 20 minutes next Tuesday to look at a 1-page document I'm developing and give me your first reaction?' is specific and requires only
-conversation, not commitment. |
+| * The CALL TO ACTION must be specific and executable. 'Join our AI initiative' is too large and vague — it requires decision-making. 'Would you have 20 minutes next Tuesday to look at a 1-page document I'm developing and give me your first reaction?' is specific and requires only conversation, not commitment. |
 | * The ANTICIPATED OBJECTION section is where most communications fail. Leaving the main objection unstated signals that you have not thought critically about your proposal. Addressing it directly — especially when the objection is legitimate — builds trust and credibility. |
 
 | Common Misconceptions to Avoid |
@@ -394,21 +391,19 @@ readings?
 | <br> |
 | <br> |
 | <br> |
-
 | <br> |
 
 | Guidance Hints | 
 | :-- |
 | * Rate based on what IS in the canvas — not on what you assume the designer intended, or what you think they would include if they had more time. If an important consideration is absent from the written canvas, it is absent from the design, regardless of the designer's intentions. This is not harsh — it is the standard for genuine peer review. |
-| * For Dimension 2 (Evidence-Design Alignment), specifically check whether Section 4 (Ethical Safeguards) connects to Module 4 concepts (bias taxonomy, fairness framework), and whether Section 3 (AI Tools) references Module 2 knowledge (tool capability and limitation profiles). A canvas that could have been written without attending the workshop lacks evidence-design alignment.|
+| * For Dimension 2 (Evidence-Design Alignment), specifically check whether Section 4 (Ethical Safeguards) connects to Module 4 concepts (bias, taxonomy, fairness framework), and whether Section 3 (AI Tools) references Module 2 knowledge (tool capability and limitation profiles). A canvas that could have been written without attending the workshop lacks evidence-design alignment.|
 | * Your Open Question should be something you genuinely do not understand or a risk you actually perceive — not a pro forma positive observation reframed as a question. 'How do you plan to handle participants who have no prior experience with AI tools?' is a genuine question. 'Have you considered how great this initiative could be?' is not.|
 
 
 | Common Misconceptions to Avoid |
 | :-- |
 | * MISCONCEPTION: 'High scores in peer review show I am being collegially supportive.' <br> CORRECTION: Inflated scores are not collegial — they deprive your peer of feedback they need to improve the design before proposing it institutionally. A score of 5 means the dimension is exemplary. A score of 3 means it is adequate but has room to improve. Most first- draft initiative canvases should score 2–4 across dimensions. |
-| * MISCONCEPTION: 'Critical feedback will damage my relationship with my peer.' <br> CORRECTION: Substantive critical feedback — delivered with specific evidence and a concrete suggestion — is the most professionally respectful form of peer engagement. The
-implicit message is: 'I read your work carefully enough to identify where it could be stronger.' That is collegial.|
+| * MISCONCEPTION: 'Critical feedback will damage my relationship with my peer.' <br> CORRECTION: Substantive critical feedback — delivered with specific evidence and a concrete suggestion — is the most professionally respectful form of peer engagement. The implicit message is: 'I read your work carefully enough to identify where it could be stronger.' That is collegial.|
 | * MISCONCEPTION: 'Peer review is a formality — the facilitator's feedback is what really matters.' <br> CORRECTION: In professional AI Champion practice beyond this workshop, peer feedback from practitioners in diverse institutional roles will be your primary source of calibration. Developing the capacity to both give and receive substantive peer feedback is a core professional competency, not a workshop exercise. |
 
 | Best Practices |
@@ -446,9 +441,8 @@ your Week 1 concept map to document your learning trajectory./td>
 11. Export the revised map with a new filename: 'ConceptMap_Week6_YourName.png'. Post both the Week 1 and Week 6 versions to the forum.
 
 **90-Day AI Champion Action Plan:** <br>
-| :-- |
 | DAYS 1–30 — Immediate actions (executable this week with existing resources): Action 1: , <br> Action 2: ,  Collaborator (named person): , Resource needed: ,  Barrier + Response: |
-| : --  |
+| :-- |
 | <br> |
 | <br> |
 | <br> |
@@ -456,7 +450,7 @@ your Week 1 concept map to document your learning trajectory./td>
 | <br> |
 
 | DAYS 31–60 — Collaborative actions (require coordination with others): Action 1: , Action 2: , <br> Collaborator (named person): , Resource needed: ,  Barrier + Response: |
-| : --  |
+| :-- |
 | <br> |
 | <br> |
 | <br> |
@@ -464,7 +458,7 @@ your Week 1 concept map to document your learning trajectory./td>
 | <br> |
 
 | DAYS 61–90 — Building actions (depend on Days 1–60 outcomes): Action 1: , Action 2: , <br> Collaborator (named person): , Resource needed: , Barrier + Response: |
-| : --  |
+| :-- |
 | <br> |
 | <br> |
 | <br> |
@@ -472,12 +466,12 @@ your Week 1 concept map to document your learning trajectory./td>
 | <br> |
 
 | ONE SENTENCE describing what you will have created, changed, or established by Day 90: |
-| : --  |
+| :-- |
 | <br> |
 | <br> |
 
 | CONCEPT MAP REVISION NOTES — list the 5+ new nodes added and 3+ annotated <br> connections: |
-| : --  |
+| :-- |
 | <br> |
 | <br> |
 | <br> |
