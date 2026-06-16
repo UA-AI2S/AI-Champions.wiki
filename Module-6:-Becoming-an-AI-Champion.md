@@ -6,12 +6,7 @@
 | Information | Description |
 | :-- | :-- |
 | Duration | 1 h synchronous + 3 h independent = 4 h total |
-| Learning Purpose |  Synthesize learning from all five preceding modules into a concrete, original AI
-adoption initiative designed for your specific institutional context. You produce
-a complete initiative design, a stakeholder communication, a peer review, and
-a personal 90-day action plan — and you close the workshop by revising your
-Week 1 concept map as a capstone self-assessment of your full learning
-trajectory. |
+| Learning Purpose |  Synthesize learning from all five preceding modules into a concrete, original AI adoption initiative designed for your specific institutional context. You produce a complete initiative design, a stakeholder communication, a peer review, and a personal 90-day action plan — and you close the workshop by revising your Week 1 concept map as a capstone self-assessment of your full learning trajectory. |
 
 ***
 
@@ -19,7 +14,8 @@ trajectory. |
 
 * Retrieve your Module 1 concept map file — you will revise it as the capstone self-assessment in Task 4.
 * Retrieve your Module 3 Workflow Canvas and Module 5 Unit Guideline Draft — both are inputs to Task 1's Initiative Design Canvas.
-* Read the provided excerpt from Wenger, McDermott & Snyder (2002) Ch. 1 — posted in the course platform (3 pages).
+* Read the provided excerpt from Wenger, McDermott & Snyder (2002) posted in the course platform.
+* Read the provided excerpt from Krathwohl (2002) — the Bloom's Revised Taxonomy table and accompanying explanation.
 * Review your Reflection Journal entries from all five prior modules — they contain the raw material for your 90-day plan.
 * Identify one specific colleague you could realistically collaborate with on your initiative — you will name them in Task 4.
 
@@ -47,11 +43,7 @@ your annotations feed directly into the task templates below.
 | **Citation:** | Wenger, E., McDermott, R., & Snyder, W. M. (2002). Seven principles for cultivating communities of practice. Cultivating Communities of Practice: a guide to managing knowledge, 4, 1-19. |
 | **Assigned section** | Course platform excerpt, covering the definition of a community of practice, the three structural elements (domain, community, practice), and why CoPs are effective vehicles for knowledge transfer in organizations. |
 | **Estimated reading time** | ~20 minutes |
-| **Why this matters** | Wenger et al.'s communities of practice (CoP) framework is the most
-empirically grounded model for sustained professional learning communities
-— including AI Champion networks. Understanding the three structural
-elements (domain, community, practice) allows you to design your Module 6
-initiative so it sustains participation beyond an initial enthusiasm wave.|
+| **Why this matters** | Wenger et al.'s communities of practice (CoP) framework is the most empirically grounded model for sustained professional learning communities — including AI Champion networks. Understanding the three structural elements (domain, community, practice) allows you to design your Module 6 initiative so it sustains participation beyond an initial enthusiasm wave.|
 
 **What to look for as you read:** <br>
 * The three structural elements of a community of practice: DOMAIN (shared area of
@@ -74,24 +66,22 @@ imposing a mandate?
 **Key terms — write your own definition after reading:** <br>
 | Term | Your definition (in your own words) |
 | :-- | :-- |
-| Community of practice | | 
-| Domain (CoP) |  |
-| Community (CoP) |   |
-| Practice (CoP) |  |
-| Knowledge stewardship | |
-| Legitimate peripheral <br> participation |  |
+| **Community of practice** | | 
+| **Domain (CoP)** |  |
+| **Community (CoP)** |   |
+| **Practice (CoP)** |  |
+| **Knowledge stewardship** | |
+| **Legitimate peripheral <br> participation** |  |
 
 
-### Reading 2: A revision of Bloom's taxonomy: An overview (Krathwohl, 2002)
+### Reading 2: [A revision of Bloom's taxonomy: An overview](https://www.ou.edu/content/dam/assessment/docs/Theory%20Into%20Practice.pdf) (Krathwohl, 2002)
 
 |  | Description  |
 | :-- | :-- |
 | **Citation:** | Krathwohl, D. R. (2002). A revision of Bloom's taxonomy: An overview. Theory into practice, 41(4), 212-218. |
 | **Assigned section** | The Taxonomy Table |
 | **Estimated reading time** | ~15 minutes |
-| **Why this matters** | This workshop was explicitly designed using Bloom's Revised Taxonomy as
-its pedagogical spine — from Remember (Module 1) to Create (Module 6). Reading the framework you have been working within gives you the
-vocabulary to design AI literacy learning experiences for colleagues, and to articulate WHY the six-module progression is structured as it is. |
+| **Why this matters** | This workshop was explicitly designed using Bloom's Revised Taxonomy as its pedagogical spine — from Remember (Module 1) to Create (Module 6). Reading the framework you have been working within gives you the vocabulary to design AI literacy learning experiences for colleagues, and to articulate WHY the six-module progression is structured as it is. |
 
 **What to look for as you read:** <br>
 * The cognitive process dimension (Remember, Understand, Apply, Analyze, Evaluate, Create) and the knowledge dimension (Factual, Conceptual, Procedural, Metacognitive). Both dimensions apply to learning objective design.
@@ -247,7 +237,7 @@ version you could say in 30 seconds to a provost in an elevator.
     <td>Produce a professional, ready-to-send communication introducing your
 initiative to a skeptical but open-minded colleague — developing the practical
 communication skill that determines whether good initiative designs become
-actual initiatives./td>
+actual initiatives.</td>
 </tr>
 </table>
 
@@ -337,7 +327,7 @@ actual initiatives./td>
     <td><b>Purpose</b></td>
     <td>Develop the peer review skills needed to provide substantive, constructive
 feedback on institutional design work — a core competency for AI Champions
-who will advise colleagues and review proposals./td>
+who will advise colleagues and review proposals.</td>
 </tr>
 </table>
 
@@ -420,7 +410,7 @@ readings?
     <td><b>Purpose</b></td>
     <td>Produce a specific, achievable action plan grounded in your actual institutional
 context — and complete the workshop's capstone self-assessment by revising
-your Week 1 concept map to document your learning trajectory./td>
+your Week 1 concept map to document your learning trajectory.</td>
 </tr>
 </table>
 
