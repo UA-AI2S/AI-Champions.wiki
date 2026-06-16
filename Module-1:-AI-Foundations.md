@@ -65,12 +65,14 @@
 
 
 
-### Reading 2: [Stanford HAI AI Index 2025](https://hai.stanford.edu/assets/files/hai_ai_index_report_2025.pdf) — Executive Summary
+### Reading 2: [Stanford HAI AI Index 2025](https://hai.stanford.edu/assets/files/hai_ai_index_report_2025.pdf) — Executive Summary 
+
+** A new version of this document exist: Stanford HAI AI Index 2026](https://hai.stanford.edu/assets/files/ai_index_report_2026.pdf)**. You can see how much can change in a year.
 
 |   | Description |
 | :-- | :-- |
 | **Citation** | Maslej, N., Fattorini, L., Perrault, R., Gil, Y., Parli, V., Kariuki, N., ... & Oak, S. (2025). Artificial intelligence index report 2025. arXiv preprint arXiv:2504.07139.|
-| **Assigned section** |  Executive Summary + Chapter 4 (Economy) and Chapter 6 (education) -- navigate using the PDF bookmarks. |
+| **Assigned section** |  Executive Summary (Top Takeaways) + Chapter 4 (Economy) and Chapter 7 (education) -- navigate using the PDF bookmarks. | 
 | **Estimated reading time** | ~25 minutes |
 | **Why this matters** | The AI index is the most comprehensive annual empirical benchmark of AI'a state across technical performance, economic impact, and educational adoption. It is published by researchers, and includes both positive and negative findings. |
 
