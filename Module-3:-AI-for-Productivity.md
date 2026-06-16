@@ -1,6 +1,6 @@
 ## AI for Productivity — Practical Integration in Academic Work
 
-<p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/AI_Productivity_Technology_Guide.png" width=900>
+<p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/AI_Productivity_Technology_Guide.png" width=1000>
 
 ***
 
