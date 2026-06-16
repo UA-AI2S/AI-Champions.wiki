@@ -67,7 +67,7 @@
 
 ### Reading 2: [Stanford HAI AI Index 2025](https://hai.stanford.edu/assets/files/hai_ai_index_report_2025.pdf) — Executive Summary 
 
-**A new version of this document exist: Stanford HAI AI Index 2026](https://hai.stanford.edu/assets/files/ai_index_report_2026.pdf)**. You can see how much can change in a year.
+**A new version of this document exist: [Stanford HAI AI Index 2026](https://hai.stanford.edu/assets/files/ai_index_report_2026.pdf)**. You can see how much can change in a year.
 
 |   | Description |
 | :-- | :-- |
