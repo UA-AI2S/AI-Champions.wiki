@@ -1,5 +1,11 @@
 ## Welcome to the U of A AI Campus Champions Program!
 
+
+
+<p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/AICampusChampions-qr.png" width=150> <a href="https://github.com/UA-AI2S/AI-Champions/wiki"><b>URL:https://tinyurl.com/AICampusChampions</b></a>
+
+***
+
 <p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/6-Week_AI_Leadership_Roadmap.png" width=1000>
 
 ***
