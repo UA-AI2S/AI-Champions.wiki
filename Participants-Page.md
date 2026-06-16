@@ -19,23 +19,23 @@
 | 4 | Daniel  Johnson |  |   |   |    |   |    |   |   |
 | 5  | Deb Gorombei |  |   |   |    |   |    |   |   |
 | 6 | Elias  Ortega |  |   |   |    |   |    |   |   |
-| 7 | Fidel Rivka |   |   |   |    |   |    |   |   |
-| 8 | Gina  Jones |  |   |   |    |   |    |   |   |
-| 9 | Grant Batchelder |  |   |   |    |   |    |   |   |
-| 10 | Jeff Bishop |  |   |   |    |   |    |   |   |
-| 11 | Jeff (Jiewei) Yu |  |   |   |    |   |    |   |   |
-| 12 | Jerry Ford |  |   |   |    |   |    |   |   |
-| 13 | Jonathan Tullis |  |   |   |    |   |    |   |   |
-| 14 | Kathleen 'Katy' Prudic |  |   |   |    |   |    |   |   |
-| 15 | Kristen Chorba |   |   |   |    |   |    |   |   |
-| 16 | Laurie  Sheldon |  |   |   |    |   |    |   |   |
-| 17 | Liang  Zhang |  |   |   |    |   |    |   |   |
-| 18 | Lin  Zhang |  |   |   |    |   |    |   |   |
-| 19 | Margie Arnett |  |   |   |    |   |    |   |   | 
-| 20 | Patrick  Maes |  |   |   |    |   |    |   |   |
-| 21 | Priscila Ledezma |  |   |   |    |   |    |   |   |
-| 22 | Randi Weinstein |  |   |   |    |   |    |   |   |
-| 23 | Rey  Granillo |  |   |   |    |   |    |   |   |
+| 7 | Gina  Jones |  |   |   |    |   |    |   |   |
+| 8 | Grant Batchelder |  |   |   |    |   |    |   |   |
+| 9 | Jeff Bishop |  |   |   |    |   |    |   |   |
+| 10 | Jeff (Jiewei) Yu |  |   |   |    |   |    |   |   |
+| 11 | Jerry Ford |  |   |   |    |   |    |   |   |
+| 12 | Jonathan Tullis |  |   |   |    |   |    |   |   |
+| 13 | Kathleen 'Katy' Prudic |  |   |   |    |   |    |   |   |
+| 14 | Kristen Chorba |   |   |   |    |   |    |   |   |
+| 15 | Laurie  Sheldon |  |   |   |    |   |    |   |   |
+| 16 | Liang  Zhang |  |   |   |    |   |    |   |   |
+| 17 | Lin  Zhang |  |   |   |    |   |    |   |   |
+| 18 | Margie Arnett |  |   |   |    |   |    |   |   | 
+| 19 | Patrick  Maes |  |   |   |    |   |    |   |   |
+| 20 | Priscila Ledezma |  |   |   |    |   |    |   |   |
+| 21 | Randi Weinstein |  |   |   |    |   |    |   |   |
+| 22 | Rey  Granillo |  |   |   |    |   |    |   |   |
+| 23| Rivka Fidel |   |   |   |    |   |    |   |   |
 | 24  | Rozhin Yasaei |  |   |   |    |   |    |   |   |
 | 25 | SaiRupa (Rupa)  Murali |  |   |   |    |   |    |   |   |
 | 26 | Sam  Rathke |   |   |   |    |   |    |   |   |
