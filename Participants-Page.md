@@ -6,13 +6,13 @@
 
 ***
 
-**Please update your information and progress in the UA AI Campus Champions program.** 
+**Please update your information and progress on the UA AI Campus Champions Summer 2026 program.** 
 
 **(Edit, and save page)** 
 
 | # | Name | Your Github repo URL | Mod 1 | Mod 2 | Mod 3 | Mod 4 | Mod 5 | Mod 6 | Capstone project URL |
 | :--: | :-- | :-- | :--: | :--: | :--: |  :--: | :--: | :--: | :-- | 
-| 0 | Carlos Lizarraga | https://github.com/UA-AI2S/AI-Champions | :white_check_mark: | :hourglass_flowing_sand:| :x: | :x: | :x: |  :x: |   | 
+| 0 | Carlos Lizarraga | https://github.com/UA-AI2S/AI-Champions | :white_check_mark: | :hourglass_flowing_sand:| :x: |  |  |   |   | 
 | 1 | Adam  Ragan Amodeo |  |   |   |    |   |    |   |   |
 | 2 | Aneta Kielar |  |   |   |    |   |    |   |   |
 | 3 | Brett Ratchford |   |   |   |    |   |    |   |   |
