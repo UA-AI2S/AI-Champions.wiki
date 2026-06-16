@@ -8,7 +8,7 @@ In this program we will be using the Github platform for presenting learning mat
 3. The `code` tab is the main file directory. 
 3. We will use the [`Wiki`](https://github.com/ua-data7/Trainings/wiki/Introduction-to-Github-Wikis) tab for creating our weekly learning journals. The wikis are written using a very basic [Markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) editor. 
 4. For our discussion forum we will use the [`Discussions`](https://github.com/UA-AI2S/AI-Champions/discussions) tab.
-5. We can create 2 directories for uploading `images` and PDF `docs`. Files can be uploaded using the `Add file` tab.
+5. We can [create 2 directories](https://docs.github.com/en/repositories/working-with-files/managing-files/creating-new-files) for uploading `images` and PDF `docs`. Files can be uploaded using the `Add file` tab.
 <p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/GithubFileOrgExampleN.png" width=800>
 
 ***
