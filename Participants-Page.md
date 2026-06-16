@@ -1,12 +1,18 @@
 ## Participants progress page
 
+<p><img src="https://images.unsplash.com/photo-1497032628192-86f99bcd76bc?q=80&w=1170&auto=format&fit=crop&ixlib=rb4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" width=1000>
+
+**Image credit:** [ian dooley](https://unsplash.com/@sadswim), Unsplash.com. 
+
+***
+
 **Please update your information and progress in the UA AI Campus Champions program.** 
 
 **(Edit, and save page)** 
 
 | # | Name | Your Github repo URL | Mod 1 | Mod 2 | Mod 3 | Mod 4 | Mod 5 | Mod 6 | Capstone project URL |
 | :--: | :-- | :-- | :--: | :--: | :--: |  :--: | :--: | :--: | :-- | 
-| 0 | Carlos Lizarraga | https://github.com/UA-AI2S/AI-Champions |  :white_check_mark: |   |    |   |    |   |   |
+| 0 | Carlos Lizarraga | https://github.com/UA-AI2S/AI-Champions | :white_check_mark: | :hourglass_flowing_sand:| :x: | :x: | :x: |  :x: |   |
 | 1 | Margie Arnett |  |   |   |    |   |    |   |   | 
 | 2 | Grant Batchelder |  |   |   |    |   |    |   |   |
 | 3 | Jeff Bishop |  |   |   |    |   |    |   |   |
