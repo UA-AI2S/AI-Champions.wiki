@@ -33,12 +33,12 @@ across the six-week arc.
 
 | Module | Focus area |
 | :--: |  :-- |
-| Module 1 | AI Foundations — vocabulary, history, and current landscape  |
-| Module 2 |  Generative AI — capabilities, limitations, and prompting |
-| Module 3 |  AI for Productivity — workflow integration and academic practice |
-| Module 4 |  Bias, Fairness, and Epistemic Limits |
-| Module 5 | AI Governance, Policy, and Responsible Use  |
-| Module 6 |  AI Champion Initiative Design and Leadership |
+| Module 1 | [AI Foundations](https://github.com/UA-AI2S/AI-Champions/wiki/Module-1:-AI-Foundations) — vocabulary, history, and current landscape |
+| Module 2 |  [Generative AI](https://github.com/UA-AI2S/AI-Champions/wiki/Module-2:-Generative-AI) — capabilities, limitations, and prompting |
+| Module 3 |  [AI for Productivity](https://github.com/UA-AI2S/AI-Champions/wiki/Module-3:-AI-for-Productivity) — workflow integration and academic practice |
+| Module 4 |  [Critical Thinking about AI](https://github.com/UA-AI2S/AI-Champions/wiki/Module-4:-Critical-Thinking-About-AI) — Bias, Fairness, and Epistemic Limits |
+| Module 5 | [AI Governance](https://github.com/UA-AI2S/AI-Champions/wiki/Module-5.-AI-Governance), Policy, and Responsible Use  |
+| Module 6 |  [AI Campus Champion](https://github.com/UA-AI2S/AI-Champions/wiki/Module-6:-Becoming-an-AI-Campus-Champion) Initiative Design and Leadership |
 
 ## Target Participants
 
@@ -65,5 +65,5 @@ with explicit guidance, reading hints, and self-assessment activities.
 ***
 
 Created: 05/26/2026 (C. Lizárraga) <br>
-Updated: 06/01/2026 (C. Lizárraga)
+Updated: 06/15/2026 (C. Lizárraga)
 
