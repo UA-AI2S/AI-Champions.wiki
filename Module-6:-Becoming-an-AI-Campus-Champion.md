@@ -1,5 +1,6 @@
 ## Becoming an AI Campus Champion — Design, Leadership, and Action
 
+<p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/Becoming_an_AI_Campus_Champion.png" width=1000>
 
 ***
 
