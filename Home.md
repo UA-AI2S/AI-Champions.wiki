@@ -17,6 +17,9 @@
 :computer: **Online** [**Zoom Link**](https://arizona.zoom.us/j/81604373121?from=addon) <br>
 :busts_in_silhouette: **24/7 Group Forum:** [**Discussion group**](https://github.com/UA-AI2S/AI-Champions/discussions) 
 
+***
+
+:bookmark: [**See presentation slides**](https://docs.google.com/presentation/d/1MqqoaOP_oX1UWHQXXrxr_2kkdmztz6bdckvZFrFXcIE/edit?usp=sharing)
 
 ***
 
