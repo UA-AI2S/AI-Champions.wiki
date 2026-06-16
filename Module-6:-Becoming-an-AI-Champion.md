@@ -115,46 +115,15 @@ vocabulary to design AI literacy learning experiences for colleagues, and to art
 | **Bloom's Revised Taxonomy** | |
 | **Measurable learning objective** |  |
 
+</details> 
+
 ***
 
 ## Self-Paced Tasks
 
-### Task 1: 
 
-
-<table>
-<tr>
-    <td><b>Purpose</b></td>
-    <td></td>
-</tr>
-</table>
-
-<details>
-  <summary>Click here to expand the text box</summary>
-
-
-
-</summary>
-
-### Task 1: 
-
-
-<table>
-<tr>
-    <td><b>Purpose</b></td>
-    <td></td>
-</tr>
-</table>
-
-<details>
-  <summary>Click here to expand the text box</summary>
-
-
-
-</summary>
 
 ### Task 1: Task 1: AI Adoption Initiative Design Canvas [90 min]
-
 
 <table>
 <tr>
@@ -540,7 +509,6 @@ your Week 1 concept map to document your learning trajectory./td>
 ## Peer Participation Guide
 
 
-
 <details>
   <summary>Click here to expand the text box</summary>
 
@@ -576,6 +544,8 @@ Score yourself honestly after completing all tasks. A score of 1–2 on any crit
 content to revisit before the next synchronous session.
 
 <p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/SelfAssessmentRubric_Module6.png" width=800>
+
+</details>
 
 *** 
 
