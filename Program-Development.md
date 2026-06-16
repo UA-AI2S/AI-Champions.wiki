@@ -7,7 +7,7 @@ In this program we will be using the Github platform for presenting learning mat
 2. Once you have an active Github account, proceed to create a new public repository for this program. ([Follow this tutorial](https://docs.github.com/en/repositories/creating-and-managing-repositories/quickstart-for-repositories)).  
 3. We will use the [Wiki section of Github](https://github.com/ua-data7/Trainings/wiki/Introduction-to-Github-Wikis) for creating our weekly learning journals. The wikis are written using [Markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax). 
 4. We can create 2 directories for uploading `images` and PDF `docs`.
-
+<p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/GithubFileOrgExample.png" width=800>
 
 ***
 
