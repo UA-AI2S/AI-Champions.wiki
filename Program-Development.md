@@ -1,0 +1,17 @@
+## A few tasks before we start
+
+In this program we will be using the Github platform for presenting learning materials, activities description, and uploading digital products generated from each Module.
+
+**To do list:**
+1. A Github.com account is needed. If you not have an account register using your University of Arizona email account. ([Follow this tutorial](https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github)).
+2. Once you have an active Github account, proceed to create a new public repository for this program. ([Follow this tutorial](https://docs.github.com/en/repositories/creating-and-managing-repositories/quickstart-for-repositories)).  
+3. We will use the Wiki section of Github for creating our weekly learning journals. The wikis are written using [Markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax). 
+4. We can create 2 directories for uploading `images` and PDF `docs`.
+
+
+***
+
+Created: 06/16/2026 (C. Lizárraga) <br>
+Updated: 06/16/2026 (C. Lizárraga)
+
+ 
