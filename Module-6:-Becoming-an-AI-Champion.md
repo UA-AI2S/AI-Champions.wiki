@@ -545,31 +545,38 @@ your Week 1 concept map to document your learning trajectory./td>
   <summary>Click here to expand the text box</summary>
 
 
-### Peer Participation Guide
+### Peer Participation Guide & Self-Assessment Rubric
 
-What to post in the course forum:
+**What to post in the course forum:** <br>
 Post BOTH versions of your concept map (Week 1 and Week 6) to the Module 6 forum. In a 3-
 sentence caption: (1) Name the most significant new connection you added — the one that
 surprised you most. (2) Identify which connection best represents your learning from the
 workshop. (3) Name one node you could not add yet because you still do not understand it well
 enough to connect it correctly.
-How to respond to peers:
+
+**How to respond to peers:** <br>
 Look at a peer's Week 1 and Week 6 maps side by side. Write 3–4 sentences: (1) What is the
 most striking growth you observe? (2) Name one connection in their Week 6 map that you
 would have drawn differently — and explain how. (3) What is one question their Week 6 map
 raises for you about where they should go next?
-Discussion prompts to deepen the conversation:
-• Looking at your 90-day plan: Which barrier are you most worried about — and is it a
-technical barrier, a social/organizational barrier, or a resource barrier? Wenger et al.
-(2002) argue that organizational barriers are the hardest to overcome. Do you agree
+
+**Discussion prompts to deepen the conversation:** <br> 
+* Looking at your 90-day plan: Which barrier are you most worried about — and is it a technical barrier, a social/organizational barrier, or a resource barrier? Wenger et al. (2002) argue that organizational barriers are the hardest to overcome. Do you agree
 based on your own experience?
-• In designing your initiative, which module's content proved most useful as evidence for
-your design decisions — and which module's content did you find hardest to apply?
-What does that pattern tell you about gaps in your own AI Champions learning?
-• If you were designing this entire six-week workshop for your colleagues — starting from
-scratch — what would you keep, what would you change, and what would you add?
-Ground your answer in your experience across all six modules.
-Forum participation norms for this module:
+* In designing your initiative, which module's content proved most useful as evidence for your design decisions — and which module's content did you find hardest to apply? What does that pattern tell you about gaps in your own AI Champions learning?
+* If you were designing this entire six-week workshop for your colleagues — starting from scratch — what would you keep, what would you change, and what would you add? Ground your answer in your experience across all six modules.
+
+**Forum participation norms for this module:** <br>
+* The concept map peer exchange is the most personal of the workshop's peer activities — it reveals how someone's thinking has changed over six weeks. Approach it with care and genuine curiosity, not evaluation.
+* When reviewing a peer's 90-day plan, focus on feasibility and specificity rather than ambition. A modest but achievable plan is more valuable than an ambitious plan that will not survive the first organizational obstacle.
+*  When posting both concept maps, preserve your original Week 1 map without editing. The gap between the two maps is the evidence — do not retroactively improve Week 1.
+
+### Self-Assessment Rubric
+Score yourself honestly after completing all tasks. A score of 1–2 on any criterion signals
+content to revisit before the next synchronous session.
+
+<p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/SelfAssessmentRubric_Module6.png" width=800>
+
 *** 
 
 Created: 06/15/2026 (C. Lizárraga) <br>
