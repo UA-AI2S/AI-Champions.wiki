@@ -1,4 +1,4 @@
-## Participants progress page
+## Participants' progress page
 
 :notebook: :fast_forward: [**Summer 2026 Participants' Progress Page**](https://github.com/UA-AIFluency/CampusChampions/wiki/Summer-2026)
 
