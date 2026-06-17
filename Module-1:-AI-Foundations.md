@@ -4,6 +4,9 @@
 
 ***
 
+:computer: [**Recorded Module 1 Zoom session**](https://youtu.be/qYgWE19feiU?si=cZbI96fn-73EcrNn)
+***
+
 | Information | Description |
 | :-- | :-- |
 | Duration | 1 h synchronous + 3 h independent = 4 h total |
