@@ -4,7 +4,8 @@
 
 ***
 
-:computer: [**Recorded Module 1 Zoom session**](https://youtu.be/qYgWE19feiU?si=cZbI96fn-73EcrNn)
+:computer: [**Recorded Module 1 Zoom session**](https://youtu.be/qYgWE19feiU?si=cZbI96fn-73EcrNn) (06/16/2026)
+
 ***
 
 | Information | Description |
