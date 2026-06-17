@@ -132,12 +132,12 @@ questions) produces substantially better retention than passive reading</td>
 
 | Source & page | Claim made by the authors | Evidence or support cited | Questions it raises for my work |
 | :-- | :-- | :-- | :-- |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
+|<br> | | |
+| <br> | | |
+| <br> | | |
+| <br> | | |
+| <br> | | |
+| <br> | | |
  
 | Guiding Hints | 
 | :-- |
