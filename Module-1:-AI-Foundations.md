@@ -65,7 +65,7 @@
 | **Fine-tuning** | |
 | **In-context learning** | | 
 | **Emergence** | | 
-| Homogeneization | | 
+| **Homogenization** | | 
 
 
 
