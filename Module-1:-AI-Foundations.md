@@ -42,7 +42,7 @@
 |  | Description  |
 | :-- | :-- |
 | **Citation:** | Bommasani, R., Hudson, D. A., Adeli, E., Altman, R., Arora, S., von Arx, S., ... & Liang, P. (2021). On the opportunities and risks of foundation models. arXiv preprint arXiv:2108.07258. |
-| **Assigned section** | Section 1 (introduction, pp. 1-8) + Section 2 overview (pp. 9-18). Skip subsections 2.1–2.8 on first pass. |
+| **Assigned section** | Section 1 (Introduction, pp. 1-12) + Section 2 overview (pp. 12-19).  |
 | **Estimated reading time** | ~35 minutes |
 | **Why this matters** | This is the first systematic academic definition of the 'foundation model' paradigm — the conceptual framework underlying every frontier AI system (GPT-4o, Claude, Gemini). Reading it equips you with precise vocabulary that distinguishes you from practitioners using only popular-press descriptions. |
 
