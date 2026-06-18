@@ -152,8 +152,7 @@ questions) produces substantially better retention than passive reading</td>
 
 | Common Misconceptions to Avoid |
 | :-- |
-| * MISCONCEPTION: 'I need to understand the mathematics to understand AI.' <br> CORRECTION: The Bommasani paper is written for a broad scientific audience including social scientists and policymakers. If a mathematical expression appears, read the surrounding prose — the
-conceptual argument is what this module requires. |
+| * MISCONCEPTION: 'I need to understand the mathematics to understand AI.' <br> CORRECTION: The Bommasani paper is written for a broad scientific audience including social scientists and policymakers. If a mathematical expression appears, read the surrounding prose — the conceptual argument is what this module requires. |
 | * MISCONCEPTION: 'Foundation models know things the way humans do.'  <br> CORRECTION: LLMs are trained to predict the next token in a text sequence given prior context. They produce text that statistically matches patterns in training data. This differs fundamentally from human
 knowledge, which involves conceptual understanding, embodied experience, and intentionality. The paper itself is careful about this distinction. |
 | * MISCONCEPTION: 'The AI Index is pro-AI marketing.'  <br> CORRECTION: The Stanford HAI AI Index documents AI harms, governance failures, and technical limitations alongside progress. Its 2024 edition includes chapters on AI safety incidents, misinformation, and economic displacement concerns. Engage with it critically — don't dismiss it as advocacy. |
