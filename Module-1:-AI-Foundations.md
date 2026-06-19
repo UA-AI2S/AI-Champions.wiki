@@ -128,7 +128,7 @@ questions) produces substantially better retention than passive reading</td>
 2. Read Bommasani et al. Section 1 (pp. 1–12). Stop after every 2–3 paragraphs and complete one row.
 3. Take a 5-minute break. Do not continue without it — spacing improves consolidation.
 4. Read Bommasani et al. Section 2 overview (pp. 12–19). Add 3 more rows.
-5. Read the AI Index Executive Summary + Chapters 4 & 6. Add 3 final rows.
+5. Read the AI Index Executive Summary + Chapters 4 & 7. Add 3 final rows.
 6. Review your table. Circle the 2 rows that most directly connect to your professional work.
 7. Flag any row where your 'Question' column remains unanswered — bring it to the synchronous session.
 
