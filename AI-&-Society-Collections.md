@@ -37,6 +37,9 @@
 ### Science 
 
 
+### Technology
+
+* [Visual Transformer](https://poloclub.github.io/transformer-explainer/). Transformer is the core technology behind AI, powering models like ChatGPT, Gemini, Claude. 
 
 ***
 
