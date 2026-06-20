@@ -43,5 +43,12 @@
 
 ***
 
+## General Learning Resources on Data Science, AI/ML, and other
+
+* [UA DataLab](https://ua-datalab.github.io/). Previous trainings from the former UA Data Science Institute DataLab
+* [Data Science Learning Resources](https://github.com/ua-data7/LearningResources/wiki)
+
+***
+
 Created: 06/20/2026 (C. Lizárraga) <br>
 Updated: 06/20/2026 (C. Lizárraga)
