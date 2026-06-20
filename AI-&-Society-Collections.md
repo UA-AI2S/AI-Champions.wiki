@@ -6,17 +6,14 @@
 
 ***
 
-General references on AI Science Technology & Society.
+**General references on AI Science Technology & Society.**
 
 ### AI & Society
 * [The impact of generative artificial intelligence on socioeconomic inequalities and policy making](https://academic.oup.com/pnasnexus/article/3/6/pgae191/7689236). PNAS Nexus, Volume 3, Issue 6, June 2024, page 191. 
 
 
-### Responsible AI
 
-
-### Science 
-
+### Economy
 
 
 ### Education 
@@ -26,13 +23,19 @@ General references on AI Science Technology & Society.
 ### Healthcare 
 
 
-### Economy
+
+### Policy and Governance
 
 
-## Policy and Governance
+### Public Opinion
 
 
-### 
+### Responsible AI
+
+
+
+### Science 
+
 
 
 ***
