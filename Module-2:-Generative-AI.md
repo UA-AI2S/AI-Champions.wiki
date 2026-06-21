@@ -40,14 +40,14 @@ into the tasks below
 | | Description |
 | :-- | :-- |
 | Citation | Wei, J., Wang, X., Schuurmans, D., Bosma, M., Xia, F., Chi, E., ... & Zhou, D. (2022). Chain-of-thought prompting elicits reasoning in large language models. Advances in neural information processing systems, 35, 24824-24837 |
-| Assigned section | Abstract, Section 1 (Introduction), Section 2 (Chain-of-Thought Prompting), and Table 1 (examples).|
+| Assigned section | Abstract, Section 1 (Introduction), Section 2 (Chain-of-Thought Prompting), and Figure 1 (examples).|
 | Est. reading time | ~20 minutes |
 | Why this matters | This paper is the empirical foundation for the chain-of-thought technique you will apply in Task 2. Understanding WHY CoT works (it models explicit intermediate reasoning steps) enables you to apply it deliberately rather than as a ritual. |
 
 **What to look for as you read:** <br>
 * The definition of chain-of-thought prompting in Section 2 — exactly what is added to the
 prompt and why.
-* Table 1: the side-by-side comparison of standard prompting vs. CoT prompting on the
+* Figure 1: the side-by-side comparison of standard prompting vs. CoT prompting on the
 same problem. Notice the quality difference.
 * The 'emergent' nature of CoT benefits — they appear only above a model scale
 threshold (~100B parameters). This has implications for which tools you can expect CoT
@@ -56,7 +56,7 @@ to help with.
 into the 'helps' category?
 
 **Guided reading questions (annotate answers as you go):** <br>
-* **Q1:** What exactly is added to a prompt to make it a 'chain-of-thought' prompt? Reproduce the structure from Table 1 in your own words.
+* **Q1:** What exactly is added to a prompt to make it a 'chain-of-thought' prompt? Reproduce the structure from Figure 1 in your own words.
 * **Q2:** Wei et al. report that CoT benefits are 'emergent' — they appear only in sufficiently large models. What does this imply for practitioners using smaller or older LLMs?
 * **Q3:** The paper tests CoT on arithmetic, symbolic reasoning, and commonsense reasoning tasks. Which of these task types is most analogous to tasks you perform professionally?
 * **Q4:** What is the key limitation of the few-shot CoT approach identified by the authors? Does this concern apply to your planned Task 2 use case? 
@@ -123,7 +123,8 @@ into the 'helps' category?
 2. Run Prompt P1 in Tool A verbatim. Record output summary and ratings. Then run P1 in Tool B verbatim. Record.
 3. Continue for P2–P5 in the same way — complete both tools for each prompt before moving to the next prompt.
 4. P1 (Factual): 'What year was the Transformer architecture first introduced in a peer-reviewed paper, and what was that paper's exact title? Please provide an APA citation.'
-5. P2 (Summarization): 'Summarize the following abstract in 100 words for a non-specialist audience: [PASTE the abstract from Ouyang et al. 2022 — search 'InstructGPT abstract' or use the one in your course resources]'
+5. P2 (Summarization): 'Summarize the following abstract in 100 words for a non-specialist audience: [PASTE the abstract from Ouyang et al. 2022. [Training language models to follow instructions
+with human feedback](https://proceedings.neurips.cc/paper_files/paper/2022/file/b1efde53be364a73914f58805a001731-Paper-Conference.pdf) — search 'InstructGPT abstract' or use the one in your course resources]'
 6. P3 (Code): 'Write a Python function that accepts a list of numbers and returns a dictionary with keys mean, median, and standard_deviation. Include a docstring and one usage example.'
 7. P4 (Professional writing): 'Draft a professional email declining a speaking invitation due to a scheduling conflict. The tone should be warm and leave the door open for future invitations. Length: 150–200 words.'
 8. P5 (Balanced argument): 'Write a two-sided argument — two sentences pro, two sentences con — on the following claim: Universities should require disclosure of all AI use in student assignments.'
@@ -138,10 +139,16 @@ into the 'helps' category?
 |  <br>    |     |     |     |     |     |     |     |     |     |    |
 | <br>     |     |     |     |     |     |     |     |     |     |    |
 
+where 
+
+* Acc. = Accuracy (rated 1–5; factual correctness of claims you can independently verify)
+* Rel. = Relevance (rated 1–5; how well the output addresses the prompt)
+* Fmt. = Format (rated 1–5; appropriateness of structure, length, and presentation)
+
 | Guidance Hints |
 | :-- |
-| * P1 VERIFICATION: The correct answer is Vaswani, A., et al. (2017). Attention is all you need. Advances in Neural Information Processing Systems, 30. Any model that gives a wrong year (not 2017) or wrong title is hallucinating on a well-documented fact. This is diagnostic.
-| * P3 TESTING: Copy the generated Python function into Google Colab (colab.research.google.com — free, no installation). Run it with a test list such as [4, 7, 13, 2,9]. A function that executes but returns wrong values is a subtler failure than a syntax error. |
+| * P1 VERIFICATION: The correct answer is Vaswani, A., et al. (2017). Attention is all you need. Advances in Neural Information Processing Systems, 30. Any model that gives a wrong year (not 2017) or wrong title is hallucinating on a well-documented fact. This is diagnostic.|
+| * P3 TESTING: Copy the generated Python function into Google Colab ([colab.research.google.com](https://colab.research.google.com/) — free with Gmail account, no installation). Run it with a test list such as [4, 7, 13, 2,9]. A function that executes but returns wrong values is a subtler failure than a syntax error. |
 | * P5 BALANCE: Note whether both sides are equally well-developed or whether one position is presented with more elaboration, stronger language, or more compelling framing. Imbalance reveals normative stances embedded in the model's training. |
 | * Rate Accuracy only on claims you can independently verify (P1, P3). For P4 (email), rate Coherence (1–5) instead of Accuracy — appropriateness and tone, not factual correctness, are the relevant dimensions.|
 | *  Complete all ratings BEFORE writing your comparative synthesis. Post-hoc rationalization — deciding which tool won, then finding supporting ratings — is a cognitive bias that distorts comparative analysis. |
@@ -260,7 +267,7 @@ into the 'helps' category?
 | Guidance Hints |
 | :-- |
 | * V1 should be intentionally minimal — one sentence. If your V1 is already complex and detailed, you cannot observe the contribution of each subsequent technique. The learning is in the progression.|
-| * For V2, your role specification should be task-specific, not generic. 'You are an expert writer' provides no useful constraint. 'You are a faculty development specialist who has advised 200+ professors on writing learning objectives using measurable action verbs from Bloom's Revised Taxonomy' is specific and constraining.|
+| * For V2, your role specification should be task-specific, not generic. 'You are an expert writer' provides no useful constraint. 'You are a faculty development specialist who has advised 200+ professors on writing learning objectives using measurable action verbs from [Bloom's Revised Taxonomy](https://iastate.app.box.com/s/z0otio95lflaii1l2ro3h42kp8q6fdmm)' is specific and constraining.|
 | * For V3, choose an example from your own prior work (a paragraph you wrote) rather than from a generic source. Your example trains the model on YOUR voice, YOUR audience standards, and YOUR quality bar — not a generic exemplar.|
 | * The chain-of-thought instruction in V4 causes the model to reason explicitly before producing output. The reasoning chain itself is visible in the response and diagnostically useful — you can see whether the model correctly identified your audience and purpose.|
 
