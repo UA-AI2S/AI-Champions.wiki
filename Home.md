@@ -9,8 +9,9 @@
 
 ***
 
-### :information_source: General program information
+###  General program information
 
+:information_source:
 :man_technologist: **Instructor**: Carlos Lizárraga (clizarraga@arizona.edu) <br>
 :calendar: **Dates:** 6/16/2026 to 7/28/2026 <br>
 :school: **Room:** Room 212 - Weaver Science & Engineering Library, Tuesdays 10:00 AM - 11:00 AM <br>
