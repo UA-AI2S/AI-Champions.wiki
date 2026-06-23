@@ -13,7 +13,9 @@
 * [Anthropic Claude Desktop](https://support.claude.com/en/articles/10065433-install-claude-desktop)
 * [Google Gemini](https://gemini.google.com/app)
 * [Google NotebookLM](https://notebooklm.google.com/)
-* [U of A GenAI Platform](https://genai.arizona.edu/)
+* [Microsoft Copilot](https://copilot.microsoft.com/)
+* [U of A - GenAI Platform](https://genai.arizona.edu/)
+* [U of A - AI Verde](https://chat.cyverse.ai/)
 
 ### Prompt Engineering Basics
 
@@ -22,11 +24,22 @@
 * [GPT 101: Generative AI & Prompt Engineering](https://tyson-swetnam.github.io/intro-gpt/)
 
 
-### Other
+### University of Arizona Responsible AI
 
-* [A]()
-* [B]()
-* [C]()
+* [AI Guidelines and Principles](https://responsibleai.arizona.edu/ai-arizona/ai-guidelines-principles)
+* [AI Tools & Data Use Guide](https://responsibleai.arizona.edu/ai-tools-guide)
+* [Generative AI in Research](https://research.arizona.edu/compliance/research-integrity-program/generative-ai-in-research)
+
+### University of Arizona Guidelines
+
+* [AI Literacy in the Age of Generative AI](https://libguides.library.arizona.edu/ai-literacy-instructors). UA Libraries.
+* [Artificial Intelligence in Teaching and Learning](https://ucatt.arizona.edu/teaching/artificial-intelligence-teaching-learning). UCATT.
+* [Teaching in a World with AI](https://ucatt.arizona.edu/sites/default/files/2023-05/Coalition%20of%20Writing%20Statement%20on%20AI%20Writing.pdf). UCATT.
+
+### Other 
+
+* [AI Training and Workshops](https://responsibleai.arizona.edu/faculty-staff/training-workshops-1)
+
 
 ***
 
