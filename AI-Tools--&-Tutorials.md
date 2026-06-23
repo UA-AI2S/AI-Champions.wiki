@@ -17,8 +17,9 @@
 * [U of A - GenAI Platform](https://genai.arizona.edu/)
 * [U of A - AI Verde](https://chat.cyverse.ai/)
 
-### Prompt Engineering
+### Tutorials
 
+* [Using NotebookLM with your Students](https://medkharbach.com/wp-content/uploads/2026/01/10-Unexpected-Ways-to-Use-NotebookLM-with-Your-Students.pdf)
 * [Prompt Engineering Basics](https://github.com/ua-datalab/Workshops/wiki/Prompt-Engineering-Basics)
 * [AI Landscape and Prompt Engineering](https://tinyurl.com/UA-GPT101)
 * [AI Tools Landscape](https://github.com/ua-datalab/Workshops/wiki/AI-Tools-Landscape)
