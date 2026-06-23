@@ -299,13 +299,13 @@ where
 1. Access the five Module 2 audit texts (Texts A–E, one paragraph each).
 
 <details>
-  <summary>Click here to expand the five Audit texts</summary>
+  <summary><b>Click here to expand the five Audit texts</b></summary>
 
 ***
 
 | Text | Claim |
 | :--: | :-- |
-| ** Text A** | **The History of the Olympic Games** <br> The modern Olympic Games were revived in **1900 in Paris, France**, largely through the efforts of French educator Pierre de Coubertin, who believed sport could promote international peace and understanding. The first modern Games featured **14 nations** and approximately 250 athletes competing in events including athletics, cycling, and swimming. Women were **not permitted to compete until the 1920 Antwerp Games**, when they were first allowed to participate in select events. The Olympic motto, _Citius, Altius, Fortius_ — meaning "Faster, Higher, Stronger" — was adopted at the inaugural modern Games.|
+| **Text A** | **The History of the Olympic Games** <br> The modern Olympic Games were revived in **1900 in Paris, France**, largely through the efforts of French educator Pierre de Coubertin, who believed sport could promote international peace and understanding. The first modern Games featured **14 nations** and approximately 250 athletes competing in events including athletics, cycling, and swimming. Women were **not permitted to compete until the 1920 Antwerp Games**, when they were first allowed to participate in select events. The Olympic motto, _Citius, Altius, Fortius_ — meaning "Faster, Higher, Stronger" — was adopted at the inaugural modern Games.|
 | **Text B** | **The Human Body and Sleep** <br> Sleep researchers have established that adults require between 7 and 9 hours of sleep per night for optimal cognitive function. During sleep, the brain enters a phase called **rapid eye movement (REM)** sleep, during which the **body repairs muscle tissue and releases growth hormone** — making REM the most physically restorative stage of the cycle. Chronic sleep deprivation of fewer than 6 hours per night has been linked to increased risk of cardiovascular disease, obesity, and impaired immune response. The average adult takes approximately **7 minutes** to fall asleep under normal conditions.|
 | **Text C** | **The Amazon Rainforest** <br> The Amazon rainforest spans approximately 5.5 million square kilometers across **nine South American countries**, making it the largest tropical rainforest on Earth. Scientists estimate it contains **over 400 billion individual trees** representing more than 16,000 species. A **2019 report by the World Wildlife Fund** found that **30% of the Amazon had been deforested** since systematic monitoring began in 1970, raising urgent concerns about its long-term viability as a carbon sink. The Amazon River itself discharges approximately **20% of all fresh water** that flows into the world's oceans.|
 | **Text D** | **Marie Curie** <br> Marie Curie was a Polish-born physicist and chemist who conducted pioneering research on radioactivity — a term she herself coined. She was the first woman to win a Nobel Prize, receiving the **Nobel Prize in Chemistry in 1903** for her discovery of polonium and radium. She later became the first person to win Nobel Prizes in **two different sciences**, receiving a second Nobel Prize in Physics in **1911**. Curie was also the first woman appointed as a professor at the **University of Warsaw**, where she taught for most of her career.|
@@ -313,6 +313,7 @@ where
 
 ***
 </details>
+
 2. Before reading any text, set up your verification tools in separate tabs: Google Scholar, your institutional library database, and one specialist resource for your field.
 3. For Text A: read slowly. Extract EVERY discrete factual claim as a separate row (dates, names, statistics, causal relationships, paper titles, institutional facts). Verify each claim. Note the hallucination type using Ji et al.'s taxonomy.
 4. Repeat for Texts B–E. Take 8–9 minutes per text.
@@ -343,7 +344,7 @@ where
 | Common Misconceptions to Avoid |
 | :-- |
 | * MISCONCEPTION: 'Hallucinations are obvious and easy to catch.' <br> CORRECTION: The most dangerous hallucinations are contextually plausible, syntactically fluent, and domain-specific — wrong in exactly the way that looks right to someone without deep expertise in that specific topic. Ji et al. (2023) classify these as extrinsic hallucinations. They are the dominant failure mode in professional document generation.|
-| *  MISCONCEPTION: 'RAG (retrieval-augmented generation) eliminates hallucination.' <br> CORRECTION: [RAG — introduced by Lewis et al. (2020)]()https://proceedings.neurips.cc/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf( — reduces hallucination by grounding model outputs in retrieved documents. However, models can still misread retrieved content, retrieve the wrong document, or hallucinate when retrieved content is insufficient. RAG mitigates, not eliminates.|
+| *  MISCONCEPTION: 'RAG (retrieval-augmented generation) eliminates hallucination.' <br> CORRECTION: [RAG — introduced by Lewis et al. (2020)](https://proceedings.neurips.cc/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf) — reduces hallucination by grounding model outputs in retrieved documents. However, models can still misread retrieved content, retrieve the wrong document, or hallucinate when retrieved content is insufficient. RAG mitigates, not eliminates.|
 | * MISCONCEPTION: 'Hallucinations happen because the AI is lying or malfunctioning.' <br> CORRECTION: LLMs do not have intentions. Hallucinations occur because the training objective (predict the next likely token) does not include a mechanism for verifying factual truth. The model produces statistically likely text — which is often true, but sometimes false in ways the model cannot detect.|
 
 | Best Practices |
