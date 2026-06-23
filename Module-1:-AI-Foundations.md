@@ -2,9 +2,6 @@
 
 <p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/AI_Foundations_Student_Revision_Guide.png" width=1000>
 
-***
-
-:computer: [**Recorded Module 1 Zoom session**](https://youtu.be/qYgWE19feiU?si=cZbI96fn-73EcrNn) (06/16/2026)
 
 ***
 
