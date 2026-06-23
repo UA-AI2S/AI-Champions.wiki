@@ -8,8 +8,6 @@
 ***
 
 
-
-
 ### Generative AI Tools
 
 * [Anthropic Claude Desktop](https://support.claude.com/en/articles/10065433-install-claude-desktop)
@@ -17,7 +15,7 @@
 * [Google NotebookLM](https://notebooklm.google.com/)
 * [U of A GenAI Platform](https://genai.arizona.edu/)
 
-### Prompt Engineering
+### Prompt Engineering Basics
 
 * [AI Landscape and Prompt Engineering](https://tinyurl.com/UA-GPT101)
 * [AI Tools Landscape](https://github.com/ua-datalab/Workshops/wiki/AI-Tools-Landscape)
