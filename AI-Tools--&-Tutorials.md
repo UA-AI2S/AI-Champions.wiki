@@ -19,6 +19,7 @@
 
 ### Tutorials
 
+* [Top AI Tools for Teachers](https://medkharbach.com/wp-content/uploads/2026/01/AI-for-Teachers-in-2026-1.pdf)
 * [Using NotebookLM with your Students](https://medkharbach.com/wp-content/uploads/2026/01/10-Unexpected-Ways-to-Use-NotebookLM-with-Your-Students.pdf)
 * [Prompt Engineering Basics](https://github.com/ua-datalab/Workshops/wiki/Prompt-Engineering-Basics)
 * [AI Landscape and Prompt Engineering](https://tinyurl.com/UA-GPT101)
