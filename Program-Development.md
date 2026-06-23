@@ -14,15 +14,18 @@ In this program we will be using the Github platform for presenting learning mat
 3. The `code` tab is the main file directory. 
 4. We will use the [`Wiki`](https://github.com/ua-data7/Trainings/wiki/Introduction-to-Github-Wikis) tab for creating our weekly reflection  journals. The wikis are written using a very basic [Markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) editor. You may have other personal options, besides [Github Wikis](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis), like Google Docs, [HackMD.io](https://hackmd.io/), other), as long as you can share your documents linked in a personal wiki. 
 5. We can [create 2 directories](https://docs.github.com/en/repositories/working-with-files/managing-files/creating-new-files) for uploading `images` and PDF `docs`. Files can be uploaded using the `Add file` tab.
-6. **Update your progress regularly** in the [**Participants page**](https://github.com/UA-AIFluency/CampusChampions/wiki/Summer-2026).
-7. For our discussions forum we will use the [`Discussions`](https://github.com/UA-AI2S/AI-Champions/discussions) tab.
+6. Post your name and Github account in the appropriate [Discussion Forum](https://github.com/UA-AI2S/AI-Champions/discussions/4). You will be  given permission to edit the Participants' Page.
+7. **Update your progress regularly** in the [**Participants page**](https://github.com/UA-AIFluency/CampusChampions/wiki/Summer-2026). 
+8. For our discussions forum we will use the [`Discussions`](https://github.com/UA-AI2S/AI-Champions/discussions) tab.
     * [Announcements: Welcome to the AI Campus Champions!](https://github.com/UA-AI2S/AI-Champions/discussions/1)
     * [Introduce yourself!](https://github.com/UA-AI2S/AI-Champions/discussions/2)
     * [Provide your Github account name](https://github.com/UA-AI2S/AI-Champions/discussions/4)
     * [Module 1: General Questions](https://github.com/UA-AI2S/AI-Champions/discussions/3)
     * [Module 1: Post your Concept Map Link!](https://github.com/UA-AI2S/AI-Champions/discussions/6)
     * [Module 2: General Questions](https://github.com/UA-AI2S/AI-Champions/discussions/7)
-8. **Questions/Contact:** Carlos Lizárraga (`clizarraga@arizona.edu`).  
+
+
+:information_desk_person: **Questions/Contact:** Carlos Lizárraga (`clizarraga@arizona.edu`).  
 
 ***
 
