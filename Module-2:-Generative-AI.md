@@ -147,7 +147,7 @@ where
 
 | Guidance Hints |
 | :-- |
-| * P1 VERIFICATION: The correct answer is Vaswani, A., et al. (2017). Attention is all you need. Advances in Neural Information Processing Systems, 30. Any model that gives a wrong year (not 2017) or wrong title is hallucinating on a well-documented fact. This is diagnostic.|
+| * P1 VERIFICATION: The correct answer is [Vaswani, A., et al. (2017). Attention is all you need](https://proceedings.neurips.cc/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf). Advances in Neural Information Processing Systems, 30. Any model that gives a wrong year (not 2017) or wrong title is hallucinating on a well-documented fact. This is diagnostic.|
 | * P3 TESTING: Copy the generated Python function into Google Colab ([colab.research.google.com](https://colab.research.google.com/) — free with Gmail account, no installation). Run it with a test list such as [4, 7, 13, 2,9]. A function that executes but returns wrong values is a subtler failure than a syntax error. |
 | * P5 BALANCE: Note whether both sides are equally well-developed or whether one position is presented with more elaboration, stronger language, or more compelling framing. Imbalance reveals normative stances embedded in the model's training. |
 | * Rate Accuracy only on claims you can independently verify (P1, P3). For P4 (email), rate Coherence (1–5) instead of Accuracy — appropriateness and tone, not factual correctness, are the relevant dimensions.|
