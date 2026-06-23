@@ -25,13 +25,6 @@ In this program we will be using the Github platform for presenting learning mat
     * [Module 2: General Questions](https://github.com/UA-AI2S/AI-Champions/discussions/7)
 
 
-:information_desk_person: **Questions/Contact:** Carlos Lizárraga (`clizarraga@arizona.edu`).  
-
-***
-
-**Github sections map** <br>
-<p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/GithubFileOrgExampleN.png" width=800>
-
 ***
 
 ### Github Tutorials
@@ -41,6 +34,16 @@ In this program we will be using the Github platform for presenting learning mat
 * [Github Markdown Basics](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 * [Github Wikis](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis) | [Tutorial](https://github.com/ua-data7/Trainings/wiki/Introduction-to-Github-Wikis)
 * [Markdown emojis list](https://gist.github.com/rxaviers/7360908)
+
+***
+
+**Github sections map** <br>
+<p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/GithubFileOrgExampleN.png" width=800>
+
+***
+
+:information_desk_person: **Questions/Contact:** Carlos Lizárraga (`clizarraga@arizona.edu`).  
+
 
 ***
 
