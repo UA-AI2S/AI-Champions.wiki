@@ -7,13 +7,7 @@
 
 ***
 
-### Github
 
-* [Github Desktop](https://docs.github.com/en/desktop/overview/getting-started-with-github-desktop)
-* [Cloning a Github repository to Github Desktop](https://docs.github.com/en/desktop/adding-and-cloning-repositories/cloning-a-repository-from-github-to-github-desktop)
-* [Github Markdown Basics](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
-* [Github Wikis](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis) | [Tutorial](https://github.com/ua-data7/Trainings/wiki/Introduction-to-Github-Wikis)
-* [Markdown emojis list](https://gist.github.com/rxaviers/7360908)
 
 
 ### Generative AI Tools
