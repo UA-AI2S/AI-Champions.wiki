@@ -27,6 +27,7 @@
 ### University of Arizona Responsible AI
 
 * [AI Guidelines and Principles](https://responsibleai.arizona.edu/ai-arizona/ai-guidelines-principles)
+* [Tools and Resources](https://responsibleai.arizona.edu/students/tools-resources)
 * [AI Tools & Data Use Guide](https://responsibleai.arizona.edu/ai-tools-guide)
 * [Generative AI in Research](https://research.arizona.edu/compliance/research-integrity-program/generative-ai-in-research)
 
