@@ -327,12 +327,12 @@ where
 | Common Misconceptions to Avoid |
 | :-- |
 | * MISCONCEPTION: 'Hallucinations are obvious and easy to catch.' <br> CORRECTION: The most dangerous hallucinations are contextually plausible, syntactically fluent, and domain-specific — wrong in exactly the way that looks right to someone without deep expertise in that specific topic. Ji et al. (2023) classify these as extrinsic hallucinations. They are the dominant failure mode in professional document generation.|
-| *  MISCONCEPTION: 'RAG (retrieval-augmented generation) eliminates hallucination.' <br> CORRECTION: RAG — introduced by Lewis et al. (2020) — reduces hallucination by grounding model outputs in retrieved documents. However, models can still misread retrieved content, retrieve the wrong document, or hallucinate when retrieved content is insufficient. RAG mitigates, not eliminates.|
+| *  MISCONCEPTION: 'RAG (retrieval-augmented generation) eliminates hallucination.' <br> CORRECTION: [RAG — introduced by Lewis et al. (2020)]()https://proceedings.neurips.cc/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf( — reduces hallucination by grounding model outputs in retrieved documents. However, models can still misread retrieved content, retrieve the wrong document, or hallucinate when retrieved content is insufficient. RAG mitigates, not eliminates.|
 | * MISCONCEPTION: 'Hallucinations happen because the AI is lying or malfunctioning.' <br> CORRECTION: LLMs do not have intentions. Hallucinations occur because the training objective (predict the next likely token) does not include a mechanism for verifying factual truth. The model produces statistically likely text — which is often true, but sometimes false in ways the model cannot detect.|
 
 | Best Practices |
 | :-- |
-| *  Establish your verification workflow before starting. Opening Google Scholar, your library database, and a specialist resource in separate tabs before you begin prevents workflow interruptions that waste time and break focus.|
+| *  Establish your verification workflow before starting. Opening [Google Scholar](https://scholar.google.com/), your library database, and a specialist resource in separate tabs before you begin prevents workflow interruptions that waste time and break focus.|
 | * Calibrate your detection confidence after comparing with the answer key. If you detected fewer than 70% of actual errors, the module task that most needs attention is your systematic claim-extraction step. |
 
 
