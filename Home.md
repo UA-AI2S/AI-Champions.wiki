@@ -20,7 +20,13 @@
 
 ***
 
-:bookmark: [**See presentation slides**](https://docs.google.com/presentation/d/1MqqoaOP_oX1UWHQXXrxr_2kkdmztz6bdckvZFrFXcIE/edit?usp=sharing)
+## Presentation slides
+* :bookmark:  [**Module 1**](https://docs.google.com/presentation/d/1MqqoaOP_oX1UWHQXXrxr_2kkdmztz6bdckvZFrFXcIE/edit?usp=sharing)
+* :bookmark: [**Module 2**](https://docs.google.com/presentation/d/1kNmFod8DmYyLHwHmWHAtopOb2p72T0T1mOcSCk2Gono/edit?usp=sharing)
+
+## Recorded Zoom sessions
+
+* :computer: [**Module 1 session**](https://youtu.be/qYgWE19feiU?si=cZbI96fn-73EcrNn) (06/16/2026)
 
 ***
 
