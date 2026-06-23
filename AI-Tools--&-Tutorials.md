@@ -17,8 +17,9 @@
 * [U of A - GenAI Platform](https://genai.arizona.edu/)
 * [U of A - AI Verde](https://chat.cyverse.ai/)
 
-### Prompt Engineering Basics
+### Prompt Engineering
 
+* [Prompt Engineering Basics](https://github.com/ua-datalab/Workshops/wiki/Prompt-Engineering-Basics)
 * [AI Landscape and Prompt Engineering](https://tinyurl.com/UA-GPT101)
 * [AI Tools Landscape](https://github.com/ua-datalab/Workshops/wiki/AI-Tools-Landscape)
 * [GPT 101: Generative AI & Prompt Engineering](https://tyson-swetnam.github.io/intro-gpt/)
