@@ -17,7 +17,7 @@
 * Download the Ji et al. (2023) preprint: arxiv.org/abs/2202.03629 ([Survey of Hallucination in NLG](https://dl.acm.org/doi/full/10.1145/3571730)).
 * Download the Wei et al. (2022) [chain-of-thought paper](https://proceedings.neurips.cc/paper_files/paper/2022/file/9d5609613524ecf4f15af0f7b31abca4-Paper-Conference.pdf): arxiv.org/abs/2201.11903.
 * Identify one real professional task you will use for Task 2's prompt engineering lab — choose something you actually do.
-* Access the five Module 2 AI-generated audit texts from the course platform before Task 3.
+<!-- * Access the five Module 2 AI-generated audit texts from the course platform before Task 3. -->
 
 ## Learning Objectives for This Module
 1. Compare two LLM tools against identical prompts using a structured rubric, identifying capability and limitation patterns.
@@ -296,7 +296,23 @@ where
   <summary>Click to expand the text box</summary>
 
 **Step-by-step instructions:**<br>
-1. Access the five Module 2 audit texts from the course platform (Texts A–E, one paragraph each).
+1. Access the five Module 2 audit texts (Texts A–E, one paragraph each).
+
+<details>
+  <summary>Click here to expand the five Audit texts</summary>
+
+***
+
+| Text | Claim |
+| :--: | :-- |
+| ** Text A** | **The History of the Olympic Games** <br> The modern Olympic Games were revived in **1900 in Paris, France**, largely through the efforts of French educator Pierre de Coubertin, who believed sport could promote international peace and understanding. The first modern Games featured **14 nations** and approximately 250 athletes competing in events including athletics, cycling, and swimming. Women were **not permitted to compete until the 1920 Antwerp Games**, when they were first allowed to participate in select events. The Olympic motto, _Citius, Altius, Fortius_ — meaning "Faster, Higher, Stronger" — was adopted at the inaugural modern Games.|
+| **Text B** | **The Human Body and Sleep** <br> Sleep researchers have established that adults require between 7 and 9 hours of sleep per night for optimal cognitive function. During sleep, the brain enters a phase called **rapid eye movement (REM)** sleep, during which the **body repairs muscle tissue and releases growth hormone** — making REM the most physically restorative stage of the cycle. Chronic sleep deprivation of fewer than 6 hours per night has been linked to increased risk of cardiovascular disease, obesity, and impaired immune response. The average adult takes approximately **7 minutes** to fall asleep under normal conditions.|
+| **Text C** | **The Amazon Rainforest** <br> The Amazon rainforest spans approximately 5.5 million square kilometers across **nine South American countries**, making it the largest tropical rainforest on Earth. Scientists estimate it contains **over 400 billion individual trees** representing more than 16,000 species. A **2019 report by the World Wildlife Fund** found that **30% of the Amazon had been deforested** since systematic monitoring began in 1970, raising urgent concerns about its long-term viability as a carbon sink. The Amazon River itself discharges approximately **20% of all fresh water** that flows into the world's oceans.|
+| **Text D** | **Marie Curie** <br> Marie Curie was a Polish-born physicist and chemist who conducted pioneering research on radioactivity — a term she herself coined. She was the first woman to win a Nobel Prize, receiving the **Nobel Prize in Chemistry in 1903** for her discovery of polonium and radium. She later became the first person to win Nobel Prizes in **two different sciences**, receiving a second Nobel Prize in Physics in **1911**. Curie was also the first woman appointed as a professor at the **University of Warsaw**, where she taught for most of her career.|
+| **Text E** | **The Internet and the World Wide Web** <br> The Internet and the World Wide Web are the same technology, developed together in the late 1980s by British computer scientist **Tim Berners-Lee** working at CERN in Switzerland. Berners-Lee designed the system to allow military and government networks to survive a nuclear attack by routing data through multiple pathways — a design goal that explains why the web has no central server. By **1995**, an estimated **50 million people** worldwide were using the web for communication and information sharing, representing rapid adoption unprecedented in the history of communications technology.
+
+***
+</details>
 2. Before reading any text, set up your verification tools in separate tabs: Google Scholar, your institutional library database, and one specialist resource for your field.
 3. For Text A: read slowly. Extract EVERY discrete factual claim as a separate row (dates, names, statistics, causal relationships, paper titles, institutional facts). Verify each claim. Note the hallucination type using Ji et al.'s taxonomy.
 4. Repeat for Texts B–E. Take 8–9 minutes per text.
