@@ -36,6 +36,13 @@
 
 ###  Reading 1: [On the Opportunities and Risks of Foundation Models](https://arxiv.org/pdf/2108.07258) (Bommasani et al., 2021)
 
+<details>
+  <summary><b>Click to expand a summary NotebookLM Infographic for this reading</b></summary>
+
+<p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/Foundation_Model_Paradigm_Shift_Notes.png" width=1000>
+
+</details>
+
 |  | Description  |
 | :-- | :-- |
 | **Citation:** | Bommasani, R., Hudson, D. A., Adeli, E., Altman, R., Arora, S., von Arx, S., ... & Liang, P. (2021). On the opportunities and risks of foundation models. arXiv preprint arXiv:2108.07258. |
@@ -69,6 +76,13 @@
 ### Reading 2: [Stanford HAI AI Index 2025](https://hai.stanford.edu/assets/files/hai_ai_index_report_2025.pdf) — Executive Summary 
 
 **A new version of this document exist: [Stanford HAI AI Index 2026](https://hai.stanford.edu/assets/files/ai_index_report_2026.pdf)**. You can see how much can change in a year.
+
+<details>
+  <summary><b>Click to expand a summary NotebookLM Infographic for this reading</b></summary>
+
+<p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/2026_Global_AI_Report_Summary.png" width=1000>
+
+</details>
 
 |   | Description |
 | :-- | :-- |
