@@ -37,6 +37,13 @@ into the tasks below
 
 ### Reading 1: [Chain-of-Thought Prompting Elicits Reasoning in LLMs](https://proceedings.neurips.cc/paper_files/paper/2022/file/9d5609613524ecf4f15af0f7b31abca4-Paper-Conference.pdf) (Wei et al., 2022)
 
+<details>
+  <summary><b>Click to expand a summary NotebookLM Infographic for this reading</b></summary>
+
+<p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/Guide_to_Chain-of-Thought_Prompting.png" width=1000>
+
+</details>
+
 | | Description |
 | :-- | :-- |
 | Citation | Wei, J., Wang, X., Schuurmans, D., Bosma, M., Xia, F., Chi, E., ... & Zhou, D. (2022). Chain-of-thought prompting elicits reasoning in large language models. Advances in neural information processing systems, 35, 24824-24837 |
@@ -71,6 +78,13 @@ into the 'helps' category?
 | **Emergent ability** | | 
 
 ### Reading 2: [Survey of Hallucination in Natural Language Generation](https://dl.acm.org/doi/full/10.1145/3571730) (Ji et al., 2023)
+
+<details>
+  <summary><b>Click to expand a summary NotebookLM Infographic for this reading</b></summary>
+
+<p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/Guide_to_Large_Model_Hallucinations.png" width=1000>
+
+</details>
 
 | | Description |
 | :-- | :-- |
