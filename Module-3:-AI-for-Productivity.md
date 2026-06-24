@@ -17,7 +17,7 @@
 * Access Dell'Acqua et al. (2023) HBS Working Paper 24-013 — available free at SSRN.com (search 'Navigating the Jagged Technological Frontier').
 * Access the Noy & Zhang (2023) paper via your institutional library (Science, 381, 187– 192) or search for the NBER Working Paper version (#31161).
 * Download or bookmark a diagramming tool for Task 4's workflow sketch (same tools as Module 1).
-* Have the Module 3 Scenario Set from the course platform — four scenarios for Task 3.
+* Have the Module 3 [Scenario Set from the course platform](https://github.com/UA-AI2S/AI-Champions/blob/main/docs/AcademicIntegrityScenarios.md) — four scenarios for Task 3.
 
 ### Learning Objectives for This Module
 1. Audit five recurring professional tasks for AI integration potential using a structured multi-dimensional matrix.
@@ -246,9 +246,9 @@ appropriate AI use in professional university contexts.</td>
   <summary>Click here to expand the text box</summary>
 
 **Step-by-step instructions:** <br>
-1.  Open the four scenarios from the Module 3 course platform resource.
+1.  Open the [four scenarios from the Module 3 course platform resource](https://github.com/UA-AI2S/AI-Champions/blob/main/docs/AcademicIntegrityScenarios.md).
 2. For each scenario, write your verdict in the form below BEFORE discussing with peers.
-3. Reference at least one named policy source per verdict (your institution's policy, AAU 2023 statement, or IEEE/ACM ethical use guidelines).
+3. Reference at least one named policy source per verdict (your institution's policy, or [IEEE/ACM ethical use guidelines](https://www.acm.org/code-of-ethics)).
 4. Note where your institution's policy is silent on the scenario — gaps are important findings for AI Champions.
 
 **Scenario Verdict Form:** <br>
@@ -399,4 +399,4 @@ synchronous session.
 ***
 
 Created: 06/10/2026 (C. Lizárraga) <br>
-Updated: 06/10/2026 (C. Lizárraga) 
+Updated: 06/24/2026 (C. Lizárraga) 
