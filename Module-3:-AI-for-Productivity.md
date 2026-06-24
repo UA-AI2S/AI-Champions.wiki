@@ -39,6 +39,13 @@ into the tasks below.
 
 ### Reading 1: [Experimental Evidence on the Productivity Effects of Generative AI](https://economics.mit.edu/sites/default/files/inline-files/Noy_Zhang_1_0.pdf) (Noy & Zhang, 2023)
 
+<details>
+  <summary><b>Click to expand a summary NotebookLM Infographic for this reading</b></summary>
+
+<p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/AI_Productivity_Study_Summary_Notes.png" width=1000>
+
+</details>
+
 |  | Description  |
 | :-- | :-- |
 | **Citation:** | Noy, S., & Zhang, W. (2023). Experimental evidence on the productivity effects of generative AI. Science, 381(6654), 187–192. NBER Working Paper No. 31161. |
@@ -73,6 +80,13 @@ in applying its findings to your specific work context?
 | **Output quality assessment** | |
 
 ### Reading 2: [Navigating the Jagged Technological Frontier](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4573321) (Dell'Acqua et al., 2023)
+
+<details>
+  <summary><b>Click to expand a summary NotebookLM Infographic for this reading</b></summary>
+
+<p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/Navigating_the_Jagged_AI_Frontier.png" width=1000>
+
+</details>
 
 |  | Description  |
 | :-- | :-- |
