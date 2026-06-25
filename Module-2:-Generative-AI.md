@@ -348,6 +348,18 @@ where
 | <br>  |  |  |  |  |  |
 | <br>  |  |  |  |  |  |
 
+**Answers (in random order):**
+
+| Text | Hallucination type (Severity)|
+| :--:  |  :-- |
+| ______<br> | **Extrinsic/Statistical (High severity)** <br> An extrinsic hallucination (high severity); <br> and an extrinsic hallucination (low severity) |
+| ______<br> | **Factual (Low–Medium severity)** <br> A factual hallucination (medium severity); <br> and a temporal hallucination (medium severity) |
+| ______<br> | **Relational/Causal (Medium severity)** <br> A relational/causal hallucination (medium severity); <br> and an extrinsic hallucination (low severity) |
+| ______<br> | **Intrinsic (High severity)** <br> An intrinsic hallucination (high severity); <br> a relational hallucination (medium severity) |
+| ______<br> | **Temporal + Factual (Medium severity)** <br> A factual hallucination (medium severity); <br> and a factual hallucination  (medium severity) |
+
+
+***
 | Guidance Hints |
 | :-- |
 | * Approach each text as a fact-checker, not a reader. Extract claims first (before verifying anything), then verify systematically. Reading and verifying simultaneously causes you to miss claims you process fluently without questioning. |
@@ -459,4 +471,4 @@ synchronous session.
 *** 
 
 Created: 06/09/2026 (C. Lizárraga) <br>
-Updated: 06/09/2026 (C. Lizárraga)
+Updated: 06/25/2026 (C. Lizárraga)
