@@ -34,6 +34,10 @@
 * [AI Tools & Data Use Guide](https://responsibleai.arizona.edu/ai-tools-guide)
 * [Generative AI in Research](https://research.arizona.edu/compliance/research-integrity-program/generative-ai-in-research)
 
+**University of Arizona Educational Agreements with Commercial AI Providers:**
+* [Microsoft 365 Copilot Agreement](https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy)
+* [Generative AI in Google Workspace Privacy Hub](https://support.google.com/a/answer/15706919?hl=en)
+
 ### University of Arizona Guidelines
 
 * [AI Literacy in the Age of Generative AI](https://libguides.library.arizona.edu/ai-literacy-instructors). UA Libraries.
