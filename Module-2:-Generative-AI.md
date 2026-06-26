@@ -396,6 +396,46 @@ reference you will update throughout the workshop.</td>
 
 **Step-by-step instructions:**<br>
 1. Open the Module 2 AI Tool Landscape Map from course resources (a visual grid of tools by modality: text, image, code, audio, multimodal).
+
+<details>
+  <summary><b>Click to expand AI Tool Landscape Map</b></summary>
+
+***
+
+**Here is a representative landscape map:**
+
+| Tool | Modality | Developer | Access | Primary use case | Key institutional concern |
+| :-- | :--: | :--: | :-- | :-- | :-- |
+| ChatGPT | Text | OpenAI | Free / Paid tiers | Drafting, summarizing, brainstorming | Data entered may train future models on free tier |
+| Claude | Text | Anthropic | Free / Paid tiers | Writing, analysis, document review | Review data retention policy per tier |
+| Microsoft Copilot | Text | Microsoft | Free / Institutional | Email, documents, meetings via M365 | Often institutionally approved via Microsoft agreement |
+| Gemini | Text | Google | Free / Paid tiers | Writing, research summaries | Check whether Google Workspace version is institutional |
+| Perplexity AI | Text | Perplexity | Free / Paid tiers | Research with cited sources | Citations require independent verification |
+| NotebookLM | Text | Google | Free | Summarizing uploaded documents | Only processes documents you upload; lower data risk |
+| DALL-E | Image | OpenAI | Paid (via ChatGPT) | Generating illustrations, visual concepts | Copyright status of outputs is unsettled |
+| Adobe Firefly | Image | Adobe | Free / Institutional | Image creation and editing | Often covered by institutional Adobe license |
+| Midjourney | Image | Midjourney | Paid | High-quality image generation | Outputs are publicly visible on free plan |
+| Canva AI | Image | Canva | Free / Paid tiers | Presentations, social media graphics | Check institutional Canva agreement |
+| Stable Diffusion | Image | Stability AI | Free / Open source | Local image generation | Can be run locally; lower data exposure risk |
+| GitHub Copilot | Code | GitHub/Microsoft | Paid / Institutional | Writing and completing code | May suggest code with licensing issues |
+| Google Colab AI | Code | Google | Free | Running and explaining Python code | Good for learning; low data sensitivity |
+| Replit AI | Code | Replit | Free / Paid | Writing and running code in browser | Code projects stored on Replit servers |
+| Cursor | Code | Anysphere | Paid | Code editing with AI assistance | Codebase uploaded to external server |
+| Otter.ai | Audio | Otter | Free / Paid tiers | Meeting transcription | Meeting content — including participant names — stored externally |
+| Whisper | Audio | OpenAI | Free / Open source | Audio transcription | Can be run locally; strong privacy option |
+| Adobe Podcast | Audio | Adobe | Free | Voice recording cleanup and enhancement | Check institutional Adobe agreement |
+| Descript | Audio | Descript | Free / Paid | Podcast and video editing by transcript | Audio and video content stored on Descript servers |
+| ElevenLabs | Audio | ElevenLabs | Free / Paid | Voice generation and cloning | Voice cloning raises consent and identity concerns |
+| GPT-4o | Multimodal | OpenAI | Paid | Text, image, audio, and file input combined | Highest capability but highest data sensitivity risk |
+| Gemini Ultra | Multimodal | Google | Paid | Text, image, and document tasks | Confirm whether institutional Google account governs use |
+| Microsoft Copilot (M365) | Multimodal | Microsoft | Institutional | Email, documents, spreadsheets, meetings | Most likely to be institutionally approved and FERPA-aware |
+| Runway ML | Multimodal | Runway | Free / Paid | Video and image generation from text | Video outputs raise copyright and consent questions |
+| Claude (with files) | Multimodal | Anthropic | Free / Paid | Text plus document and image analysis | Review which plan governs data retention |
+
+***
+
+</details>
+
 2. Select 4 tools from the map that are most relevant to your role — at least one from a modality other than text.
 3. For each selected tool, complete one row in the annotation table below.
 4. For Access Status: check your institution's IT/software portal before marking 'No Access' — many universities have enterprise agreements not widely advertised.
