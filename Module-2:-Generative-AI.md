@@ -398,7 +398,7 @@ reference you will update throughout the workshop.</td>
 1. Open the Module 2 AI Tool Landscape Map from course resources (a visual grid of tools by modality: text, image, code, audio, multimodal).
 
 <details>
-  <summary><b>Click to expand AI Tool Landscape Map</b></summary>
+  <summary><b>Click to expand an AI Tool Landscape Map</b></summary>
 
 ***
 
