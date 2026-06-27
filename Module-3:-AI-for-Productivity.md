@@ -47,7 +47,7 @@ into the tasks below.
 |  | Description  |
 | :-- | :-- |
 | **Citation:** | Noy, S., & Zhang, W. (2023). Experimental evidence on the productivity effects of generative AI. Science, 381(6654), 187–192. NBER Working Paper No. 31161. |
-| **Assigned section** | Full paper — it is only 6 pages. Read entirely. |
+| **Assigned section** | Full paper — (has 6 pages in the closed Science version, and the free open version has 15 pages). Read entirely. |
 | **Estimated reading time** | ~20 minutes |
 | **Why this matters** | This is the highest-quality experimental evidence available on AI productivity effects in professional writing tasks. A randomized controlled trial with 453 college-educated workers found a 37% reduction in task completion time and improved quality, concentrated among mid-skill workers. It is the empirical anchor for Task 2's workflow documentation. |
 
