@@ -13,7 +13,7 @@
 
 ### Before You Begin — Pre-Module Checklist
 * Identify your target real work task for Task 2 before the session — a low-to-medium- stakes document or communication task.
-* Confirm your institution's current AI use guidance (IT portal, provost's office, or faculty senate statement) — have the URL or document title ready.
+* Confirm your [institution's current AI use guidance](https://responsibleai.arizona.edu/faculty-staff/overview) (IT portal, provost's office, or faculty senate statement) — have the URL or document title ready.
 * Access Dell'Acqua et al. (2023) HBS Working Paper 24-013 — available free at SSRN.com (search 'Navigating the Jagged Technological Frontier').
 * Access the Noy & Zhang (2023) paper via your institutional library (Science, 381, 187– 192) or search for the NBER Working Paper version (#31161).
 * Download or bookmark a diagramming tool for Task 4's workflow sketch (same tools as Module 1).
