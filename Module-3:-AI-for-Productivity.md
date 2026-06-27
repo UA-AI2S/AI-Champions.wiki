@@ -13,9 +13,7 @@
 
 ### Before You Begin — Pre-Module Checklist
 * Identify your target real work task for Task 2 before the session — a low-to-medium- stakes document or communication task.
-* Confirm your [institution's current AI use guidance](https://responsibleai.arizona.edu/faculty-staff/overview) — have the URL or document title ready.
-* Access Dell'Acqua et al. (2023) HBS Working Paper 24-013 — available free at SSRN.com (search 'Navigating the Jagged Technological Frontier').
-* Access the Noy & Zhang (2023) paper via your institutional library (Science, 381, 187– 192) or search for the NBER Working Paper version (#31161).
+* Confirm your [institution's current AI use guidance](https://responsibleai.arizona.edu/ai-arizona/ai-guidelines-principles) — have the URL or document title ready.
 * Download or bookmark a diagramming tool for Task 4's workflow sketch (same tools as Module 1).
 * Have the Module 3 [Scenario Set from the course platform](https://github.com/UA-AI2S/AI-Champions/blob/main/docs/AcademicIntegrityScenarios.md) — four scenarios for Task 3.
 
@@ -93,7 +91,7 @@ in applying its findings to your specific work context?
 | **Citation:** | Dell'Acqua, F., McFowland III, E., Mollick, E. R., Lifshitz-Assaf, H., Kellogg, K., Rajendran, S., ... & Lakhani, K. R. (2023). Navigating the jagged technological frontier: Field experimental evidence of the effects of AI on knowledge worker productivity and quality. Harvard business school technology & operations mgt. Unit working paper, (24-013). |
 | **Assigned section** | Abstract, Introduction, Section 3 (Experimental Design), Section 5 (Results), and Section 7 (Discussion). Skip Appendices on first read (~20 pages total). |
 | **Estimated reading time** | ~25 minutes |
-| **Why this matters** | The 'jagged frontier' is the most operationally useful mental model for deciding WHEN to use AI assistance. With 750 BCG consultants, this field experiment found +40 performance inside AI's capability frontier - and DEGRADED performance ourtside it. Understanding wht the frontier is jagged, not smooth, prevents over-reliance |
+| **Why this matters** | The 'jagged frontier' is the most operationally useful mental model for deciding WHEN to use AI assistance. With 750 BCG consultants, this field experiment found +40 performance inside AI's capability frontier - and DEGRADED performance outside it. Understanding what the frontier is jagged, not smooth, prevents over-reliance |
 
 **What to look for as you read:** <br>
 * The 'jagged frontier' definition: AI performs well on tasks INSIDE its frontier, poorly on
@@ -148,10 +146,8 @@ demand required, (c) AI integration potential (based on Module 2 knowledge), (d)
 sensitivity (1=Low, 5=High — reverse scored for integration).
 3. For each task, rate Data Sensitivity: 1=No personal/confidential data; 3=Aggregated/de-
 identified data; 5=Student PII, FERPA, HIPAA, or proprietary research data.
-4. Using the scores, identify your top two candidates (highest integration potential + lowest
-data sensitivity).
-5. Write 2–3 sentences per selected candidate explaining your selection reasoning,
-referencing at least one Dell'Acqua et al. concept (jagged frontier, centaur/cyborg).
+4. Using the scores, identify your top two candidates (highest integration potential + lowest data sensitivity).
+5. Write 2–3 sentences per selected candidate explaining your selection reasoning, referencing at least one Dell'Acqua et al. concept (jagged frontier, centaur/cyborg).
 
 
 **Workflow Audit Matrix:** <br>
