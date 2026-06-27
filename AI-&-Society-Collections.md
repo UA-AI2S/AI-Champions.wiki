@@ -45,8 +45,9 @@
 
 ## General Learning Resources on Data Science, AI/ML, and other
 
+* [GPT 101: The AI Landscape](https://tyson-swetnam.github.io/intro-gpt/ai_landscape/). Tyson Swetnam et al, University of Arizona.
 * [UA DataLab](https://ua-datalab.github.io/). Previous trainings from the former UA Data Science Institute DataLab
-* [Data Science Learning Resources](https://github.com/ua-data7/LearningResources/wiki). A collection of digital resources about a variety of Data Science Topics.
+* [Data Science Learning Resources](https://github.com/ua-data7/LearningResources/wiki). A collection of digital resources about a variety of Data Science Topics, Carlos Lizárraga, University of Arizona. 
 
 ***
 
