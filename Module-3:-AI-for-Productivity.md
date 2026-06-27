@@ -22,7 +22,7 @@
 ### Learning Objectives for This Module
 1. Audit five recurring professional tasks for AI integration potential using a structured multi-dimensional matrix.
 2. Complete one real work task using AI with full documentation of prompts, outputs, edits,time, and quality.
-3. Apply a disclosure reasoning framework to four academic integrity scenarios using institutional and AAU policy references.
+3. Apply a disclosure reasoning framework to four academic integrity scenarios using institutional and other academic policy references.
 4. Design a personal AI workflow for one task that includes input classification, prompt strategy, verification checkpoint, and disclosure decision.
 5. Interpret the Noy & Zhang (2023) and Dell'Acqua et al. (2023) findings in the context of your own workflow documentation.
 
