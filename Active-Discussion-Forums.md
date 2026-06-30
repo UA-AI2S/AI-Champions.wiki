@@ -13,32 +13,40 @@
 * [**Please provide your Github account name**](https://github.com/UA-AI2S/AI-Champions/discussions/4)  :octocat: 
 * [_What would a Wiki for this Summer Program look like?_](https://github.com/UA-AI2S/AI-Champions/discussions/13) :clipboard:
 
-## Module 1 
+## Module 1: AI Foundations 
 
 * [**General Questions**](https://github.com/UA-AI2S/AI-Champions/discussions/3) :speech_balloon:
 * [_Activities Template_](https://github.com/UA-AI2S/AI-Champions/discussions/5) :clipboard:
 * [**Post your Concept Map link**](https://github.com/UA-AI2S/AI-Champions/discussions/6) :bookmark:
 
-## Module 2 
+## Module 2: Generative AI
 * [**General Questions**](https://github.com/UA-AI2S/AI-Champions/discussions/7) :speech_balloon:
 * [_Activities Template_](https://github.com/UA-AI2S/AI-Champions/discussions/12) :clipboard:
-* [**Hallucination type do you think poses the greatest risk in YOUR professional context.**](https://github.com/UA-AI2S/AI-Champions/discussions/9) :bookmark:
-* [**Tool Comparison**](https://github.com/UA-AI2S/AI-Champions/discussions/10) :bookmark:
-* [**Which tools you plan to use for complex reasoning tasks in your role?**](https://github.com/UA-AI2S/AI-Champions/discussions/11) :bookmark:
+* [**2.1) Hallucination type do you think poses the greatest risk in YOUR professional context.**](https://github.com/UA-AI2S/AI-Champions/discussions/9) :bookmark:
+* [**2.2) Tool Comparison**](https://github.com/UA-AI2S/AI-Champions/discussions/10) :bookmark:
+* [**2.3) Which tools you plan to use for complex reasoning tasks in your role?**](https://github.com/UA-AI2S/AI-Champions/discussions/11) :bookmark:
 
 
-## Module 3
+## Module 3: AI for Productivity
 
 * [**General Questions**](https://github.com/UA-AI2S/AI-Champions/discussions/14) :speech_balloon:
+* [_Activities Template_](https://github.com/UA-AI2S/AI-Champions/discussions/19) :clipboard:
+* [**3.1) Post one concrete finding from your Task 2 Completion Log!**](https://github.com/UA-AI2S/AI-Champions/discussions/15)
+* [**3.2) About your Workflow Audit matrix**](https://github.com/UA-AI2S/AI-Champions/discussions/16) :bookmark:
+* [**3.3) Did your Task 2 documentation show you operating as a 'centaur' or a 'cyborg'?**](https://github.com/UA-AI2S/AI-Champions/discussions/17) :bookmark:
+* [**3.4) About your Scenario Analysis**](https://github.com/UA-AI2S/AI-Champions/discussions/18) :bookmark:
 
 
-## Module 4
 
 
-## Module 5
+
+## Module 4: Critical Thinking About AI
 
 
-## Module 6
+## Module 5: AI Governance
+
+
+## Module 6: Becoming an AI Campus Champion
 
 
 ***
