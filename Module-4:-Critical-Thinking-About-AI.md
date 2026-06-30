@@ -47,6 +47,13 @@ your annotations feed directly into the task templates below.
 
 ### Reading 1: [Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification](https://proceedings.mlr.press/v81/buolamwini18a/buolamwini18a.pdf) (Buolamwini & Gebru, 2018)
 
+<details>
+  <summary><b>Click here to expand a summary NotebookLM Infographic for this reading</b></summary>
+
+<p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/Intersectional_AI_Bias_Revision_Notes.png" width=900>
+
+</details>
+
 |  | Description  |
 | :-- | :-- |
 | **Citation:** | Buolamwini, J., & Gebru, T. (2018, January). Gender shades: Intersectional accuracy disparities in commercial gender classification. In Conference on fairness, accountability and transparency (pp. 77-91). PMLR. |
@@ -77,6 +84,13 @@ researchers including the ACLU in 2018 and 2019 found continued disparities.)
 | **Accuracy disparaty** | |
      
 ### Reading 2: [On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?](https://dl.acm.org/doi/pdf/10.1145/3442188.3445922) (Bender et al., 2021)
+
+<details>
+  <summary><b>Click here to expand a summary NotebookLM Infographic for this reading</b></summary>
+
+<p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/Stochastic_Parrots_AI_Research_Critique.png" width=900>
+
+</details>
 
 | | Description |
 | :-- | :-- |
