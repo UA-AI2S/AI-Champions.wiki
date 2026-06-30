@@ -18,6 +18,7 @@
 
 ### Education 
 
+* [Ahead of the Curve: What the Nation’s Largest University System Is Learning about AI](https://www.calstate.edu/impact-of-the-csu/technology/ai-empowered-csu/Pages/ai-survey.aspx). California State University. 
 
 
 ### Healthcare 
@@ -26,6 +27,9 @@
 
 ### Policy and Governance
 
+* [America AI Action Plan](https://www.whitehouse.gov/wp-content/uploads/2025/07/Americas-AI-Action-Plan.pdf)
+* [Policy Update: Executive Order on Promoting Advanced Artificial Intelligence Innovation and Security 2026](https://www.whitehouse.gov/presidential-actions/2026/06/promoting-advanced-artificial-intelligence-innovation-and-security/)
+* [Canada’s National Artificial Intelligence Strategy: AI for All](https://ised-isde.canada.ca/site/ised/sites/default/files/documents/ai-strategy-en.pdf)
 
 ### Public Opinion
 
@@ -52,4 +56,4 @@
 ***
 
 Created: 06/20/2026 (C. Lizárraga) <br>
-Updated: 06/20/2026 (C. Lizárraga)
+Updated: 06/29/2026 (C. Lizárraga)
