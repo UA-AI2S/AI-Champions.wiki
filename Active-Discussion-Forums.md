@@ -29,6 +29,8 @@
 
 ## Module 3
 
+* [**General Questions**](https://github.com/UA-AI2S/AI-Champions/discussions/14) :speech_balloon:
+
 
 ## Module 4
 
