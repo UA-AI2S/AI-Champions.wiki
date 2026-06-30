@@ -16,7 +16,7 @@
 :calendar: **Dates:** 6/16/2026 to 7/28/2026 <br>
 :school: **Room:** Room 212 - Weaver Science & Engineering Library, Tuesdays 10:00 AM - 11:00 AM <br>
 :computer: **Online** [**Zoom Link**](https://arizona.zoom.us/j/81604373121?from=addon) <br>
-:busts_in_silhouette: **24/7 Group Forum:** [**Discussion group**](https://github.com/UA-AI2S/AI-Champions/discussions) 
+:busts_in_silhouette: **24/7 Group Forum:** [**Discussion group**](https://github.com/UA-AI2S/AI-Champions/wiki/Active-Discussion-Forums) 
 
 ***
 
