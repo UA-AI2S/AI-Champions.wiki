@@ -21,8 +21,9 @@
 ***
 
 ## Presentation slides
-* :bookmark:  [**Module 1**](https://docs.google.com/presentation/d/1MqqoaOP_oX1UWHQXXrxr_2kkdmztz6bdckvZFrFXcIE/edit?usp=sharing)
+* :bookmark: [**Module 1**](https://docs.google.com/presentation/d/1MqqoaOP_oX1UWHQXXrxr_2kkdmztz6bdckvZFrFXcIE/edit?usp=sharing)
 * :bookmark: [**Module 2**](https://docs.google.com/presentation/d/1kNmFod8DmYyLHwHmWHAtopOb2p72T0T1mOcSCk2Gono/edit?usp=sharing)
+* :bookmark: [**Module 3**](https://docs.google.com/presentation/d/1hnRky7VJ9ZBPWu5B4glvak5EohfY_LyccBfK6guGnfA/edit?usp=sharing)
 
 ## Recorded Zoom sessions
 
