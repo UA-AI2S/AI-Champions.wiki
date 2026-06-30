@@ -28,8 +28,9 @@
 ### Policy and Governance
 
 * [America AI Action Plan](https://www.whitehouse.gov/wp-content/uploads/2025/07/Americas-AI-Action-Plan.pdf)
-* [Policy Update: Executive Order on Promoting Advanced Artificial Intelligence Innovation and Security 2026](https://www.whitehouse.gov/presidential-actions/2026/06/promoting-advanced-artificial-intelligence-innovation-and-security/)
 * [Canada’s National Artificial Intelligence Strategy: AI for All](https://ised-isde.canada.ca/site/ised/sites/default/files/documents/ai-strategy-en.pdf)
+* [Policy Update: Executive Order on Promoting Advanced Artificial Intelligence Innovation and Security 2026](https://www.whitehouse.gov/presidential-actions/2026/06/promoting-advanced-artificial-intelligence-innovation-and-security/)
+* [The EU Artificial Intelligence Act](https://artificialintelligenceact.eu/)
 
 ### Public Opinion
 
