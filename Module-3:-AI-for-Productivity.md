@@ -89,7 +89,7 @@ in applying its findings to your specific work context?
 |  | Description  |
 | :-- | :-- |
 | **Citation:** | Dell'Acqua, F., McFowland III, E., Mollick, E. R., Lifshitz-Assaf, H., Kellogg, K., Rajendran, S., ... & Lakhani, K. R. (2023). Navigating the jagged technological frontier: Field experimental evidence of the effects of AI on knowledge worker productivity and quality. Harvard business school technology & operations mgt. Unit working paper, (24-013). |
-| **Assigned section** | Abstract, Introduction, Section 3 (Experimental Design), Section 5 (Results), and Section 7 (Discussion). Skip Appendices on first read (~20 pages total). |
+| **Assigned section** | Abstract, Section 1 (Introduction), Section 2 (Experimental Design), Section 4 (Results), and Section 6 (Discussion) (~20 pages total). |
 | **Estimated reading time** | ~25 minutes |
 | **Why this matters** | The 'jagged frontier' is the most operationally useful mental model for deciding WHEN to use AI assistance. With 750 BCG consultants, this field experiment found +40 performance inside AI's capability frontier - and DEGRADED performance outside it. Understanding what the frontier is jagged, not smooth, prevents over-reliance |
 
@@ -409,4 +409,4 @@ synchronous session.
 ***
 
 Created: 06/10/2026 (C. Lizárraga) <br>
-Updated: 06/24/2026 (C. Lizárraga) 
+Updated: 06/29/2026 (C. Lizárraga) 
