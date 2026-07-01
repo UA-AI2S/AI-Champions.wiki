@@ -66,4 +66,4 @@ For more information, and how to enroll on these courses to obtain the correspon
 ***
 
 Created: 06/22/2026 (C. Lizárraga) <br>
-Updated: 06/22/2026 (C. Lizárraga)
+Updated: 07/01/2026 (C. Lizárraga)
