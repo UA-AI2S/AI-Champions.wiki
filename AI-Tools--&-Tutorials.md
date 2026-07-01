@@ -31,12 +31,13 @@
 * [AI Tools Landscape](https://github.com/ua-datalab/Workshops/wiki/AI-Tools-Landscape)
 * [GPT 101: Generative AI & Prompt Engineering](https://tyson-swetnam.github.io/intro-gpt/)
 
-### University of Arizona Google AI Accelerator Program
+### [University of Arizona Google AI Accelerator Program](https://www.coursera.org/programs/university-of-arizon-google-learning-program-uvmsh/view-all-collections/curated)
 
 The University of Arizona has an Educational Agreement with Google, to offer free enrollment to Google Education learning materials 
 on diverse AI topics, hosted in the Coursera educational platform. 
 
-* [U of A Google AI Accelerator Program](https://www.coursera.org/programs/university-of-arizon-google-learning-program-uvmsh/view-all-collections/curated)
+* [Google AI Essentials](https://www.coursera.org/programs/university-of-arizon-google-learning-program-uvmsh/collections/cxJwj6-rTJiScI-vqyyYvg~YFLbb?source=share)
+* [Google AI Professional Certificate](https://www.coursera.org/programs/google-ai-professional-certificate-5bdqs/collections/imHx8xoITgeh8fMaCG4H8g~yOvr0?source=share)
 
 For more information, and how to enroll on these courses to obtain the corresponding certificates, please contact Carlos Lizarraga (clizarraga@arizona.edu).
 
