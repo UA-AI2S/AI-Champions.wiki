@@ -9,6 +9,8 @@
 **General references on AI Science Technology & Society.**
 
 ### AI & Society
+
+* [One Useful Thing](https://substack.com/@oneusefulthing). Ethan Mollick. Substack.com.
 * [The impact of generative artificial intelligence on socioeconomic inequalities and policy making](https://academic.oup.com/pnasnexus/article/3/6/pgae191/7689236). PNAS Nexus, Volume 3, Issue 6, June 2024, page 191. 
 
 
