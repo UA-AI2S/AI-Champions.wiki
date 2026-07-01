@@ -17,6 +17,11 @@
 * [U of A - GenAI Platform](https://genai.arizona.edu/)
 * [U of A - AI Verde](https://chat.cyverse.ai/)
 
+#### AI Models
+
+* [AI models in HuggingFace](https://huggingface.co/models). 2.9M Model cards and model versions.
+* [**LLM Leaderboard Arena**](https://arena.ai/leaderboard), see how leading AI models stack up across text, image, vision, and more.
+
 ### Tutorials
 
 * [Top AI Tools for Teachers](https://medkharbach.com/wp-content/uploads/2026/01/AI-for-Teachers-in-2026-1.pdf)
@@ -26,6 +31,14 @@
 * [AI Tools Landscape](https://github.com/ua-datalab/Workshops/wiki/AI-Tools-Landscape)
 * [GPT 101: Generative AI & Prompt Engineering](https://tyson-swetnam.github.io/intro-gpt/)
 
+### University of Arizona Google AI Accelerator Program
+
+The University of Arizona has an Educational Agreement with Google, to offer free enrollment to Google Education learning materials 
+on diverse AI topics, hosted in the Coursera educational platform. 
+
+* [U of A Google AI Accelerator Program](https://www.coursera.org/programs/university-of-arizon-google-learning-program-uvmsh/view-all-collections/curated)
+
+For more information, and how to enroll on these courses to obtain the corresponding certificates, please contact Carlos Lizarraga (clizarraga@arizona.edu).
 
 ### University of Arizona Responsible AI
 
