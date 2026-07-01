@@ -28,6 +28,8 @@
 ## Recorded Zoom sessions
 
 * :computer: [**Module 1 session**](https://youtu.be/qYgWE19feiU?si=cZbI96fn-73EcrNn) (06/16/2026)
+* :computer: [**Module 3 session**](https://youtu.be/F7dojnLZLGM?si=8XmWyxgJRNTABfit) (06/30/2026)
+
 
 ***
 
