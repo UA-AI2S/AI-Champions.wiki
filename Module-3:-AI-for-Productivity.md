@@ -84,6 +84,18 @@ in applying its findings to your specific work context?
 
 <p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/Navigating_the_Jagged_AI_Frontier.png" width=1000>
 
+**NOTE:** As observed by our colleague Rupa Murali, the Cyborgs and Centaurs concepts can be found in one of the reference papers of the Jagged AI Frontier.
+
+**Citation:** Randazzo, S., Lifshitz-Assaf, H., Kellogg, K., Dell'Acqua, F., Mollick, E. R., Candelon, F., & Lakhani, K. R. (2025). [Cyborgs, Centaurs and Self-Automators: The Three Modes of Human-GenAI Knowledge Work and Their Implications for Skilling and the Future of Expertise](https://www.hbs.edu/ris/Publication%20Files/26-036_e7d0e59a-904c-49f1-b610-56eb2bdfe6f9.pdf). 
+The Wharton School Research Paper, Harvard Business School Working Paper, (26-036), 26-036.
+
+You can use NotebookLM to create a summary report or any other of the report options suggested by this system. 
+
+A summary infographic created with NotebookLM is presented below.
+
+<p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/Guide_to_Human-AI_Co-Creation.png" width=1000>
+
+
 </details>
 
 |  | Description  |
