@@ -8,6 +8,10 @@
 
 **General references on AI Science Technology & Society.**
 
+Let's build a must read documents that can give us an overview on AI impacts in our society. 
+
+(If you have any suggested curated materials that would be of general interest, please send me an email)
+
 ### AI & Society
 
 * [One Useful Thing](https://substack.com/@oneusefulthing). Ethan Mollick. Substack.com.
@@ -23,7 +27,7 @@
 * [Ahead of the Curve: What the Nation’s Largest University System Is Learning about AI](https://www.calstate.edu/impact-of-the-csu/technology/ai-empowered-csu/Pages/ai-survey.aspx). California State University. 
 
 
-### Healthcare 
+### Healthcare and Digital Health
 
 
 
