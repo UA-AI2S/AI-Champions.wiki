@@ -34,10 +34,10 @@ Let's build a must read documents that can give us an overview on AI impacts in 
 
 ### Policy and Governance
 
-* [America AI Action Plan](https://www.whitehouse.gov/wp-content/uploads/2025/07/Americas-AI-Action-Plan.pdf)
-* [Canada’s National Artificial Intelligence Strategy: AI for All](https://ised-isde.canada.ca/site/ised/sites/default/files/documents/ai-strategy-en.pdf)
+* [America AI Action Plan](https://www.whitehouse.gov/wp-content/uploads/2025/07/Americas-AI-Action-Plan.pdf), (2026).
+* [Canada’s National Artificial Intelligence Strategy: AI for All](https://ised-isde.canada.ca/site/ised/sites/default/files/documents/ai-strategy-en.pdf), (2026).
 * [Policy Update: Executive Order on Promoting Advanced Artificial Intelligence Innovation and Security 2026](https://www.whitehouse.gov/presidential-actions/2026/06/promoting-advanced-artificial-intelligence-innovation-and-security/)
-* [The EU Artificial Intelligence Act](https://artificialintelligenceact.eu/)
+* [The EU Artificial Intelligence Act](https://artificialintelligenceact.eu/), (2026).
 
 ### Public Opinion
 * [Women Who Use AI Seen As Incompetent; Men Who Use AI Seen As Pragmatic](https://www.forbes.com/sites/michelletravis/2026/06/25/women-who-use-ai-seen-as-incompetent-men-who-use-ai-seen-as-pragmatic/). Forbes, Jun 2026. | [Report: THE AI JUDGMENT PENALTY](https://codeforgoodnow.com/wp-content/uploads/2026/06/Research-Report-The-AI-Judgment-Penalty.pdf). Code For Good Now, 2026. 
@@ -47,7 +47,8 @@ Let's build a must read documents that can give us an overview on AI impacts in 
 
 
 ### Science 
-
+* [Artificial Intelligence/Machine Learning Explained](https://drive.google.com/file/d/1H2_QWjauxlrj1UKO2nPd8jd7J8IkKpYm/view). Steve Blank. Gordian Knot Center for
+National Security Innovation, Stanford University.
 
 ### Technology
 
