@@ -39,7 +39,7 @@ Let's build a must read documents that can give us an overview on AI impacts in 
 * [The EU Artificial Intelligence Act](https://artificialintelligenceact.eu/)
 
 ### Public Opinion
-
+* [Women Who Use AI Seen As Incompetent; Men Who Use AI Seen As Pragmatic](https://www.forbes.com/sites/michelletravis/2026/06/25/women-who-use-ai-seen-as-incompetent-men-who-use-ai-seen-as-pragmatic/). Forbes, Jun 2026. | [Report: THE AI JUDGMENT PENALTY](https://codeforgoodnow.com/wp-content/uploads/2026/06/Research-Report-The-AI-Judgment-Penalty.pdf). Code For Good Now, 2026. 
 
 ### Responsible AI
 
