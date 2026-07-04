@@ -63,4 +63,4 @@ Let's build a must read documents that can give us an overview on AI impacts in 
 ***
 
 Created: 06/20/2026 (C. Lizárraga) <br>
-Updated: 06/29/2026 (C. Lizárraga)
+Updated: 07/03/2026 (C. Lizárraga)
