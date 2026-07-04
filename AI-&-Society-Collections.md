@@ -26,6 +26,7 @@ Let's build a must read documents that can give us an overview on AI impacts in 
 
 * [2026 Student Guide to Artificial Intelligence](https://studentguidetoai.org/wp-content/uploads/2026/04/2026-Student-Guide-to-AI.pdf). Human Wisdom for the  Age of AI. Elon University and the American Association of Colleges and Universities(AAC&U), in partnership with The Princeton Review.
 * [Ahead of the Curve: What the Nation’s Largest University System Is Learning about AI](https://www.calstate.edu/impact-of-the-csu/technology/ai-empowered-csu/Pages/ai-survey.aspx). California State University. 
+* [AI and the future of education: disruptions, dilemmas and directions](https://unesdoc.unesco.org/ark:/48223/pf0000395236). UNESCO, 2025.
 * [AI Guidance for Arizona Schools](https://in.nau.edu/college-education/community-resources/arizona-institute-education-economy/generative-artificial-intelligence-education-guidance-arizona-educators/). Arizona Institute for Education and the Economy and Northern Arizona University. 
 
 ### Healthcare and Digital Health
@@ -34,10 +35,10 @@ Let's build a must read documents that can give us an overview on AI impacts in 
 
 ### Policy and Governance
 
-* [America AI Action Plan](https://www.whitehouse.gov/wp-content/uploads/2025/07/Americas-AI-Action-Plan.pdf), (2026).
-* [Canada’s National Artificial Intelligence Strategy: AI for All](https://ised-isde.canada.ca/site/ised/sites/default/files/documents/ai-strategy-en.pdf), (2026).
+* [America AI Action Plan](https://www.whitehouse.gov/wp-content/uploads/2025/07/Americas-AI-Action-Plan.pdf), 2026.
+* [Canada’s National Artificial Intelligence Strategy: AI for All](https://ised-isde.canada.ca/site/ised/sites/default/files/documents/ai-strategy-en.pdf), 2026.
 * [Policy Update: Executive Order on Promoting Advanced Artificial Intelligence Innovation and Security 2026](https://www.whitehouse.gov/presidential-actions/2026/06/promoting-advanced-artificial-intelligence-innovation-and-security/)
-* [The EU Artificial Intelligence Act](https://artificialintelligenceact.eu/), (2026).
+* [The EU Artificial Intelligence Act](https://artificialintelligenceact.eu/), 2026.
 
 ### Public Opinion
 * [Women Who Use AI Seen As Incompetent; Men Who Use AI Seen As Pragmatic](https://www.forbes.com/sites/michelletravis/2026/06/25/women-who-use-ai-seen-as-incompetent-men-who-use-ai-seen-as-pragmatic/). Forbes, Jun 2026. | [Report: THE AI JUDGMENT PENALTY](https://codeforgoodnow.com/wp-content/uploads/2026/06/Research-Report-The-AI-Judgment-Penalty.pdf). Code For Good Now, 2026. 
