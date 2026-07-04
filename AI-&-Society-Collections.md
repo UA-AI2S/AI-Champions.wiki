@@ -24,6 +24,7 @@ Let's build a must read documents that can give us an overview on AI impacts in 
 
 ### Education 
 
+* [2026 Student Guide to Artificial Intelligence](https://studentguidetoai.org/wp-content/uploads/2026/04/2026-Student-Guide-to-AI.pdf). Human Wisdom for the  Age of AI. Elon University and the American Association of Colleges and Universities(AAC&U), in partnership with The Princeton Review.
 * [Ahead of the Curve: What the Nation’s Largest University System Is Learning about AI](https://www.calstate.edu/impact-of-the-csu/technology/ai-empowered-csu/Pages/ai-survey.aspx). California State University. 
 * [AI Guidance for Arizona Schools](https://in.nau.edu/college-education/community-resources/arizona-institute-education-economy/generative-artificial-intelligence-education-guidance-arizona-educators/). Arizona Institute for Education and the Economy and Northern Arizona University. 
 
