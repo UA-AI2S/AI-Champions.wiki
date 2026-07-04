@@ -31,6 +31,21 @@
 * [AI Landscape and Prompt Engineering](https://tinyurl.com/UA-GPT101)
 * [AI Tools Landscape](https://github.com/ua-datalab/Workshops/wiki/AI-Tools-Landscape)
 * [GPT 101: Generative AI & Prompt Engineering](https://tyson-swetnam.github.io/intro-gpt/)
+* [U of A DataLab AI/ML Learning Resources](https://ua-datalab.github.io/)
+
+#### U of A AI Related Topics Presentations
+
+* [Responsible AI Use and Academic Integrity](https://tinyurl.com/ResponsibleAIandIntegrity)
+* [Responsible LLM Integration in Research Contracting: Applications for Sponsored Projects](https://tinyurl.com/ResponsibleLLM)
+* [Responsible AI Adoption: What Small Business Owners & Non-Profits Must Know Before They Deploy AI](https://tinyurl.com/ResponsibleAI-Adoption)
+* [AI Tools for the Finance & Budget Office](https://tinyurl.com/UA-FNAB-AI)
+* [From Frustration to Precision: Mastering the CRAFT of AI Prompting](https://tinyurl.com/AI2S-AIPrompting)
+* [From 300 Papers to Key Insights: AI-Powered Literature Discovery](https://tinyurl.com/AI-Literature-Discovery)
+* [From Messy Data to Clean Insights:  AI-Powered Data Wrangling](https://tinyurl.com/AI-DataWrangling)
+* [AI/ML & Data in Public Health: A Non-Coder's Toolkit!](https://github.com/ua-datalab/AI-for-Professionals/wiki)
+* [AI Tools for Natural Resources Research: A Practical Guide](https://tinyurl.com/AI-Tools-EEES-2025)
+* [AI Frontier in Climate Science](https://tinyurl.com/AI-Frontier-in-Climate)
+
 
 ### [University of Arizona Google AI Accelerator Program](https://www.coursera.org/programs/university-of-arizon-google-learning-program-uvmsh/view-all-collections/curated)
 
