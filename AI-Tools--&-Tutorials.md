@@ -11,6 +11,7 @@
 ### Generative AI Tools
 
 * [Anthropic Claude Desktop](https://support.claude.com/en/articles/10065433-install-claude-desktop)
+* [Anthropic Claude Science](https://claude.com/product/claude-science) 
 * [Google Gemini](https://gemini.google.com/app)
 * [Google NotebookLM](https://notebooklm.google.com/)
 * [Microsoft Copilot](https://copilot.microsoft.com/)
@@ -67,4 +68,4 @@ For more information, and how to enroll on these courses to obtain the correspon
 ***
 
 Created: 06/22/2026 (C. Lizárraga) <br>
-Updated: 07/01/2026 (C. Lizárraga)
+Updated: 07/03/2026 (C. Lizárraga)
