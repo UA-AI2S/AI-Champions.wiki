@@ -25,7 +25,7 @@ Let's build a must read documents that can give us an overview on AI impacts in 
 ### Education 
 
 * [Ahead of the Curve: What the Nation’s Largest University System Is Learning about AI](https://www.calstate.edu/impact-of-the-csu/technology/ai-empowered-csu/Pages/ai-survey.aspx). California State University. 
-
+* [AI Guidance for Arizona Schools](https://in.nau.edu/college-education/community-resources/arizona-institute-education-economy/generative-artificial-intelligence-education-guidance-arizona-educators/). Arizona Institute for Education and the Economy and Northern Arizona University. 
 
 ### Healthcare and Digital Health
 
