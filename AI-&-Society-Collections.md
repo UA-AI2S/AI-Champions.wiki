@@ -14,6 +14,7 @@ Let's build a must read documents that can give us an overview on AI impacts in 
 
 ### AI & Society
 
+
 * [One Useful Thing](https://substack.com/@oneusefulthing). Ethan Mollick. Substack.com.
 * [The impact of generative artificial intelligence on socioeconomic inequalities and policy making](https://academic.oup.com/pnasnexus/article/3/6/pgae191/7689236). PNAS Nexus, Volume 3, Issue 6, June 2024, page 191. 
 
@@ -45,7 +46,7 @@ Let's build a must read documents that can give us an overview on AI impacts in 
 
 ### Responsible AI
 
-
+* [AI for Good Global Commission](https://commission.aiforgood.itu.int/)
 
 ### Science 
 * [Artificial Intelligence/Machine Learning Explained](https://drive.google.com/file/d/1H2_QWjauxlrj1UKO2nPd8jd7J8IkKpYm/view). Steve Blank. Gordian Knot Center for
@@ -66,4 +67,4 @@ National Security Innovation, Stanford University.
 ***
 
 Created: 06/20/2026 (C. Lizárraga) <br>
-Updated: 07/03/2026 (C. Lizárraga)
+Updated: 07/05/2026 (C. Lizárraga)
