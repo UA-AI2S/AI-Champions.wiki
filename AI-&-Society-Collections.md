@@ -30,6 +30,10 @@ Let's build a must read documents that can give us an overview on AI impacts in 
 * [AI and the future of education: disruptions, dilemmas and directions](https://unesdoc.unesco.org/ark:/48223/pf0000395236). UNESCO, 2025.
 * [AI Guidance for Arizona Schools](https://in.nau.edu/college-education/community-resources/arizona-institute-education-economy/generative-artificial-intelligence-education-guidance-arizona-educators/). Arizona Institute for Education and the Economy and Northern Arizona University. 
 
+### Ethics, Equality, Inclusion
+
+* [When AI Imagines a Tree: How Your Chatbot’s Worldview Shapes Your Thinking](https://hai.stanford.edu/news/when-ai-imagines-a-tree-how-your-chatbots-worldview-shapes-your-thinking). Institute for Human-Centered AI, Stanford University, 2025. 
+
 ### Healthcare and Digital Health
 
 
