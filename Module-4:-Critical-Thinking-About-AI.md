@@ -94,7 +94,7 @@ researchers including the ACLU in 2018 and 2019 found continued disparities.)
 
 | | Description |
 | :-- | :-- |
-| Citation | Bender, E. M., Gebru, T., McMillan-Major, A., & Shmitchell, S. (2021, March). On the dangers of stochastic parrots: Can language models be too big?🦜. In Proceedings of the 2021 ACM conference on fairness, accountability, and transparency (pp. 610-623). |
+| Citation | Bender, E. M., Gebru, T., McMillan-Major, A., & Shmitchell, S. (2021, March). On the dangers of stochastic parrots: Can language models be too big?🦜. In Proceedings of the 2021 ACM conference on Fairness, Accountability, and Transparency (**FAccT**)(pp. 610-623). |
 | Assigned section | Abstract, Section 1 (Introduction), Section 5 (Down the Garden Path), and Section 6 (Stochastic Parrots). Use of NotebookLM support is allowed.|
 | Est. reading time | ~30 minutes |
 | Why this matters | 'Stochastic Parrots' is the most influential critical analysis of large language models published to date. It argues that LLMs produce coherent-seeming text without genuine comprehension - a 'stochastic parrot' mimicking patterns - and that this, combined with undocumented training pattern, environment costs, and bias amplification, creates serious harms. Engaging with its specific arguments (rather than dismissing or accepting them wholesome) is a core analytical skill for AI Champions.|
