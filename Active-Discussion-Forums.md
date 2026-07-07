@@ -36,11 +36,14 @@
 * [**3.3) Did your Task 2 documentation show you operating as a 'centaur' or a 'cyborg'?**](https://github.com/UA-AI2S/AI-Champions/discussions/17) :bookmark:
 * [**3.4) About your Scenario Analysis**](https://github.com/UA-AI2S/AI-Champions/discussions/18) :bookmark:
 
-
-
-
-
 ## Module 4: Critical Thinking About AI
+
+* [**General Questions**](https://github.com/UA-AI2S/AI-Champions/discussions/20) :speech_balloon:
+* [_Activities Template_]() :clipboard:
+* [**4.1) Post your Stochastic Parrots Challenge annotation (Annotation 4)**](https://github.com/UA-AI2S/AI-Champions/discussions/21) :bookmark:
+* [**4.2) Personal Bias Audit**](https://github.com/UA-AI2S/AI-Champions/discussions/22) :bookmark:
+* [**4.3) The Gender Shades paper**](https://github.com/UA-AI2S/AI-Champions/discussions/23) :bookmark:
+* [**4.4) Bender et al. and Wei et al. (Module 2) present seemingly opposing views on LLM capabilities**](https://github.com/UA-AI2S/AI-Champions/discussions/24) :bookmark:
 
 
 ## Module 5: AI Governance
@@ -52,4 +55,4 @@
 ***
 
 Created: 06/29/2026 (C. Lizárraga) <br>
-Updated: 06/30/2026 (C. Lizárraga)
+Updated: 07/07/2026 (C. Lizárraga)
