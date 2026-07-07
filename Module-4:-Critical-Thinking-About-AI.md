@@ -120,6 +120,16 @@ remove her name) affect how you read its arguments? Why or why not?
 | **Misdirected research efforts** | |
 | **Coherence without comprehension** | |
 
+
+**Note:** There are several authors trying to create a Taxonomy for classifying LLM Harms. If interested, please see: Chen, K., Afroogh, S., Murali, A., Atkinson, D., Dhurandhar, A., & Jiao, J. (2025). [LLM Harms: A Taxonomy and Discussion](https://arxiv.org/pdf/2512.05929). arXiv preprint arXiv:2512.05929.
+
+<details>
+<summary>Open here to see a summary infographic of the Chen <em>et al.</em> paper.</summary>
+
+<p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/LLM_Harms_Taxonomy_Revision_Notes.png" width=900>
+
+</details>
+
 </details>
 
 ***
