@@ -39,7 +39,7 @@
 ## Module 4: Critical Thinking About AI
 
 * [**General Questions**](https://github.com/UA-AI2S/AI-Champions/discussions/20) :speech_balloon:
-* [_Activities Template_]() :clipboard:
+* [_Activities Template_](https://github.com/UA-AIFluency/CampusChampions/wiki/S2026:-Module-4-Activities-Template) :clipboard:
 * [**4.1) Post your Stochastic Parrots Challenge annotation (Annotation 4)**](https://github.com/UA-AI2S/AI-Champions/discussions/21) :bookmark:
 * [**4.2) Personal Bias Audit**](https://github.com/UA-AI2S/AI-Champions/discussions/22) :bookmark:
 * [**4.3) The Gender Shades paper**](https://github.com/UA-AI2S/AI-Champions/discussions/23) :bookmark:
