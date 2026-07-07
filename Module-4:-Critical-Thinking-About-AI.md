@@ -336,7 +336,7 @@ extreme' — name a specific counter-argument.
 
 
 
-| ANNOTATION 4 — COMPELLING Claim (quote or paraphrase with section number): | Argument type (A–E): Why analytically compelling (1–2 sentences): |
+| ANNOTATION 4 — CHALLENGE Claim (quote or paraphrase with section number): | Argument type (A–E): Why analytically challenging (1–2 sentences): |
 | :-- | :-- |
 | <br> |  |
 | <br> |  |
@@ -347,14 +347,14 @@ extreme' — name a specific counter-argument.
 | Guidance Hints |
 | :-- |
 | * The paper makes FIVE structurally distinct arguments that deserve independent evaluation. You can find Annotation 1 highly compelling (e.g., the documentation argument — undocumented training data is an epistemically indefensible practice) while finding Annotation 4's target (the comprehension argument — LLMs cannot 'mean' anything) more contestable. Disaggregating the arguments is the core analytical skill.|
-| * For your Challenge annotation, the most intellectually productive target is the 'epistemic/comprehension' argument (type D) in Section 6.7–6.8: the claim that LLMs manipulate form without accessing meaning. Wei et al. (2022, Module 2) and other emergent-ability researchers argue that scale-emergent reasoning capabilities suggest something beyond pure pattern matching. Your challenge can engage this empirical debate rather than just asserting a general disagreement.|
+| * For your Challenge annotation, the most intellectually productive target is the 'epistemic/comprehension' argument (type D) in Section 5: the claim that LLMs manipulate form without accessing meaning. And in Section 6.2 some researchers argue that scale-emergent reasoning capabilities suggest something beyond pure pattern matching. Your challenge can engage this empirical debate rather than just asserting a general disagreement.|
 | * Note the social position of the paper's authors: two of the four authors focus their research on AI harms experienced by marginalized communities. Their choice to prioritize certain risks reflects genuine scholarly commitments — not bias or advocacy in the pejorative sense. Critical engagement with their arguments is more useful than dismissal based on perceived advocacy.|
 | * After reading, notice which argument you find easiest to challenge. Often, that is a sign that argument is presented most provocatively — which may mean it is a deliberately rhetorical move rather than the paper's strongest empirical contribution.|
 
 | Common Misconceptions to Avoid |
 | :-- |
 | * MISCONCEPTION: 'Stochastic Parrots argues that LLMs are useless.' <br> CORRECTION: The paper does not make this claim anywhere. It argues for greater care in training data documentation, more equitable distribution of AI's costs and benefits, and reorientation of research priorities. Engaging with its actual arguments rather than a caricature is the professional standard.|
-| * MISCONCEPTION: 'Challenging this paper means defending AI harms.' <br> CORRECTION: Critical engagement with a specific argument is not the same as dismissing the paper's concerns. You can challenge the comprehension argument (D) on empirical grounds from Wei et al. (2022) while fully accepting the documentation argument (A) and the bias encoding argument (C). Disaggregating claims is analytically rigorous — not politically motivated.|
+| * MISCONCEPTION: 'Challenging this paper means defending AI harms.' <br> CORRECTION: Critical engagement with a specific argument is not the same as dismissing the paper's concerns. You can challenge the comprehension argument (D) on empirical grounds from Wei et al. (2022) seen in Module 2, while fully accepting the documentation argument (A) and the bias encoding argument (C). Disaggregating claims is analytically rigorous — not politically motivated.|
 | * MISCONCEPTION: 'This paper represents the scientific consensus on LLMs.' <br> CORRECTION: There is no consensus on the epistemic status of LLMs. This paper represents a critical position from AI ethics and social computing scholars. It should be read alongside papers that contest specific claims — e.g., Wei et al. (2022) on emergent abilities, and Bommasani et al. (2021) on foundation model capabilities. Both conversations are active.|
 
 
@@ -494,4 +494,4 @@ content to revisit before the next synchronous session.
 ***
 
 Created: 06/05/2026 (C. Lizárraga) <br>
-Updated: 06/13/2026 (C. Lizárraga)
+Updated: 07/06/2026 (C. Lizárraga)
