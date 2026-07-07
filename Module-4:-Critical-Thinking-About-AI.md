@@ -490,6 +490,8 @@ content to revisit before the next synchronous session.
 
 <p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/SelfAssessmentRubric_Module4.png" width=800>
 
+
+:spiral_notepad: **Please, don't forget to update your progress in the [participants' progress page](https://github.com/UA-AIFluency/CampusChampions/wiki/Summer-2026). I hope you found this Module interesting. Thank You!**. 
 </details>
 
 ***
