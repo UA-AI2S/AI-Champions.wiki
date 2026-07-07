@@ -1,6 +1,6 @@
 ## Critical Thinking About AI — Bias, Fairness, and Epistemic Limits
 
-<p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/Critical_Thinking_About_AI_Bias.png" width=1000>
+<p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/Critical_Thinking_About_AI_Fairness.png" width=1000>
 
 ***
 
