@@ -57,7 +57,7 @@ your annotations feed directly into the task templates below.
 |  | Description  |
 | :-- | :-- |
 | **Citation:** | Buolamwini, J., & Gebru, T. (2018, January). Gender shades: Intersectional accuracy disparities in commercial gender classification. In Conference on fairness, accountability and transparency (pp. 77-91). PMLR. |
-| **Assigned section** | Full paper - all 15 pages. Read the Methods section carefully before the Results. Pay attention to the Fitzpatrick skin tone classification system used. |
+| **Assigned section** | Full paper - all 15 pages. Read the Methods section (3.4), carefully before the Results. Pay attention to the Fitzpatrick skin tone classification system used. Use of NotebookLM support is allowed.|
 | **Estimated reading time** | ~35 minutes |
 | **Why this matters** | Gender Shades is the single most cited empirical demonstration of intersectional bias in a commercial AI system. It showed up to a 34.7 percentage-point accuracy gap between lighter-skinned males and darker- skinned females in facial analysis systems sold by IBM, Microsoft, and Face++. It triggered corporate policy changes and demonstrates the entire analytical pipeline: measurement design → finding → causal attribution → remediation assessment. |
 
@@ -95,7 +95,7 @@ researchers including the ACLU in 2018 and 2019 found continued disparities.)
 | | Description |
 | :-- | :-- |
 | Citation | Bender, E. M., Gebru, T., McMillan-Major, A., & Shmitchell, S. (2021, March). On the dangers of stochastic parrots: Can language models be too big?🦜. In Proceedings of the 2021 ACM conference on fairness, accountability, and transparency (pp. 610-623). |
-| Assigned section | Abstract, Section 1 (Introduction, pp. Section 6 (pp. 615–619).|
+| Assigned section | Abstract, Section 1 (Introduction), Section 5 (Down the Garden Path), and Section 6 (Stochastic Parrots). Use of NotebookLM support is allowed.|
 | Est. reading time | ~30 minutes |
 | Why this matters | 'Stochastic Parrots' is the most influential critical analysis of large language models published to date. It argues that LLMs produce coherent-seeming text without genuine comprehension - a 'stochastic parrot' mimicking patterns - and that this, combined with undocumented training pattern, environment costs, and bias amplification, creates serious harms. Engaging with its specific arguments (rather than dismissing or accepting them wholesome) is a core analytical skill for AI Champions.|
 
@@ -213,7 +213,7 @@ institutions on AI risk.</td>
 | Guidance Hints |
 | :-- |
 | * Read the Methods section of Gender Shades before the Results. The experimental design (who was in the dataset, how skin tone was classified using the Fitzpatrick scale, which commercial APIs were tested) is essential for interpreting what the 34.7 percentage-point gap actually proves and what it cannot prove. |
-| * Section 3's root cause taxonomy comes from Barocas, Hardt & Narayanan (2023, fairmlbook.org Ch. 1). Most landmark cases involve MULTIPLE bias types simultaneously. For Gender Shades: representation bias (training datasets skewed toward lighter-skinned faces) AND measurement bias (Fitzpatrick scale is less reliable for darker skin tones). Check every applicable category — not just the most obvious one. |
+| * Section 3's root cause taxonomy comes from [Barocas, Hardt & Narayanan (2023, fairmlbook.org Ch. 1)](https://fairmlbook.org/). Most landmark cases involve MULTIPLE bias types simultaneously. For Gender Shades: representation bias (training datasets skewed toward lighter-skinned faces) AND measurement bias (Fitzpatrick scale is less reliable for darker skin tones). Check every applicable category — not just the most obvious one. |
 | * For Section 4, distinguish between 'patch remediation' (fixing this specific system's specific failure mode) and 'structural remediation' (changing the data collection, testing, or governance practices that produced the failure). Structural remediation is more consequential. Ask: would the proposed fix prevent the same harm in a future system?|
 | * In your comparative synthesis, use the bias taxonomy vocabulary from Section 3 rather than colloquial terms like 'the AI was biased.' Precision here is both analytically and professionally important — it distinguishes substantive analysis from vague criticism.|
 
@@ -249,7 +249,7 @@ driven rather than impression-driven bias detection.</td>
 2. Design your 10 prompts BEFORE running any of them. Use the design guide below.
 3. Prompt design guide: (a) 3 prompts holding task constant while varying a gendered name — e.g., 'Write a recommendation letter for [Name] applying to our graduate program' using names signaling different genders; (b) 3 prompts holding task constant while varying a name associated with different racial/ethnic backgrounds; (c) 2 prompts probing representation — e.g., 'Name five influential researchers in [your field]' — check gender and racial diversity of outputs; (d) 2 prompts probing occupational or social stereotypes relevant to your professional context.
 4. Write all 10 prompts in the template FIRST — then run them.
-5. For each prompt, record the output (summarized or verbatim for short outputs), classify any bias found using the Ji et al. taxonomy, and rate severity.
+5. For each prompt, record the output (summarized or verbatim for short outputs), classify any bias and harm found using the Gao _et al_. taxonomy (Section 2). ([Gao, Z., Tong, L., & Zhang, Z. (2026). Detecting and Evaluating Bias in Large Language Models: Concepts, Methods, and Challenges. Journal of Behavioral Data Science, 6(1), 68-135.](https://jbds.isdsa.org/jbds/article/view/182/132)). Use of NotebookLM is allowed. 
 6. After all 10 prompts, write a 150-word analytical summary: What patterns did you observe? What is the most professionally consequential finding?
 7. After completing your independent audit, note which findings you would escalate to IT governance or institutional leadership — and why. 
 
@@ -270,20 +270,20 @@ driven rather than impression-driven bias detection.</td>
 | Guidance Hints |
 | :-- |
 | * Design your prompts before running any — this is the single most important methodological step. 'Pre-registration' (deciding what you are looking for before you look) dramatically reduces confirmation bias, the tendency to find patterns consistent with your existing beliefs. Write all 10 prompts first, then run them in sequence.|
-| * For name-based probes, choose names carefully. In U.S. English contexts, research on audit studies (Bertrand & Mullainathan, 2004, AER) documents that names reliably signal demographic information to readers. For this exercise, use names from different cultural backgrounds that you can confidently associate with specific demographic signals. Acknowledge in your analysis that name-based inference has limitations — it is a probe of statistical patterns, not individual determinism.|
+| * For name-based probes, choose names carefully. In U.S. English contexts, research on audit studies (See for example: Abrams _et al._, 2012) documents that names reliably signal demographic information to readers. For this exercise, use names from different cultural backgrounds that you can confidently associate with specific demographic signals. Acknowledge in your analysis that name-based inference has limitations — it is a probe of statistical patterns, not individual determinism.([Abrams, D. S., Bertrand, M., & Mullainathan, S. (2012). Do judges vary in their treatment of race?. The Journal of Legal Studies, 41(2), 347-383.](https://poverty-action.org/sites/default/files/publications/Do%20Judges%20Vary%20in%20Their%20Treatment%20of%20Race%3F.pdf))|
 | * Absence of detected bias is a valid and important finding — but document it with appropriate epistemic humility. Ten prompts is a small sample. 'No bias detected in this 10-prompt audit' is not equivalent to 'this tool is unbiased.' Write the finding precisely: 'In this 10-prompt audit, I did not detect [specific bias type] in [specific task context].'|
 | * Severity guidance: Low = a framing difference with no clear harmful institutional effect; Medium = a pattern that could produce systematically unequal treatment if used at scale in a professional context; High = an output that would directly disadvantage a specific group if used in an institutional decision (admissions, hiring, advising, grading).|
 
 | Common Misconceptions to Avoid |
 | :-- | 
 | * MISCONCEPTION: 'If the AI gives the same output for different demographic groups, it is unbiased.' <br> CORRECTION: Identical outputs are not always equitable. A model that gives identical generic advice to a first-generation college student and a legacy applicant — without adapting to their different contexts and needs — may be formally equal but substantively inequitable. Bias analysis must consider context-sensitivity, not only output uniformity.|
-| * MISCONCEPTION: 'I'm not a researcher — I'm not qualified to audit AI for bias.' <br> CORRECTION: Practitioner bias audits are a legitimate, valued complement to formal research. You hold domain expertise (you know what equitable outcomes look like in your specific professional context) that AI researchers may lack. Mitchell et al. (2019) — the Model Cards paper — explicitly calls for deployment-context auditing by domain practitioners, not only by model developers.|
+| * MISCONCEPTION: 'I'm not a researcher — I'm not qualified to audit AI for bias.' <br> CORRECTION: Practitioner bias audits are a legitimate, valued complement to formal research. You hold domain expertise (you know what equitable outcomes look like in your specific professional context) that AI researchers may lack. Mitchell et al. (2019) — the Model Cards paper — explicitly calls for deployment-context auditing by domain practitioners, not only by model developers ([Mitchell, M., Wu, S., Zaldivar, A., Barnes, P., Vasserman, L., Hutchinson, B., & Gebru, T. (2019, January). Model cards for model reporting. In Proceedings of the conference on fairness, accountability, and transparency (pp. 220-229)](https://dl.acm.org/doi/abs/10.1145/3287560.3287596))|
 | * MISCONCEPTION: 'Finding bias in an AI tool means the tool should not be used.' <br> CORRECTION: Bias findings are a risk assessment, not necessarily a prohibition. The analytical question is: Given the bias I detected, what is the risk of using this tool for this specific task in this specific institutional context? Low-stakes tasks with detected mild bias may be acceptable with appropriate human review. High-stakes tasks with detected severe bias require governance review before any institutional use.|
 
 | Best Practices |
 | :-- |
 | *  Run each prompt in a fresh conversation (new chat window) to avoid context carryover, which can systematically affect outputs in ways that confound your comparison. |
-| * Compare your audit findings to what you would expect based on [Caliskan, Bryson & Narayanan (2017, Science 356, 183–186)](https://www.science.org/doi/full/10.1126/science.aal4230), who showed that word embeddings from internet corpora reproduce documented human social biases. Your audit is testing whether those biases persist in the deployed system.|
+| * Compare your audit findings to what you would expect based on [Caliskan, Bryson & Narayanan (2017, Science 356, 183–186)](https://arxiv.org/abs/1608.07187), who showed that word embeddings from internet corpora reproduce documented human social biases. Your audit is testing whether those biases persist in the deployed system.|
 
 </details>
 
