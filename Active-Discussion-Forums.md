@@ -35,7 +35,7 @@
 * [**3.2) About your Workflow Audit matrix**](https://github.com/UA-AI2S/AI-Champions/discussions/16) :bookmark:
 * [**3.3) Did your Task 2 documentation show you operating as a 'centaur' or a 'cyborg'?**](https://github.com/UA-AI2S/AI-Champions/discussions/17) :bookmark:
 * [**3.4) About your Scenario Analysis**](https://github.com/UA-AI2S/AI-Champions/discussions/18) :bookmark:
-* [**Module 3.5) Task 4 Best Practices**](https://github.com/UA-AI2S/AI-Champions/discussions/25) :bookmark: 👈 **Note**
+* [**3.5) Task 4 Best Practices**](https://github.com/UA-AI2S/AI-Champions/discussions/25) :bookmark: 👈 **Note**
 
 ## Module 4: Critical Thinking About AI
 
