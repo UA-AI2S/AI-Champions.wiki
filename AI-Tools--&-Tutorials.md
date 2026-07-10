@@ -1,7 +1,7 @@
 ## Here are some tutorials for the tools we are going to use frequently
 
 
-<p><img src="https://media.licdn.com/dms/image/v2/D5622AQHyzYhRNrenMQ/feedshare-shrink_480/B56Z70es2.G4Ag-/0/1782218157144?e=1783555200&v=beta&t=A6s9nxZ9_cA3TuJWmD-Yhzuf3cN3_x7c94zxHywhSLI" width=600>
+<p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/AI_Universe.gif" width=600>
 
 **Image credit:** [Artificial Intelligence, Deep Learning, Machine Learning Group](https://www.linkedin.com/groups/1814785/?q=highlightedFeedForGroups&highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7475322361769172992). LinkedIn.com.
 
