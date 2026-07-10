@@ -51,6 +51,7 @@ Let's build a must read documents that can give us an overview on AI impacts in 
 ### Responsible AI
 
 * [AI for Good Global Commission](https://commission.aiforgood.itu.int/)
+* [AI Safety Index](https://futureoflife.org/ai-safety-index-summer-2026/) (summer 2026 Report). Future of Life Institute.
 
 ### Science 
 * [Artificial Intelligence/Machine Learning Explained](https://drive.google.com/file/d/1H2_QWjauxlrj1UKO2nPd8jd7J8IkKpYm/view). Steve Blank. Gordian Knot Center for
@@ -71,4 +72,4 @@ National Security Innovation, Stanford University.
 ***
 
 Created: 06/20/2026 (C. Lizárraga) <br>
-Updated: 07/05/2026 (C. Lizárraga)
+Updated: 07/10/2026 (C. Lizárraga)
