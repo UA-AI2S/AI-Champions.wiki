@@ -39,6 +39,14 @@ your annotations feed directly into the task templates below.
 
 ### Reading 1: [Cultivating Communities of Practice](https://facilitateadultlearning.pbworks.com/f/7Principles_CoP.pdf) — Chapter 1 Excerpt (Wenger, McDermott & Snyder, 2002)
 
+<details>
+
+<summary><b>Click here to expand a summary NotebookLM Infographic for this reading</b></summary>
+<p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/Communities_of_Practice_Cultivation_Principles.png" width=900>
+
+</details>
+
+
 |  | Description  |
 | :-- | :-- |
 | **Citation:** | Wenger, E., McDermott, R., & Snyder, W. M. (2002). Seven principles for cultivating communities of practice. Cultivating Communities of Practice: a guide to managing knowledge, 4, 1-19. |
@@ -76,6 +84,13 @@ imposing a mandate?
 
 
 ### Reading 2: [A revision of Bloom's taxonomy: An overview](https://www.ou.edu/content/dam/assessment/docs/Theory%20Into%20Practice.pdf) (Krathwohl, 2002)
+
+<details>
+
+<summary><b>Click here to expand a summary NotebookLM Infographic for this reading</b></summary>
+<p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/Mastering_the_2D_Learning_Matrix.png" width=900>
+
+</details>
 
 |  | Description  |
 | :-- | :-- |
