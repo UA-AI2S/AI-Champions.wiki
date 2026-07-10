@@ -34,6 +34,12 @@ your annotations feed directly into the task templates below.
   <summary>Click here to expand the text box</summary>
 
 ### Reading 1: [NIST Artificial Intelligence Risk Management Framework (AI RMF 1.0)](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf) Core (2023)
+
+<details>
+<summary><b>Click here to expand a summary NotebookLM Infographic for this reading</b></summary>
+<p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/AI_Risk_Management_Revision_Notes.png" width=900>
+</details>
+
 |  | Description  |
 | :-- | :-- |
 | **Citation:** | National Institute of Standards and Technology (2023). Artificial Intelligence Risk Management Framework (AI RMF 1.0). NIST AI 100-1. U.S. Department of Commerce. https://doi.org/10.6028/NIST.AI.100-1 |
@@ -63,6 +69,12 @@ your annotations feed directly into the task templates below.
 | **Principles=based governance** | |
 
 ### Reading 2: [UNESCO Recommendation on the Ethics of Artificial Intelligence](https://unesdoc.unesco.org/ark:/48223/pf0000381137) — Executive Summary (2021)
+
+<details>
+<summary><b>Click here to expand a summary NotebookLM Infographic for this reading</b></summary>
+<p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/UNESCO_AI_Ethics_Revision_Notes.png" width=900>
+</details>
+
 |   | Description |
 | :-- | :-- |
 | **Citation** | Unesco. (2022). Recommendation on the ethics of artificial intelligence. United Nations Educational, Scientific and Cultural Organization.|
@@ -472,4 +484,4 @@ content to revisit before the next synchronous session.
 ***
 
 Created: 06/15/2026 (C. Lizárraga) <br>
-Updated: 06/15/2026 (C. Lizárraga)
+Updated: 07/10/2026 (C. Lizárraga)
