@@ -75,6 +75,15 @@ For more information, and how to enroll on these courses to obtain the correspon
 * [Artificial Intelligence in Teaching and Learning](https://ucatt.arizona.edu/teaching/artificial-intelligence-teaching-learning). UCATT.
 * [Teaching in a World with AI](https://ucatt.arizona.edu/sites/default/files/2023-05/Coalition%20of%20Writing%20Statement%20on%20AI%20Writing.pdf). UCATT.
 
+### Examples of AI and GenAI policies from across US Higher Education
+
+* University of Minnesota: [Policy Approach: Instructor’s Choice / Decentralized Framework](https://provost.umn.edu/chatgpt-syllabus-statements).
+* University of Wisconsin–Madison: [Policy Approach: Pedagogical Integration & Transparency Requirements](https://ctlm.wisc.edu/generativeai/ai-statements-for-course-syllabi/).
+* College for Creative Studies (Liberal Arts / Specialized): [Policy Approach: Scaffolded Restrictions by Course Level](https://campus.collegeforcreativestudies.edu/academic-affairs/ai-guidelines-liberal-arts/).
+* Mesa Community College: [Policy Approach: Unrestricted with Mandatory Accountability](https://ctl.mesacc.edu/teaching/artificial-intelligence/ai-syllabus-policy).
+* Cuyahoga Community College / Tri-C. [Policy Approach: Skill-Specific Limitations](https://www.tri-c.edu/faculty-central/artificial-intelligence/suggested-syllabus-language-regarding-ai.html).
+
+
 ### Other 
 
 * [AI Training and Workshops](https://responsibleai.arizona.edu/faculty-staff/training-workshops-1). University of Arizona.
@@ -83,4 +92,4 @@ For more information, and how to enroll on these courses to obtain the correspon
 ***
 
 Created: 06/22/2026 (C. Lizárraga) <br>
-Updated: 07/03/2026 (C. Lizárraga)
+Updated: 07/13/2026 (C. Lizárraga)
