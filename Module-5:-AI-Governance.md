@@ -43,7 +43,7 @@ your annotations feed directly into the task templates below.
 |  | Description  |
 | :-- | :-- |
 | **Citation:** | National Institute of Standards and Technology (2023). Artificial Intelligence Risk Management Framework (AI RMF 1.0). NIST AI 100-1. U.S. Department of Commerce. https://doi.org/10.6028/NIST.AI.100-1 |
-| **Assigned section** | The 2-page AI RMF Core (the GOVERN / MAP / MEASURE / MANAGE functions). If the Core card is not accessible, read pp. 8–12 of the full document. |
+| **Assigned section** | The 2-page AI RMF Core (the GOVERN / MAP / MEASURE / MANAGE functions) on pp 20-21. If the image in not enough, you can browse the descriptions of each function that follow (skipping Tables 1-4). There is an online version of the [AI RMF Core](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/) if interested. |
 | **Estimated reading time** | ~20 minutes (document is dense — read slowly) |
 | **Why this matters** | The NIST AI RMF is the primary U.S. federal framework for organizational AI risk management. It is sector-neutral and designed to be adaptable to universities. Understanding its four-function structure (GOVERN, MAP, MEASURE, MANAGE) gives you a vocabulary for evaluating institutional AI policies — and identifying when a policy covers only some functions while ignoring others. |
 
