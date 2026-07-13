@@ -77,7 +77,10 @@ For more information, and how to enroll on these courses to obtain the correspon
 
 ### Examples of AI and GenAI policies from across US Higher Education
 
+* Stanford University: [Policy Approach: Data-Risk Classification & Honor Code Alignment](https://tlhub.stanford.edu/docs/course-policies-on-generative-ai-use/).
+* University of Michigan: [Policy Approach: Custom Institutional Tooling & Universal Disclosure](https://genai.umich.edu/resources/faculty/course-policies).
 * University of Minnesota: [Policy Approach: Instructor’s Choice / Decentralized Framework](https://provost.umn.edu/chatgpt-syllabus-statements).
+* The University of Texas at Austin: [Policy Approach: Enterprise Data Governance & Operational Restrictions](https://fisd.utexas.edu/generative-ai-teaching-and-learning-policies).
 * University of Wisconsin–Madison: [Policy Approach: Pedagogical Integration & Transparency Requirements](https://ctlm.wisc.edu/generativeai/ai-statements-for-course-syllabi/).
 * College for Creative Studies (Liberal Arts / Specialized): [Policy Approach: Scaffolded Restrictions by Course Level](https://campus.collegeforcreativestudies.edu/academic-affairs/ai-guidelines-liberal-arts/).
 * Mesa Community College: [Policy Approach: Unrestricted with Mandatory Accountability](https://ctl.mesacc.edu/teaching/artificial-intelligence/ai-syllabus-policy).
