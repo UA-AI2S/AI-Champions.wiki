@@ -10,8 +10,8 @@
 | Learning Purpose |  Develop the capacity to evaluate AI governance frameworks at institutional, national, and international levels — and to make reasoned, evidence-grounded judgments about AI policies appropriate for your specific university context. You move from passive policy consumers to active policy evaluators and shapers. |
 
 ## Before You Begin — Pre-Module Checklist
-* Download the NIST AI RMF 1.0 Core (2-page summary): nist.gov/system/files/documents/2023/01/26/AI RMF Playbook.pdf — search 'NIST AI RMF Core' at nist.gov for the most current version.
-* Download the UNESCO Recommendation on the Ethics of AI Executive Summary (4 pages): unesdoc.unesco.org/ark:/48223/pf0000381137 (search 'UNESCO AI Ethics Recommendation 2021').
+* Download the NIST AI RMF 1.0 Core or read [the online version](https://airc.nist.gov/airmf-resources/airmf/).
+* Download the UNESCO Recommendation on the Ethics of AI Executive Summary (4 pages): [unesdoc.unesco.org/ark:/48223/pf0000381137](unesdoc.unesco.org/ark:/48223/pf0000381137).
 * Access [three peer institution's AI policies from the course platform's policy library](https://github.com/UA-AI2S/AI-Champions/wiki/AI-Tools--&-Tutorials#examples-of-ai-and-genai-policies-from-across-us-higher-education). Select peer institutions comparable to yours in Carnegie Classification and sector (R1, liberal arts, community college, etc.).
 * Confirm [your institution's current AI policy or interim guidance](https://github.com/UA-AI2S/AI-Champions/wiki/AI-Tools--&-Tutorials#university-of-arizona-responsible-ai) — have the URL or document title ready for Task 3's citation.
 * Review the Module 5 Scenario Set (three contested AI policy questions — choose one for Task 3).
