@@ -12,8 +12,8 @@
 ## Before You Begin — Pre-Module Checklist
 * Download the NIST AI RMF 1.0 Core (2-page summary): nist.gov/system/files/documents/2023/01/26/AI RMF Playbook.pdf — search 'NIST AI RMF Core' at nist.gov for the most current version.
 * Download the UNESCO Recommendation on the Ethics of AI Executive Summary (4 pages): unesdoc.unesco.org/ark:/48223/pf0000381137 (search 'UNESCO AI Ethics Recommendation 2021').
-* Access three peer institution AI policies from the course platform's policy library. Select institutions comparable to yours in Carnegie Classification and sector (R1, liberal arts, community college, etc.).
-* Confirm your institution's current AI policy or interim guidance — have the URL or document title ready for Task 3's citation.
+* Access three peer institution's AI policies from the course platform's policy library. Select peer institutions comparable to yours in Carnegie Classification and sector (R1, liberal arts, community college, etc.).
+* Confirm [your institution's current AI policy or interim guidance](https://github.com/UA-AI2S/AI-Champions/wiki/AI-Tools--&-Tutorials#university-of-arizona-responsible-ai) — have the URL or document title ready for Task 3's citation.
 * Review the Module 5 Scenario Set (three contested AI policy questions — choose one for Task 3).
 * Have your Module 3 Workflow Canvas available — you will build on it in Task 4's unit policy draft.
 
