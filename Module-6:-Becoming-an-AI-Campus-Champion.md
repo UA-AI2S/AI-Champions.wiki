@@ -1,8 +1,29 @@
-## Becoming an AI Campus Champion — Design, Leadership, and Action
+## Becoming an AI Campus Champion — Design, Leadership, and Action - Capstone Project
 
 <p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/Becoming_an_AI_Campus_Champion.png" width=1000>
 
 ***
+
+## 1. What Is the Capstone Project?
+
+The Capstone Project is the culminating, integrative assignment of the AI Champions Workshop. It is the central deliverable of Module 6 and the primary learning objective of the entire six-week program. Rather than a traditional written examination or reflective essay, the Capstone asks you to synthesize everything you have learned — from AI foundations to governance — into a concrete, original AI adoption initiative designed for your specific institutional context.
+
+This project is not a hypothetical exercise. It is designed to be specific enough that you can propose, pilot, or implement it within your college, department, or office within 90 days. The initiative you design reflects your role, your community, and the real AI challenges and opportunities your colleagues face.
+
+## 2. Capstone Objective
+
+>
+> Synthesize learning from all five preceding modules into a complete, evidence-grounded design for an original AI adoption initiative — one 
+> that is specific enough to propose, pilot, or implement in your institution within the next 90 days.
+
+Placed at Bloom's Revised Taxonomy levels of Create and Evaluate (Anderson & Krathwohl, 2001), Module 6 is the highest cognitive level in the workshop. You are not applying someone else's framework — you are designing an original initiative grounded in evidence, constrained by institutional reality, and oriented toward genuine impact.
+
+
+
+
+***
+
+
 
 | Information | Description |
 | :-- | :-- |
@@ -11,7 +32,7 @@
 
 ***
 
-## Before you begin
+**Before you begin**
 
 * Retrieve your Module 1 concept map file — you will revise it as the capstone self-assessment in Task 4.
 * Retrieve your Module 3 Workflow Canvas and Module 5 Unit Guideline Draft — both are inputs to Task 1's Initiative Design Canvas.
@@ -20,12 +41,16 @@
 * Review your Reflection Journal entries from all five prior modules — they contain the raw material for your 90-day plan.
 * Identify one specific colleague you could realistically collaborate with on your initiative — you will name them in Task 4.
 
-## Learning Objectives for This Module
+## 3. Learning Objectives for This Module
 1. Design an original AI adoption initiative using a seven-section canvas, grounded in evidence from across the workshop.
-2. Produce a professional stakeholder communication that introduces the initiative to a skeptical but open-minded colleague.
-3. Provide structured, evidence-grounded peer review of one peer's initiative design using a four-dimension rubric.
+2. Produce a professional stakeholder communication that introduces the initiative to a skeptical but open-minded colleague, demonstrating the ability to translate technical knowledge into institutional language.
+3. Provide structured, evidence-grounded peer review of one peer's initiative design using a four-dimension rubric — developing the reciprocal feedback skills essential to AI Champion practice.
 4. Formulate a specific, achievable 90-day AI Campus Champion action plan with named collaborators, milestones, and barrier-response strategies.
-5. Revise your Module 1 concept map to document learning trajectory across the full six- week workshop.
+5. Revise your Module 1 concept map to document learning trajectory across the full six- week workshop — serving as the primary metacognitive self-assessment artifact of the program.
+
+## 4. What Is Expected from Participants
+The Capstone is organized into four interrelated tasks completed during Module 6's three hours of self-paced work. Each task builds directly on prior module outputs — you are not starting from scratch, but synthesizing work you have already done. Plan accordingly.
+
 
 ***
 
@@ -149,21 +174,21 @@ Guideline Draft (Task 4). Both are inputs to this canvas.
 2. Complete all seven sections of the canvas below. Write in sequence — Section 2
 (Target Audience) before all others, since you cannot design for people you have not
 described.
-3. SECTION 1 — Problem Statement (50 words max): What specific gap,
+3. **SECTION 1 — Problem Statement** (50 words max): What specific gap,
 inefficiency, or opportunity is this initiative addressing? For whom? At what scale?
-4. SECTION 2 — Target Audience: Name, role(s), current AI fluency level (1–5),
+4. **SECTION 2 — Target Audience:** Name, role(s), current AI fluency level (1–5),
 what they need from this initiative, and one concern they are likely to have.
-5. SECTION 3 — AI Tools and Approach: For each tool you plan to use, specify:
+5. **SECTION 3 — AI Tools and Approach:** For each tool you plan to use, specify:
 tool name, modality, rationale, data sensitivity classification, and institutional approval
 status.
-6. SECTION 4 — Ethical Safeguards: For each significant risk, name: the risk, the
+6. **SECTION 4 — Ethical Safeguards:** For each significant risk, name: the risk, the
 safeguard mechanism, and who is responsible for implementing it.
-7. SECTION 5 — Equity Considerations: Which groups might benefit less or face
+7. **SECTION 5 — Equity Considerations:** Which groups might benefit less or face
 higher barriers? Name at least two specific populations and one adjustment per
 population.
-8. SECTION 6 — Success Metrics: For each metric, specify: what is measured,
+8. **SECTION 6 — Success Metrics:** For each metric, specify: what is measured,
 how it is measured, the measurement timeline, and the minimum acceptable threshold.
-9. SECTION 7 — Rollout Plan — First Three Steps: For each step: what happens,
+9. **SECTION 7 — Rollout Plan — First Three Steps:** For each step: what happens,
 who does it, what resource is needed, and by what date.
 10. After completing the canvas, write a 50-word 'elevator pitch' for this initiative — a
 version you could say in 30 seconds to a provost in an elevator.
@@ -264,10 +289,10 @@ actual initiatives.</td>
 1. Choose your format: professional email (recommended, 200–250 words), one-page brief, or informal flyer.
 2. Identify your specific recipient: a named colleague (or role) who does not know about your initiative and is likely skeptical but open.
 3. Complete the communication structure template below before writing connected prose.
-4. HOOK: Open with the PROBLEM your audience already feels — not with AI as the solution. One to two sentences.
-5. INITIATIVE DESCRIPTION: Describe what you are proposing in three sentences maximum. Use plain language — no jargon.
-6. ANTICIPATED OBJECTION + RESPONSE: Address the most likely concern directly and honestly in two to three sentences.
-7. CALL TO ACTION: Request one specific, low-stakes next step. It should take your recipient less than 15 minutes to complete.
+4. **HOOK:** Open with the PROBLEM your audience already feels — not with AI as the solution. One to two sentences.
+5. **INITIATIVE DESCRIPTION:** Describe what you are proposing in three sentences maximum. Use plain language — no jargon.
+6. **ANTICIPATED OBJECTION + HONEST RESPONSE:** Address the most likely concern directly and honestly in two to three sentences.
+7. **CALL TO ACTION:** Request one specific, low-stakes next step. It should take your recipient less than 15 minutes to complete.
 8. Write the connected prose version in the space below. Count words. Stay within 200–250 if email; 300 max for a brief.
 
 
@@ -354,11 +379,10 @@ who will advise colleagues and review proposals.</td>
 1. Exchange your Module 6 Task 1 Initiative Design Canvas with one peer via the course forum before the synchronous session.
 2. Read your peer's canvas completely before writing any feedback.
 3. Score the canvas on all four dimensions below. For each dimension: provide a score (1–5), one sentence citing specific evidence from the canvas, and one sentence of concrete suggestion.
-4. Dimension 1 — PROBLEM CLARITY: Is the problem statement specific, bounded, and recognizable to its target audience?
-5. Dimension 2 — EVIDENCE-DESIGN ALIGNMENT: Are tool selections, pedagogical approaches, and safeguards grounded in evidence from the workshop
-readings?
-6. Dimension 3 — EQUITY TREATMENT: Does the design explicitly address which populations might benefit less, with concrete adjustments per population?
-7. Dimension 4 — FEASIBILITY: Are the first three steps executable with realistic resources and achievable timelines?
+4. **Dimension 1 — PROBLEM CLARITY:** Is the problem statement specific, bounded, and recognizable to its target audience?
+5. **Dimension 2 — EVIDENCE-DESIGN ALIGNMENT:** Are tool selections, pedagogical approaches, and safeguards grounded in evidence from the workshop readings?
+6. **Dimension 3 — EQUITY TREATMENT:** Does the design explicitly address which populations might benefit less, with concrete adjustments per population?
+7. **Dimension 4 — FEASIBILITY:** Are the first three steps executable with realistic resources and achievable timelines?
 8. Write one genuine open question for your peer — something you do not understand about the design or a risk you perceive that is not addressed.
 9. Post your feedback before the synchronous session. Your peer will bring your feedback to the design studio.
 
@@ -434,13 +458,13 @@ your Week 1 concept map to document your learning trajectory.</td>
   <summary>Click here to expand the text box</summary>
 
 **Step-by-step instructions:** <br>
-1. PART A — 90-Day Action Plan (20 min): Complete the three-horizon table below. Name specific people, specific resources, and specific dates — not roles or general resources.
+1. **PART A — 90-Day Action Plan (20 min):** Complete the three-horizon table below. Name specific people, specific resources, and specific dates — not roles or general resources.
 2. Days 1–30: Actions executable with existing resources, without anyone else's permission. What can you do THIS WEEK?
 3. Days 31–60: Actions requiring collaboration or coordination. Who will you contact? What conversation will you initiate?
 4. Days 61–90: Actions that build on what Days 1–60 established. What will your initiative look like by the end of Week 12?
 5. For each horizon, identify one specific barrier and your planned response to it.
 6. Post your 90-day plan to the course forum and request cohort feedback using the format: 'What is one enabler you see in this plan? What is one blocker you anticipate?'
-7. PART B — Concept Map Revision (10 min): Open your Week 1 concept map file.
+7. **PART B — Concept Map Revision (10 min):** Open your Week 1 concept map file.
 8. Add at least 5 new nodes drawn from Modules 2–6 (e.g., hallucination, fairness framework, jagged frontier, stochastic parrot, AI RMF, community of practice).
 9. Annotate at least 3 existing connections with evidence from workshop readings (e.g., 'Foundation Model → LLM: all frontier LLMs are foundation models [Bommasani et al., 2021, p.3]').
 10. Add at least 2 new connections linking technical dimensions (Modules 1–2) to ethical/governance dimensions (Modules 4–5).
@@ -504,9 +528,85 @@ your Week 1 concept map to document your learning trajectory.</td>
 
 </details>
 
+## 5 Possible Capstone Project Options
+The Capstone is intentionally open: the initiative you design must respond to a real problem in your actual institutional context. There is no single prescribed topic. The following categories represent the most common and highest-impact initiative types — read each carefully and select the one most aligned with your role, your community's needs, and your realistic capacity to act.
+
+<details>
+  <summary>Click here to expand the text box</summary>
+
+**Important:** Start small. Scope creep is the most common failure mode in institutional AI initiatives. A well-executed workshop for five colleagues in your department generates more organizational learning than an ambitious all-campus initiative that loses momentum before launch.
+
+**Option A — AI Literacy Training Initiative** <br>
+Design a structured learning experience (workshop, seminar series, or peer session) that builds AI fluency among a specific group of colleagues — faculty, staff, advisors, or administrators in your unit.
+* Best for: Faculty developers, instructional designers, department chairs, student affairs professionals.
+* Scope example: A 3-session AI literacy series for 8–12 instructors in your department, with pre/post assessment.
+* Key evidence to draw on: Bloom's Revised Taxonomy (Module 6), Noy & Zhang productivity findings (Module 3), your Module 3 Workflow Canvas.
+* Typical equity consideration: Ensure multilingual participants and contingent faculty have equitable access and benefit.
+
+**Option B — AI Workflow Integration Initiative** <br>
+Design a structured process for introducing AI-assisted workflows into a specific team or office, including tool selection rationale, verification checkpoints, and disclosure norms.
+* Best for: Office managers, administrative coordinators, research staff, IT liaisons.
+* Scope example: A documented AI-assisted workflow for one recurring administrative task (e.g., meeting summaries, grant pre-drafts) with a 4-week pilot.
+* Key evidence to draw on: Module 3 Workflow Canvas and Task Completion Log, Dell'Acqua et al. jagged frontier concept, Module 5 Acceptable Use Guideline draft.
+* Typical equity consideration: Ensure lower-skilled staff receive proportional support (Noy & Zhang skill-compression finding).
+
+**Option C — AI Governance or Policy Initiative** <br>
+Design a unit-level or course-level AI policy framework — an Acceptable Use Guideline, disclosure standard, or structured review process — that fills a gap in your institution's current AI governance.
+* Best for: Department chairs, program directors, faculty governance participants, compliance officers.
+* Scope example: A unit AI Acceptable Use Guideline with defined permitted/restricted uses, disclosure requirements, and a review date, suitable for sharing with a supervisor or committee.
+* Key evidence to draw on: Module 5 Comparative Policy Analysis, NIST AI RMF (Module 5), UNESCO AI Ethics framework (Module 5).
+* Typical equity consideration: Ensure student-facing policies address FERPA obligations and first-generation student contexts.
+
+**Option D — AI Bias Audit or Fairness Review Initiative** <br>
+Design a structured process for auditing AI tools currently in use at your institution for bias, fairness, and equity risks — and establish a recommendation or escalation pathway.
+* Best for: Institutional researchers, student success teams, advising centers, anyone using AI-assisted decision tools.
+* Scope example: A bias audit protocol for one AI tool used in student advising or admissions, with a formal findings brief for IT governance.
+* Key evidence to draw on: Module 4 Personal Bias Audit (10-Prompt Protocol), Gender Shades case study, Barocas et al. fairness framework.
+* Typical equity consideration: Prioritize audit populations most at risk — multilingual students, students with disabilities, students from underrepresented groups.
+
+**Option E — AI Community of Practice Initiative** <br>
+Design a sustained peer learning community — a Community of Practice (CoP) — around AI adoption in your unit, department, or professional network, built on the three structural elements: domain, community, and practice (Wenger et al., 2002).
+* Best for: Faculty learning communities, professional staff networks, interdisciplinary research groups.
+* Scope example: A monthly AI peer-learning circle for 6–10 instructors, with a shared resource repository and a documented first three meeting agenda.
+* Key evidence to draw on: Wenger, McDermott & Snyder CoP framework (Module 6 Reading 1), your cohort experience as a model CoP.
+* Typical equity consideration: Design for multiple participation levels (core, active, peripheral) — do not require everyone to become a core member.
+
+**Option F — AI Tool Evaluation and Adoption Process** <br>
+Design a structured evaluation process your unit or institution can use to assess, approve, or restrict AI tools before deployment — combining technical capability assessment, data governance review, and stakeholder input.
+* Best for: IT liaisons, department-level technology coordinators, procurement advisors.
+* Scope example: A 5-dimension evaluation rubric and approval workflow for new AI tools proposed for use with student data.
+* Key evidence to draw on: Module 2 AI Tool Landscape Annotation, Module 5 Six-Dimension Policy Rubric, NIST AI RMF MAP function.
+* Typical equity consideration: Ensure evaluation criteria explicitly assess multilingual performance and accessibility compliance.
+
+</details>
+
+## 6. Preparation Guidelines from Modules 1–5
+Each of the five preceding modules generated specific artifacts that serve as direct inputs to your Capstone Design Canvas. The Capstone is not built from scratch — it synthesizes prior work. Retrieve and review these artifacts before beginning Task 1.
+
+
+Module | Bloom's Level | Core Learning Purpose | Key Artifacts Used in Capstone
+-- | -- | -- | --
+**Module 1 AI Foundations** | Remember Understand | Build shared vocabulary; situate AI historically; establish first LLM baseline. | Concept Map (Week 1 baseline — revised in Capstone Task 4B); Reflection Journal Entry 1; LLM Exploration Log.
+**Module 2 Capabilities & Prompting** | Understand Apply | Apply prompting strategies; detect hallucinations; compare LLM tools systematically. | Prompt Engineering Iteration Log (V1–V4); Hallucination Audit Log; AI Tool Landscape Annotation.
+**Module 3 Productivity & Integration** | Apply | Integrate AI into real professional workflows with verification and disclosure. | Workflow Audit Matrix (top integration candidates); Task Completion Log (AI-assisted); Workflow Canvas (7-box) — direct input to Initiative Design Canvas.
+**Module 4 Bias & Fairness** | Analyze | Analyze AI systems for bias; apply fairness frameworks; conduct practitioner bias audits. | Personal Bias Audit (10-Prompt Protocol) — informs Ethical Safeguards and Equity Considerations sections; Fairness Framework Analysis.
+**Module 5 Governance & Policy** | Evaluate | Evaluate AI governance frameworks; draft institutional policy; formulate evidence-based positions. | Unit AI Acceptable Use Guideline Draft — direct input to Canvas Section 3 and 4; Comparative Policy Analysis findings; Position Paper argument structure.
+
+**Key Instructional Principles Across All Modules** <br>
+These design principles, embedded throughout the workshop, apply equally to your Capstone initiative:
+
+* Evidence grounds every design decision. Cite specific workshop readings (author, year, concept) in Sections 3 and 4 of your canvas. A design that could have been written without attending the workshop lacks evidence-design alignment.
+* Specificity is the standard. 'Faculty' is not an audience. 'Eight full-time instructors in the School of Education who use AI for grading feedback but lack hallucination detection skills' is an audience. Generic descriptions produce generic designs.
+* Equity is structural, not aspirational. Name specific populations and specific adjustments. 'We will be inclusive' is not equity design. 'First-generation students will receive translated orientation materials and a peer support pairing' is equity design.
+* Start with what you control. Your Days 1–30 actions must be executable this week, without budget approval, committee decisions, or leadership sign-off. Design what you can do while those processes unfold.
+* Human verification is non-negotiable. Every AI workflow in your initiative must name a specific human verification step. 're-reading the output' is a fluency check, not verification. Verification involves checking a specific claim against an external source.
+* Disclosure is a professional norm. Any AI-assisted output in your initiative should have a stated disclosure decision. Absence of institutional policy is not permission to skip disclosure.
+
+
+
 ***
 
-## Peer Participation Guide
+## 7. Peer Participation Guide
 
 
 <details>
@@ -546,6 +646,39 @@ content to revisit before the next synchronous session.
 <p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/SelfAssessmentRubric_Module6.png" width=800>
 
 </details>
+
+## 8. Additional Guidance and Suggested Enhancements
+The following recommendations go beyond the workbook's stated requirements. They are offered as enhancements to strengthen your Capstone experience and the quality of your initiative design.
+
+<details>
+  <summary>Click here to expand the text box</summary>
+
+### 8.1 — Situate Your Initiative in the Broader Institutional Landscape
+Before completing Section 1 (Problem Statement), take 10 minutes to document what your institution already has in place: existing AI policies, IT-approved tools, faculty senate statements, and any college-level AI task forces. This prevents designing an initiative that duplicates existing work or conflicts with institutional governance. Note any policy gaps explicitly — these are the spaces where AI Champions add the most value.
+
+### 8.2 — Connect Ethical and Technical Dimensions Explicitly
+One of the most common weaknesses in first-draft initiative designs is that the Ethical Safeguards section (Canvas Section 4) is disconnected from the tool selection rationale (Canvas Section 3). For each tool you plan to use, trace a direct line to at least one ethical safeguard: What bias risk does this tool carry (Module 4)? What governance principle applies (Module 5, NIST or UNESCO)? What verification step prevents harm? This cross-domain integration is the highest cognitive demand of the Capstone.
+
+### 8.3 — Test Your Problem Statement with a Colleague
+Before submitting your canvas, read your Problem Statement (Section 1) to one colleague who is not in this workshop. Ask them: 'Does this describe a problem you recognize?' If they say no — or if they need you to explain what you mean — your problem statement is not yet specific enough for your target audience. A problem statement that requires explanation is not ready.
+
+### 8.4 — Plan for Sustainability, Not Just Launch
+Most initiative designs excel at describing a launch event but fail to describe what happens three months later. Before finalizing Section 7 (Rollout), ask: Who will maintain this initiative if you are absent for four weeks? What knowledge management structure (shared repository, meeting rhythm, documentation practice) will sustain participation beyond initial enthusiasm? Wenger et al.'s 'knowledge stewardship' concept (Module 6 Reading 1) is directly applicable here.
+
+### 8.5 — Pre-Register Your Success Metrics
+Write your Section 6 Success Metrics before you begin the initiative — not after. Metrics written after observing initial results are subject to post-hoc rationalization: you will unconsciously choose metrics that your initiative already met. Deciding what counts as success in advance (including the minimum acceptable threshold) is a methodological discipline you practiced in the Module 4 bias audit. Apply it here.
+
+### 8.6 — Peer Review as Reciprocal Professional Development
+Task 3 (Peer Review) is not an administrative requirement — it is substantive professional development. The colleague whose canvas you review is likely operating in a different institutional role than you (faculty vs. staff, academic affairs vs. student services). Their design choices reveal which equity concerns, tool risks, and governance gaps different roles prioritize. Approach the review with genuine curiosity: what does their design teach you about your own blind spots?
+
+</details>
+
+**A Note on Purpose** <br>
+> The Capstone Project exists because AI literacy without institutional action is insufficient.
+> Six weeks of reading, reflecting, and practicing AI tools matters only if it changes something real — a workflow, a policy, a conversation 
+> with a colleague who needed someone to think carefully about AI alongside them. Your initiative design is where that change begins. Design 
+> something you will actually do.
+
 
 *** 
 
