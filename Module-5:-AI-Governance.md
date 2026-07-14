@@ -460,7 +460,7 @@ where the higher education sector's governance consensus is least developed?
 (risk management, operational) or the UNESCO framework (rights-based, equity-
 focused)? What does that alignment reflect about institutional priorities?
 * In your position paper, what was the hardest part of writing the Counterargument
-section? What made steelmanning the opposing view difficult — and what does that
+section? What made steelmanning the opposing view difficult (the debate tactic of interpreting an opponent's argument in its absolute strongest, most persuasive form, even if it wasn't articulated well) — and what does that
 difficulty tell you about the contested values underlying the policy question?
 
 **Forum participation norms for this module:** <br>
