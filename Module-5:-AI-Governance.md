@@ -96,10 +96,12 @@ institution's current AI guidance?
 * **Q4:** UNESCO calls for 'meaningful human oversight' of AI systems as a core principle. What does 'meaningful' oversight require in a university context — what mechanisms would make oversight more than a formality?
 
 **Key terms — write your own definition after reading:** <br>
+
 | Term | Your definition (in your own words) |
+| :-- | :-- |
 | **Multi-stakeholder governance** | |
 | **Human rights-based AI governance** | |
-| **Right to privacy (UNESCO framing**| |
+| **Right to privacy (UNESCO framing)**| |
 | **Meaningful human oversight** | |
 | **Equity in AI benefit distribution** |  |
 
@@ -430,8 +432,7 @@ with your supervisor or committee.</td>
 | Best Practices |
 | :-- |
 | * Share your draft guideline with one trusted colleague outside the workshop before finalizing. Their first question ('What does this mean for [specific scenario]?') will reveal where your language is insufficiently clear.|
-| * Frame the guideline as a living document in its Purpose section. Language such as 'This guideline is effective as of [date] and will be reviewed by [date] to incorporate institutional policy developments and evolving AI capabilities' signals that it is a professional governance
-tool, not a permanent prohibition. |
+| * Frame the guideline as a living document in its Purpose section. Language such as 'This guideline is effective as of [date] and will be reviewed by [date] to incorporate institutional policy developments and evolving AI capabilities' signals that it is a professional governance tool, not a permanent prohibition. |
 
 </details>
   
