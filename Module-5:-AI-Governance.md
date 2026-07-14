@@ -12,7 +12,7 @@
 ## Before You Begin — Pre-Module Checklist
 * Download the NIST AI RMF 1.0 Core or read [the online version](https://airc.nist.gov/airmf-resources/airmf/).
 * Download the UNESCO Recommendation on the Ethics of AI Executive Summary (4 pages): [unesdoc.unesco.org/ark:/48223/pf0000381137](unesdoc.unesco.org/ark:/48223/pf0000381137).
-* Access [three peer institution's AI policies from the course platform's policy library](https://github.com/UA-AI2S/AI-Champions/wiki/AI-Tools--&-Tutorials#examples-of-ai-and-genai-policies-from-across-us-higher-education). Select peer institutions comparable to yours in Carnegie Classification and sector (R1, liberal arts, community college, etc.).
+* Access [three peer institution's AI policies from the course platform's policy library](https://github.com/UA-AI2S/AI-Champions/wiki/AI-Tools--&-Tutorials#examples-of-ai-and-genai-policies-from-across-us-higher-education). Select peer institutions comparable to yours in [Carnegie Classification](https://carnegieclassifications.acenet.edu/) and sector (R1, liberal arts, community college, etc.).
 * Confirm [your institution's current AI policy or interim guidance](https://github.com/UA-AI2S/AI-Champions/wiki/AI-Tools--&-Tutorials#university-of-arizona-responsible-ai) — have the URL or document title ready for Task 3's citation.
 * Review the Module 5 Scenario Set (three contested AI policy questions — choose one for Task 3).
 * Have your Module 3 Workflow Canvas available — you will build on it in Task 4's unit policy draft.
@@ -55,7 +55,7 @@ your annotations feed directly into the task templates below.
 
 **Guided reading questions — annotate answers as you go:** <br>
 * **Q1:** The NIST AI RMF organizes risk management into four functions: GOVERN, MAP, MEASURE, MANAGE. What does each function cover, and what happens in an organization that has only implemented GOVERN (written policies) without MAP or MEASURE?
-* **Q2:** NIST lists eight trustworthiness properties for AI systems. Which three are most relevant to AI used in student-facing services at a university, and why?
+* **Q2:** NIST lists seven trustworthiness properties for AI systems. Which three are most relevant to AI used in student-facing services at a university, and why?
 * **Q3:** The NIST framework is 'voluntary' in the U.S. context — there is no current federal law requiring its adoption. What incentive structures (accreditation, grant requirements, litigation risk) might effectively make it de facto mandatory for research universities?
 * **Q4:** How does the NIST AI RMF's definition of 'AI risk' compare to the way your institution currently discusses AI risk in its communications or policies? What risk categories does your institution address? What does it miss?
 
@@ -78,7 +78,7 @@ your annotations feed directly into the task templates below.
 |   | Description |
 | :-- | :-- |
 | **Citation** | Unesco. (2022). Recommendation on the ethics of artificial intelligence. United Nations Educational, Scientific and Cultural Organization.|
-| **Assigned section** |  Executive Summary (4 pages) + Section III Values and Principles (pp. 10-15 of full document, optional but recommended). |
+| **Assigned section** |  Preamble (3 pages) + Section III Values and Principles (pp. 18-23 of full document, optional but recommended). |
 | **Estimated reading time** | ~20 minutes |
 | **Why this matters** | The UNESCO Recommendation is the first global normative instrument on AI ethics, adopted by all 193 UNESCO member states in November 2021. Unlike NIST (which is operational and sector-neutral), UNESCO grounds AI governance in human rights principles and addresses cross-border, equity, and environmental dimensions that the NIST RMF does not. Together, the two frameworks provide complementary governance perspectives.|
 
