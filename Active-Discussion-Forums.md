@@ -50,7 +50,7 @@
 ## Module 5: AI Governance
 
 * [**General Questions**](https://github.com/UA-AI2S/AI-Champions/discussions/26) :speech_balloon:
-* [_Activities Template_]() :clipboard:
+* [_Activities Template_](https://github.com/UA-AIFluency/CampusChampions/wiki/S2026:-Module-5-Activities-Template) :clipboard:
 * [**5.1) Post your Unit AI Acceptable Use Guideline draft**](https://github.com/UA-AI2S/AI-Champions/discussions/27) :bookmark:
 * [**5.2) Comparative Policy Analysis**](https://github.com/UA-AI2S/AI-Champions/discussions/28) :bookmark:
 * [**5.3) About your Institution's Current AI Guidance**](https://github.com/UA-AI2S/AI-Champions/discussions/29) :bookmark:
