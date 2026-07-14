@@ -14,7 +14,7 @@
 * Download the UNESCO Recommendation on the Ethics of AI Executive Summary (4 pages): [unesdoc.unesco.org/ark:/48223/pf0000381137](unesdoc.unesco.org/ark:/48223/pf0000381137).
 * Access [three peer institution's AI policies from the course platform's policy library](https://github.com/UA-AI2S/AI-Champions/wiki/AI-Tools--&-Tutorials#examples-of-ai-and-genai-policies-from-across-us-higher-education). Select peer institutions comparable to yours in [Carnegie Classification](https://carnegieclassifications.acenet.edu/) and sector (R1, liberal arts, community college, etc.).
 * Confirm [your institution's current AI policy or interim guidance](https://github.com/UA-AI2S/AI-Champions/wiki/AI-Tools--&-Tutorials#university-of-arizona-responsible-ai) — have the URL or document title ready for Task 3's citation.
-* Review the Module 5 Scenario Set (three contested AI policy questions — choose one for Task 3).
+* Review the Module 5 Scenario Set (three contested AI policy questions — choose one for [Task 3](https://github.com/UA-AI2S/AI-Champions/wiki/Module-5:-AI-Governance#task-3-ai-policy-position-paper--300-words-30-min)).
 * Have your Module 3 Workflow Canvas available — you will build on it in Task 4's unit policy draft.
 
 ## Learning Objectives for This Module
