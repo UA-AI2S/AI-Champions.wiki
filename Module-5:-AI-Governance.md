@@ -273,7 +273,7 @@ bodies.</td>
   <summary>Click here to expand the text box</summary>
 
 **Step-by-step instructions:** <br>
-1. Select one of the three contested AI policy questions from the Module 5 Scenario Set in the course platform: (A) 'Should universities require mandatory disclosure of ALL AI use that substantively shaped a student assignment's content or argument?', (B) 'Should AI-generated text be eligible for listed authorship credit in scholarly publications?', or (C) 'Should universities restrict which AI vendors faculty may use with student data, even at the cost of limiting pedagogical innovation?' 
+1. Select one of the three contested AI policy questions from the Module 5 Scenario Set in the course platform: <br> (A) 'Should universities require mandatory disclosure of ALL AI use that substantively shaped a student assignment's content or argument?', <br> (B) 'Should AI-generated text be eligible for listed authorship credit in scholarly publications?', <br> or (C) 'Should universities restrict which AI vendors faculty may use with student data, even at the cost of limiting pedagogical innovation?' 
 2. Write your position paper in the structured template below — do not write as free prose until you have completed the outline.
 3. Sentence 1 (Opening / Thesis): State your position as a clear, falsifiable claim. Someone should be able to disagree with it.
 4. Evidence Block 1: Cite one paper or policy from this workshop with a specific finding that supports your position.
