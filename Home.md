@@ -33,7 +33,7 @@
 * :computer: [**Module 1 session**](https://youtu.be/qYgWE19feiU?si=cZbI96fn-73EcrNn) (06/16/2026)
 * :computer: [**Module 3 session**](https://youtu.be/F7dojnLZLGM?si=8XmWyxgJRNTABfit) (06/30/2026)
 * :computer: [**Module 4 session**](https://youtu.be/KdNWXcalZi0?si=A9mPujnvuuSpSxAq) (07/07/2026)
-* :computer: [**Module 5 session** - pending]()
+* :computer: [**Module 5 session**](https://youtu.be/j_oQpUUNO0o)
 
 
 
