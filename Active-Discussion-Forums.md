@@ -58,6 +58,9 @@
 
 ## Module 6: Becoming an AI Campus Champion
 
+* [**General Questions**](https://github.com/UA-AI2S/AI-Champions/discussions/32) :speech_balloon:
+* [_Activities Template_]() :clipboard:
+* [**5.1) Post your **]() :bookmark:
 
 ***
 
