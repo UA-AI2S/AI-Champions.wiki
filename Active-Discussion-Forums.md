@@ -59,13 +59,13 @@
 ## Module 6: Becoming an AI Campus Champion
 
 * [**General Questions**](https://github.com/UA-AI2S/AI-Champions/discussions/32) :speech_balloon:
-* [_Activities Template_]() :clipboard:
+* [_Activities Template_](https://github.com/UA-AIFluency/CampusChampions/wiki/S2026:-Module-6-Activities-Template) :clipboard:
 * [**6.1) Post your Concept Map evolution**](https://github.com/UA-AI2S/AI-Champions/discussions/33) :bookmark:
 * [**6.2) Your 90-day plan**](https://github.com/UA-AI2S/AI-Champions/discussions/34) :bookmark:
 * [**6.3) Initiative design decisions**](https://github.com/UA-AI2S/AI-Champions/discussions/35) :bookmark:
 * [**6.4) Designing a six-week workshop**](https://github.com/UA-AI2S/AI-Champions/discussions/36) :bookmark:
 
-## General evaluation
+## General workshop evaluation (TBD)
 
 ***
 
