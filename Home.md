@@ -34,7 +34,7 @@
 * :computer: [**Module 3 session**](https://youtu.be/F7dojnLZLGM?si=8XmWyxgJRNTABfit) (06/30/2026)
 * :computer: [**Module 4 session**](https://youtu.be/KdNWXcalZi0?si=A9mPujnvuuSpSxAq) (07/07/2026)
 * :computer: [**Module 5 session**](https://youtu.be/j_oQpUUNO0o) (07/14/2026)
-* :computer: [**Module 6 session**]() - Pending!
+* :computer: [**Module 6 session**](https://youtu.be/fHp8ELMkT1Y?si=yWGKNOrn1LDHEoS4) (07/21/2026)
 
 
 
