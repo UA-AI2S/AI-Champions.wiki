@@ -60,9 +60,14 @@
 
 * [**General Questions**](https://github.com/UA-AI2S/AI-Champions/discussions/32) :speech_balloon:
 * [_Activities Template_]() :clipboard:
-* [**5.1) Post your **]() :bookmark:
+* [**6.1) Post your Concept Map evolution**](https://github.com/UA-AI2S/AI-Champions/discussions/33) :bookmark:
+* [**6.2) Your 90-day plan**](https://github.com/UA-AI2S/AI-Champions/discussions/34) :bookmark:
+* [**6.3) Initiative design decisions**](https://github.com/UA-AI2S/AI-Champions/discussions/35) :bookmark:
+* [**6.4) Designing a six-week workshop**](https://github.com/UA-AI2S/AI-Champions/discussions/36) :bookmark:
+
+## General evaluation
 
 ***
 
 Created: 06/29/2026 (C. Lizárraga) <br>
-Updated: 07/07/2026 (C. Lizárraga)
+Updated: 07/20/2026 (C. Lizárraga)
