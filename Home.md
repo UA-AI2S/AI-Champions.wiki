@@ -26,7 +26,7 @@
 * :bookmark: [**Module 3**](https://docs.google.com/presentation/d/1hnRky7VJ9ZBPWu5B4glvak5EohfY_LyccBfK6guGnfA/edit?usp=sharing)
 * :bookmark: [**Module 4**](https://docs.google.com/presentation/d/1oElHy_nXgJOXZXN94H_6VdqfGRGb9722weEqeqf_kFg/edit?usp=sharing)
 * :bookmark: [**Module 5**](https://docs.google.com/presentation/d/11CWAIa52o-NZO3cvCOdw4aAN_QFOKhnbLF48OFkzFIE/edit?usp=sharing)
-
+* :bookmark: [**Module 6**](https://docs.google.com/presentation/d/1HkK9fQ6XwIDz20GyCbwxTNY7elyZ9RHtCt_NX4AqVG4/edit?usp=sharing) 
 
 ## Recorded Zoom sessions
 
@@ -34,6 +34,7 @@
 * :computer: [**Module 3 session**](https://youtu.be/F7dojnLZLGM?si=8XmWyxgJRNTABfit) (06/30/2026)
 * :computer: [**Module 4 session**](https://youtu.be/KdNWXcalZi0?si=A9mPujnvuuSpSxAq) (07/07/2026)
 * :computer: [**Module 5 session**](https://youtu.be/j_oQpUUNO0o) (07/14/2026)
+* :computer: [**Module 6 session**]() - Pending!
 
 
 
@@ -92,5 +93,5 @@ with explicit guidance, reading hints, and self-assessment activities.
 ***
 
 Created: 05/26/2026 (C. Lizárraga) <br>
-Updated: 07/14/2026 (C. Lizárraga)
+Updated: 07/20/2026 (C. Lizárraga)
 
