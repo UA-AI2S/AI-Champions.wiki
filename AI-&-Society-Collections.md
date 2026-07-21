@@ -26,6 +26,7 @@ Let's build a must read documents that can give us an overview on AI impacts in 
 
 ### Education 
 
+* [The Impact of AI on Work in Higher Education](https://www.educause.edu/research/2026/the-impact-of-ai-on-work-in-higher-education). Jenay Robert, EDUCAUSE, 2026. 
 * [2026 Student Guide to Artificial Intelligence](https://studentguidetoai.org/wp-content/uploads/2026/04/2026-Student-Guide-to-AI.pdf). Human Wisdom for the  Age of AI. Elon University and the American Association of Colleges and Universities(AAC&U), in partnership with The Princeton Review.
 * [Ahead of the Curve: What the Nation’s Largest University System Is Learning about AI](https://www.calstate.edu/impact-of-the-csu/technology/ai-empowered-csu/Pages/ai-survey.aspx). California State University. 
 * [AI and the future of education: disruptions, dilemmas and directions](https://unesdoc.unesco.org/ark:/48223/pf0000395236). UNESCO, 2025.
@@ -74,4 +75,4 @@ National Security Innovation, Stanford University.
 ***
 
 Created: 06/20/2026 (C. Lizárraga) <br>
-Updated: 07/16/2026 (C. Lizárraga)
+Updated: 07/21/2026 (C. Lizárraga)
