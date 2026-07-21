@@ -67,7 +67,7 @@ your annotations feed directly into the task templates below.
 <details>
 
 <summary><b>Click here to expand a summary NotebookLM Infographic for this reading</b></summary>
-<p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/Communities_of_Practice_Cultivation_Principles.png" width=900>
+<p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/Communities_of_Practice_Cultivation_Principles.png" width=1000>
 
 </details>
 
@@ -113,7 +113,7 @@ imposing a mandate?
 <details>
 
 <summary><b>Click here to expand a summary NotebookLM Infographic for this reading</b></summary>
-<p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/Mastering_the_2D_Learning_Matrix.png" width=900>
+<p><img src="https://github.com/UA-AI2S/AI-Champions/blob/main/images/Mastering_the_2D_Learning_Matrix.png" width=1000>
 
 </details>
 
