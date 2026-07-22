@@ -27,10 +27,13 @@ Let's build a must read documents that can give us an overview on AI impacts in 
 ### Education 
 
 
+
 * [2026 Student Guide to Artificial Intelligence](https://studentguidetoai.org/wp-content/uploads/2026/04/2026-Student-Guide-to-AI.pdf). Human Wisdom for the  Age of AI. Elon University and the American Association of Colleges and Universities(AAC&U), in partnership with The Princeton Review.
 * [Ahead of the Curve: What the Nation’s Largest University System Is Learning about AI](https://www.calstate.edu/impact-of-the-csu/technology/ai-empowered-csu/Pages/ai-survey.aspx). California State University. 
 * [AI and the future of education: disruptions, dilemmas and directions](https://unesdoc.unesco.org/ark:/48223/pf0000395236). UNESCO, 2025.
 * [AI Guidance for Arizona Schools](https://in.nau.edu/college-education/community-resources/arizona-institute-education-economy/generative-artificial-intelligence-education-guidance-arizona-educators/). Arizona Institute for Education and the Economy and Northern Arizona University. 
+* [The AI Advantage](https://repo.darmajaya.ac.id/4846/1/The%20AI%20Advantage_%20How%20to%20Put%20the%20Artificial%20Intelligence%20Revolution%20to%20Work%20%28%20PDFDrive%20%29.pdf). How to Put the Artificial Intelligence Revolution to Work. Thomas H. Davenport. MIT Press, 2018.
+* [The Current State of Play: AI in Higher Education and the Road Ahead](https://er.educause.edu/articles/2026/6/the-current-state-of-play-ai-in-higher-education-and-the-road-ahead). Tanya Gamby, David Kil, Rachel Koblic], Paul LeBlanc, Mihnea Moldoveanu and George Siemens. June 16, 2026. [Emerging Technologies and Trends](https://er.educause.edu/channels/emerging-technologies-trends).
 * [The Impact of AI on Work in Higher Education](https://www.educause.edu/research/2026/the-impact-of-ai-on-work-in-higher-education). Jenay Robert, EDUCAUSE, 2026. 
 * [TPACK in the age of ChatGPT and Generative AI](https://www.tandfonline.com/doi/pdf/10.1080/21532974.2023.2247480). Mishra, P., Warr, M., & Islam, R. (2023). Journal of Digital Learning in Teacher Education, 39(4), 235–251.
 
