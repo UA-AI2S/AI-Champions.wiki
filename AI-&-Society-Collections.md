@@ -27,7 +27,6 @@ Let's build a must read documents that can give us an overview on AI impacts in 
 ### Education 
 
 
-
 * [2026 Student Guide to Artificial Intelligence](https://studentguidetoai.org/wp-content/uploads/2026/04/2026-Student-Guide-to-AI.pdf). Human Wisdom for the  Age of AI. Elon University and the American Association of Colleges and Universities(AAC&U), in partnership with The Princeton Review.
 * [Ahead of the Curve: What the Nation’s Largest University System Is Learning about AI](https://www.calstate.edu/impact-of-the-csu/technology/ai-empowered-csu/Pages/ai-survey.aspx). California State University. 
 * [AI and the future of education: disruptions, dilemmas and directions](https://unesdoc.unesco.org/ark:/48223/pf0000395236). UNESCO, 2025.
@@ -36,6 +35,8 @@ Let's build a must read documents that can give us an overview on AI impacts in 
 * [The Current State of Play: AI in Higher Education and the Road Ahead](https://er.educause.edu/articles/2026/6/the-current-state-of-play-ai-in-higher-education-and-the-road-ahead). Tanya Gamby, David Kil, Rachel Koblic], Paul LeBlanc, Mihnea Moldoveanu and George Siemens. June 16, 2026. [Emerging Technologies and Trends](https://er.educause.edu/channels/emerging-technologies-trends).
 * [The Impact of AI on Work in Higher Education](https://www.educause.edu/research/2026/the-impact-of-ai-on-work-in-higher-education). Jenay Robert, EDUCAUSE, 2026. 
 * [TPACK in the age of ChatGPT and Generative AI](https://www.tandfonline.com/doi/pdf/10.1080/21532974.2023.2247480). Mishra, P., Warr, M., & Islam, R. (2023). Journal of Digital Learning in Teacher Education, 39(4), 235–251.
+* [Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task](https://arxiv.org/pdf/2506.08872). Kosmyna, N., Hauptmann, E., Yuan, Y. T., Situ, J., Liao, X. H., Beresnitzky, A. V., ... & Maes, P. (2025). arXiv:2506.08872.
+
 
 ### Ethics, Equality, Inclusion
 
