@@ -60,6 +60,7 @@
 
 * [**General Questions**](https://github.com/UA-AI2S/AI-Champions/discussions/32) :speech_balloon:
 * [_Activities Template_](https://github.com/UA-AIFluency/CampusChampions/wiki/S2026:-Module-6-Activities-Template) :clipboard:
+* [**6.0) Product from Task 1: AI Adoption Initiative Design**](https://github.com/UA-AI2S/AI-Champions/discussions/37)
 * [**6.1) Post your Concept Map evolution**](https://github.com/UA-AI2S/AI-Champions/discussions/33) :bookmark:
 * [**6.2) Your 90-day plan**](https://github.com/UA-AI2S/AI-Champions/discussions/34) :bookmark:
 * [**6.3) Initiative design decisions**](https://github.com/UA-AI2S/AI-Champions/discussions/35) :bookmark:
@@ -70,4 +71,4 @@
 ***
 
 Created: 06/29/2026 (C. Lizárraga) <br>
-Updated: 07/20/2026 (C. Lizárraga)
+Updated: 07/23/2026 (C. Lizárraga)
