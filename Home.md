@@ -27,7 +27,7 @@
 * :bookmark: [**Module 4**](https://docs.google.com/presentation/d/1oElHy_nXgJOXZXN94H_6VdqfGRGb9722weEqeqf_kFg/edit?usp=sharing)
 * :bookmark: [**Module 5**](https://docs.google.com/presentation/d/11CWAIa52o-NZO3cvCOdw4aAN_QFOKhnbLF48OFkzFIE/edit?usp=sharing)
 * :bookmark: [**Module 6**](https://docs.google.com/presentation/d/1HkK9fQ6XwIDz20GyCbwxTNY7elyZ9RHtCt_NX4AqVG4/edit?usp=sharing) 
-
+* :bookmark: [**Program Recap**](https://docs.google.com/presentation/d/1wH-qNadnqGCa5iB1dp_7JjuUUalQeJYOYhaiQmgF8-I/edit?usp=sharing)
 ## Recorded Zoom sessions
 
 * :computer: [**Module 1 session**](https://youtu.be/qYgWE19feiU?si=cZbI96fn-73EcrNn) (06/16/2026)
@@ -35,6 +35,7 @@
 * :computer: [**Module 4 session**](https://youtu.be/KdNWXcalZi0?si=A9mPujnvuuSpSxAq) (07/07/2026)
 * :computer: [**Module 5 session**](https://youtu.be/j_oQpUUNO0o) (07/14/2026)
 * :computer: [**Module 6 session**](https://youtu.be/fHp8ELMkT1Y?si=yWGKNOrn1LDHEoS4) (07/21/2026)
+* :computer: [**Program recap session**]() (07/28/2026) - TBD
 
 
 
