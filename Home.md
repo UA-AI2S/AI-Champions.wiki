@@ -35,7 +35,7 @@
 * :computer: [**Module 4 session**](https://youtu.be/KdNWXcalZi0?si=A9mPujnvuuSpSxAq) (07/07/2026)
 * :computer: [**Module 5 session**](https://youtu.be/j_oQpUUNO0o) (07/14/2026)
 * :computer: [**Module 6 session**](https://youtu.be/fHp8ELMkT1Y?si=yWGKNOrn1LDHEoS4) (07/21/2026)
-* :computer: [**Program recap session**]() (07/28/2026) - TBD
+* :computer: [**Program recap session**](https://youtu.be/WIgFXEwHBmw) (07/28/2026)
 
 
 
@@ -94,5 +94,5 @@ with explicit guidance, reading hints, and self-assessment activities.
 ***
 
 Created: 05/26/2026 (C. Lizárraga) <br>
-Updated: 07/20/2026 (C. Lizárraga)
+Updated: 07/28/2026 (C. Lizárraga)
 
