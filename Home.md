@@ -39,7 +39,7 @@
 
 ## Resulting Capstone Projects
 
-* [**Capstone Projects Summer 2026**](https://github.com/UA-AIFluency/CampusChampions/wiki/Capstone-Projects-2026) 🗨️ **Please update this page**.
+* [**Capstone Projects Summer 2026**](https://github.com/UA-AIFluency/CampusChampions/wiki/Capstone-Projects-2026) 👁️‍🗨️ **Please update this page**.
 
 
 ***
