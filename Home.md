@@ -37,6 +37,9 @@
 * :computer: [**Module 6 session**](https://youtu.be/fHp8ELMkT1Y?si=yWGKNOrn1LDHEoS4) (07/21/2026)
 * :computer: [**Program recap session**](https://youtu.be/WIgFXEwHBmw) (07/28/2026)
 
+## Resulting Capstone Projects
+
+* [Capstone Projects Summer 2026](https://github.com/UA-AIFluency/CampusChampions/wiki/Capstone-Projects-2026) 🗨️ **Please update this page**.
 
 
 ***
