@@ -75,8 +75,6 @@ For more information, and how to enroll on these courses to obtain the correspon
 
 * [AI Literacy in the Age of Generative AI](https://libguides.library.arizona.edu/ai-literacy-instructors). UA Libraries.
 * [Teaching with AI](https://ucatt.arizona.edu/ai-teaching/overview). UCATT. 
-* [Artificial Intelligence in Teaching and Learning](https://ucatt.arizona.edu/teaching/artificial-intelligence-teaching-learning). UCATT.
-* [Teaching in a World with AI](https://ucatt.arizona.edu/sites/default/files/202305/Coalition%20of%20Writing%20Statement%20on%20AI%20Writing.pdf). UCATT.
 
 ### Examples of AI and GenAI policies from across US Higher Education
 
