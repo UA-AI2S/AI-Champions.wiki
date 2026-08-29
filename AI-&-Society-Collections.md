@@ -32,6 +32,8 @@ Let's build a must read documents that can give us an overview on AI impacts in 
 * [AI and the future of education: disruptions, dilemmas and directions](https://unesdoc.unesco.org/ark:/48223/pf0000395236). UNESCO, 2025.
 * [AI Guidance for Arizona Schools](https://in.nau.edu/college-education/community-resources/arizona-institute-education-economy/generative-artificial-intelligence-education-guidance-arizona-educators/). Arizona Institute for Education and the Economy and Northern Arizona University. 
 * [The AI Advantage](https://repo.darmajaya.ac.id/4846/1/The%20AI%20Advantage_%20How%20to%20Put%20the%20Artificial%20Intelligence%20Revolution%20to%20Work%20%28%20PDFDrive%20%29.pdf). How to Put the Artificial Intelligence Revolution to Work. Thomas H. Davenport. MIT Press, 2018.
+* [AIdiots: Is AI Making Us Idiots?](https://zenodo.org/records/22133941). Margarida Romero, 2026.
+* [AI Samarth: AI Literacy Curriculum Framework for Students and Teachers](https://www.aisamarth.centralsquarefoundation.org/AI%20Samath%20Curriculum%20Handbook_Web.pdf). Central Square Foundation, 2025.
 * [The Current State of Play: AI in Higher Education and the Road Ahead](https://er.educause.edu/articles/2026/6/the-current-state-of-play-ai-in-higher-education-and-the-road-ahead). Tanya Gamby, David Kil, Rachel Koblic], Paul LeBlanc, Mihnea Moldoveanu and George Siemens. June 16, 2026. [Emerging Technologies and Trends](https://er.educause.edu/channels/emerging-technologies-trends).
 * [The Impact of AI on Work in Higher Education](https://www.educause.edu/research/2026/the-impact-of-ai-on-work-in-higher-education). Jenay Robert, EDUCAUSE, 2026. 
 * [TPACK in the age of ChatGPT and Generative AI](https://www.tandfonline.com/doi/pdf/10.1080/21532974.2023.2247480). Mishra, P., Warr, M., & Islam, R. (2023). Journal of Digital Learning in Teacher Education, 39(4), 235–251.
@@ -80,4 +82,4 @@ National Security Innovation, Stanford University.
 ***
 
 Created: 06/20/2026 (C. Lizárraga) <br>
-Updated: 07/21/2026 (C. Lizárraga)
+Updated: 08/28/2026 (C. Lizárraga)
