@@ -74,6 +74,7 @@ For more information, and how to enroll on these courses to obtain the correspon
 
 
 * [AI Literacy in the Age of Generative AI](https://libguides.library.arizona.edu/ai-literacy-instructors). UA Libraries.
+* [UA AI Learning Resources](https://emailarizona.sharepoint.com/sites/UAAILearningResources). University of Arizona. 
 * [Teaching with AI](https://ucatt.arizona.edu/ai-teaching/overview). UCATT. 
 
 ### Examples of AI and GenAI policies from across US Higher Education
@@ -96,4 +97,4 @@ For more information, and how to enroll on these courses to obtain the correspon
 ***
 
 Created: 06/22/2026 (C. Lizárraga) <br>
-Updated: 07/13/2026 (C. Lizárraga)
+Updated: 09/01/2026 (C. Lizárraga)
