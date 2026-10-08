@@ -39,6 +39,8 @@ Let's build a must read documents that can give us an overview on AI impacts in 
 * [The Current State of Play: AI in Higher Education and the Road Ahead](https://er.educause.edu/articles/2026/6/the-current-state-of-play-ai-in-higher-education-and-the-road-ahead). Tanya Gamby, David Kil, Rachel Koblic], Paul LeBlanc, Mihnea Moldoveanu and George Siemens. June 16, 2026. [Emerging Technologies and Trends](https://er.educause.edu/channels/emerging-technologies-trends).
 * [The Impact of AI on Work in Higher Education](https://www.educause.edu/research/2026/the-impact-of-ai-on-work-in-higher-education). Jenay Robert, EDUCAUSE, 2026. 
 * [TPACK in the age of ChatGPT and Generative AI](https://www.tandfonline.com/doi/pdf/10.1080/21532974.2023.2247480). Mishra, P., Warr, M., & Islam, R. (2023). Journal of Digital Learning in Teacher Education, 39(4), 235–251.
+* [Ways Generative AI Can Support and Threaten Learning in K–20 US Education](https://cehd.umn.edu/AI-expert-consensus-report-2026). Kendeou, P., *et al* (2026). Ways generative AI can support and threaten learning in K-20 US education
+(Expert Consensus Report).
 * [Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task](https://arxiv.org/pdf/2506.08872). Kosmyna, N., Hauptmann, E., Yuan, Y. T., Situ, J., Liao, X. H., Beresnitzky, A. V., ... & Maes, P. (2025). arXiv:2506.08872.
 
 
@@ -85,4 +87,4 @@ National Security Innovation, Stanford University.
 ***
 
 Created: 06/20/2026 (C. Lizárraga) <br>
-Updated: 09/05/2026 (C. Lizárraga)
+Updated: 10/08/2026 (C. Lizárraga)
