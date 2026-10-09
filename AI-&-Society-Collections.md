@@ -14,15 +14,12 @@ Let's build a must read documents that can give us an overview on AI impacts in 
 
 ### AI & Society
 
-
 * [One Useful Thing](https://substack.com/@oneusefulthing). Ethan Mollick. Substack.com.
 * [The Digital Reinforcement of Bias and Belief](https://link.springer.com/content/pdf/10.1007/978-3-031-89998-0.pdf). Understanding the Cognitive and Social Impact of Web-Based Information Processing. Patrizia A. Ecker. 
 * [The impact of generative artificial intelligence on socioeconomic inequalities and policy making](https://academic.oup.com/pnasnexus/article/3/6/pgae191/7689236). PNAS Nexus, Volume 3, Issue 6, June 2024, page 191. 
 
-
-
 ### Economy
-
+* [An operational framework for AI literacy in the workplace](https://www.interface-eu.org/publications/ai-literacy-workplace-framework). Informing action plans under the EU AI Act.
 
 ### Education 
 
@@ -88,4 +85,4 @@ National Security Innovation, Stanford University.
 ***
 
 Created: 06/20/2026 (C. Lizárraga) <br>
-Updated: 10/08/2026 (C. Lizárraga)
+Updated: 10/09/2026 (C. Lizárraga)
